@@ -1,200 +1,236 @@
 {
   "date": "2026-11-29",
   "morning": {
-    "generated_at": "2026-11-29T03:05:43.498929+08:00",
+    "generated_at": "2026-11-29T16:35:48.189515+08:00",
     "sections": {
       "worldwide": [
         {
-          "title": "At least 10 students killed in blast beside school in Afghanistan’s Kunar",
-          "title_zh": "阿富汗库纳尔学校附近发生爆炸 至少10名学生丧生",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUlFZXdrQ045NjNWMjFEZnEzQTVmcjBfTHBkc1ZfX21JdE1EWmE2WXpGRFJ4c1l6TjFMakxmcFZMa3EwT3NONlZrWXhNLWRFcFFhUl9NY3Mtb1hsUTBRSjM1dFFPYmViSEIxbVNJdlUxeUdoWEhPUUh0SEh5MW1jTmVtNGtObW5FTk0ydE9NSTBFdTdEZm1xMkJreGlKMkRieVY3SmN5RWRYQU9xLTZrZkVRVkHSAboBQVVfeXFMT2xkaW9oSWY5NEpmRTU5NlBXem9RTUd1RTlURm9aVDNZQ2VCMnBzZ09vajd0cHB1YU5IalZ3SGpnWlp6LURkdWh1THBTUHNYZm5yNWdnMHJrc1NsYXlTck1lUmctUVBFa1BnTXU0dTd6dGg5cHFkRFF2aUZxWnRwWk16czFmT3NSa2ltVlc0RTYydENGNHVGWW9rTlZPRnU1NnRTX21sMUZBcGdvQmdnZEhlNUUtZnBfeWRB?oc=5",
-          "source": "Al Jazeera",
-          "published": "2026-11-28T22:15:52+08:00",
-          "summary": "At least 10 students killed in blast beside school in Afghanistan’s Kunar Al Jazeera Afghanistan school blast kills 10 students, injures more than 110 CNN An explosion at a school in eastern Afghanistan kills 10, wounds 110 AP News At Least 10 Dead, 110 Injured After Mining...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
-          "title_zh": "无国界医生组织称以色列罢工导致加沙诊所两名工人死亡",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONk9TQmhIeENCZ2NTNVRVMzZiRWplQ3l0X0UxQmdER1U4UDUySFNuTmJRam5XUUxZZXhTbi1SLWZhbzJKODdlQ1ROcW9MUWR6YWZBdWtCbUptQ1ctS3owYjhqTW11S3d4ZndYUXprYS1McUEwTVpEYmgyYWgtUlZmMGlxM1FRcHBIenp2dk5pV2xXdTRsbmZjVk8wNHMwWnc1bkhVekh5QQ?oc=5",
-          "source": "The New York Times",
-          "published": "2026-11-29T01:58:42+08:00",
-          "summary": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says The New York Times MSF ‘outraged’ as two workers killed in Israeli strike on Gaza CNN Israeli strike kills 2 Doctors Without Borders guards whom Israel claims were Hamas fighters CBS News MSF charity...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Santiago Abascal: Spain’s far-right kingmaker",
-          "title_zh": "圣地亚哥·阿巴斯卡：西班牙极右翼国王缔造者",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYmlfSHdKSTdkTFh0R0VDUEpKbW1BaEY5VUo5Q0hBbFpmR3Z0WDY0QXVZejlUTnhyWjNhcDgwSW93MTVZaGd2TDZ1enpUWFlkMC1qc2dzaDBqOXZCUzRzUlU3NG9IdmItMGwzR1dDSmp0WF8wSXBrZUxQTldyNm1iQnoxVzFTdTI4TkFUYmVqTEl1M0E?oc=5",
-          "source": "POLITICO.eu",
-          "published": "2026-11-28T18:45:00+08:00",
-          "summary": "Santiago Abascal: Spain’s far-right kingmaker POLITICO.eu Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad The New York Times Spain’s Sánchez stood up against Trump. His own voters may be about to bring him down CNN Spanish voters are about to get their say on...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China",
-          "title_zh": "台湾反对派在中国密切关注的地方选举中继续控制台北",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
-          "source": "AP News",
-          "published": "2026-11-29T00:30:00+08:00",
-          "summary": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China AP News Ruling party makes gains in Taiwan local elections watched by China Reuters Taiwan's opposition keeps control of Taipei in local elections closely watched by China PBS ‘Victory for...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Ukraine ‘planning to destroy’ key bridge linking Russia with Crimea",
-          "title_zh": "乌克兰“计划摧毁”连接俄罗斯和克里米亚的重要桥梁",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZFYtb0N1dHJDaVM4S2tXejRUTHl3a1NZSVlTVmdGcEFhblM2N0ZYbVJwOTVaNGduRE1nUFpEMmpVdVhzeV9fcXpEYzZWZ2xvY1l3UlR0Nkw4U1ctRlJWNDYtQUxWX3R0WTJfM1N5T1RqbXI1X3haNFp1Wmg0c3ZRMER2RnVRdFNRZXYtZExmaGNGeVhEZzNlXzEwYUEzX1FUX0E?oc=5",
-          "source": "The Independent",
-          "published": "2026-11-28T18:47:00+08:00",
-          "summary": "Ukraine ‘planning to destroy’ key bridge linking Russia with Crimea The Independent Ukraine planning to destroy Putin’s prized bridge entirely The Telegraph ‘Trucks on fire and drones overhead’: the Russians risking the long road to Crimea The Guardian Russia’s Grip On Crimea...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Student-led protest against government turns violent in Albania",
-          "title_zh": "阿尔巴尼亚学生领导的反政府抗议演变为暴力活动",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWR1RkhnZFQ4bkwtc0RrcGR1aE9Vbjd4LW1DMFNYN2RDbk81a3lkZ3lLWnl3d05BV2RLQjAtc1JwOTBoS09iVTA2RG1RR1RFczZVOFcyOFdHaTZsTkhCSW94SnNuQkFpcC1TbEhJMzFma2k0X2dad3FQZ1NaT3BRNkF3Q296Tm96SVU0?oc=5",
-          "source": "Reuters",
-          "published": "2026-11-29T00:48:01+08:00",
-          "summary": "Student-led protest against government turns violent in Albania Reuters Albania police, protesters clash as thousands rally against the government Al Jazeera Albania: Protesters call for PM resignation amid clashes Euronews.com Clashes erupt in Albania’s capital as protesters...",
-          "summary_zh": ""
-        },
-        {
-          "title": "U.S. repelled drone incursion at British air base",
-          "title_zh": "美国击退无人机入侵英国空军基地",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ3RnSnlGM1lhRXp1eHlwSXFXQlNCbFhjVnRWLXF5Z0UxM1dOb3prU3B4dnFic0UyZVRmM1Nja3pDdldIUDhRdS1ZRVVzSUFZbDJ3SFlKTmt3aGpJSm83WHdwZFFlVjhiV1YydzJLaWMtLUhTa3hWZmNqcXhtcG9QWjVWYUpBNlJTbHNiZTdXdTFsSW93OElITnRQRlJ4bHcxVm15cA?oc=5",
+          "title": "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government",
+          "title_zh": "以色列内塔尼亚胡提议让艾森科特首先领导权力分享政府",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2hwbjZiSXVVR0lVbHVoQV9wODREYlE5eFRhN0czMV9QSFMwMkh3UjZ2ZnhpLXFNMXZNcm9HTFQwX3F4RU40czF4dFBtdFVweG9faHJqeXdwcnNsUS1fTmJTbTJCOWFoVmRZck9hbHpCQzJReGYyNFozRFlJem95YmdWYkl2bVhrYWtjSUJPSW1lNjVTNmNSTlVfUGpLUjlIa3p5eVhSN3dwSF94b0xFRWxuVlpRcVZQOFg1MQ?oc=5",
           "source": "The Washington Post",
-          "published": "2026-11-29T02:48:10+08:00",
-          "summary": "U.S. repelled drone incursion at British air base The Washington Post US military repelled drones at RAF base Financial Times US defended RAF base against drone attack The Telegraph Drones ‘swarmed’ US army base at RAF Lakenheath in Suffolk in November The Guardian Drones...",
+          "published": "2026-11-29T14:30:21+08:00",
+          "summary": "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government The Washington Post Israeli leadership rivals to hold critical talks to break election deadlock BBC Netanyahu offers to temporarily relinquish power in proposed unity government deal Fox News...",
           "summary_zh": ""
         },
         {
-          "title": "Russian Army Intercepts Over 1.2K Ukrainian Drones in Latest Nighttime Air Barrage",
-          "title_zh": "俄罗斯陆军在最近的夜间空中拦截中拦截了超过 1200 架乌克兰无人机",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTHZOY0tnM09EN2hVSEdFTWw0c3M3ZkdqdlBTSWtFb0R6U19QbU9hYl9sc0JpaUJmMWhNVVVhMEgtYVhGcXdzSjcxTi1FZ1JvX01DNzA3cDdNb3NGWUlyN3hESE50TE1zcmw0eFV3QmszNnNnQUxhdHRhQlZLMXZCaUVzT1I2TkY0aENRSnpPYllkUm42U0VfUmo3aGN1aFVFMFBFbW5qWEtVcngxOEN1X0Y4OHpaazZ1ZGp3dUVIblkzUQ?oc=5",
-          "source": "The Moscow Times",
-          "published": "2026-11-28T17:21:07+08:00",
-          "summary": "Russian Army Intercepts Over 1.2K Ukrainian Drones in Latest Nighttime Air Barrage The Moscow Times At least 10 reported killed across Ukraine as Russia downs near-record number of drones AP News Ukraine reportedly launches massive attack on Moscow Oblast with 460 drones The...",
+          "title": "Spain’s bellwether election will have big repercussions – for Europe and the world",
+          "title_zh": "西班牙的领头羊选举将对欧洲和世界产生重大影响",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcU5kRGlfQ2dKRlBjZWdLUXFrSHJRR2Faa05ZbG1JSUZvTEdwOFFPNWphSnllN0p6Qk1hUnFqOS03OWtFT1BRS3ZLOFFQVzcwWm5EWW12S3Y5eWtMVmFzd2JyMFdmVmxsQ2pkM1RBZXNtWE1rSjZHOVNTUnVqOUZ4NnNGYkd1RDBPNWxrenhsMHVpaWs4TzhNNTdZZUF5LUsySXJjMw?oc=5",
+          "source": "The Guardian",
+          "published": "2026-11-29T13:00:00+08:00",
+          "summary": "Spain’s bellwether election will have big repercussions – for Europe and the world The Guardian Polls open in Spanish general election BBC Spain heads to polls with far right in sight of power Reuters Spain’s Sánchez stood up against Trump. His own voters may be about to...",
           "summary_zh": ""
         },
         {
-          "title": "Argentina's bid to stop Falklands oil drilling rejected",
-          "title_zh": "阿根廷停止福克兰群岛石油钻探的提议被拒绝",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pbDVaMF8tMXpUaVJOTjZqLXFxbmkzNnVsM19uc1ZyTFRrdTdXMTIwVXUzRVp3Mlpod3V2NDhtbHlpTm5vTXhGcDBWemFpeTNValVKaXV1Q0FoeVU?oc=5",
-          "source": "BBC",
-          "published": "2026-11-29T02:01:05+08:00",
-          "summary": "Argentina's bid to stop Falklands oil drilling rejected BBC Argentina loses bid to halt UK-backed oil exploration near contested Falkland Islands CNN Argentina fails to block oil drilling off Falkland Islands The Guardian President Milei reacts after court rejects Argentina's...",
+          "title": "Cyberattack hits U.K. work and pensions department, some systems still offline",
+          "title_zh": "英国工作和养老金部门遭受网络攻击，部分系统仍处于离线状态",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNE1MNkM4bTktYjJzLVhpcEpzdGV2M29Sb2p3TWE2NW96aFV2ZTJKcjVRRm0xX09qejFLM2tUQnJkSnhPd3JBYlpSTTNvTUZ4TWF1YTB6MFZVSktfRkI4eWpOaUhLYVhHbXhVbHBmcFEtamJOVW9RX1pMVVkzSkl0Y2NuNTU?oc=5",
+          "source": "CBS News",
+          "published": "2026-11-29T02:40:16+08:00",
+          "summary": "Cyberattack hits U.K. work and pensions department, some systems still offline CBS News DWP confirms cyber attack forced it to take pension and benefits systems offline BBC UK pensions department says cyberattack hit services, payments unaffected Reuters UK's biggest-spending...",
           "summary_zh": ""
         },
         {
-          "title": "Wave of cyber incidents rattles western economies",
-          "title_zh": "网络事件浪潮扰乱西方经济",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbVZYdGhFVGl3TGJlNWpsY3FQM2Y4WjJtaDZSSzZBZWxVYXE4d28zbWF5RmJPTDVoVE9Zcy1nVkRTOHAzV190QTVGdEluZnByZXZPa3h6eGZGYS1WNER6cS1ObEc0ZmFWajA5bU5BR2lHalR0VURfZ001TW1WYjJkZFFyZkk?oc=5",
-          "source": "Financial Times",
-          "published": "2026-11-28T00:19:21+08:00",
-          "summary": "Wave of cyber incidents rattles western economies Financial Times Cyberattack hits U.K. work and pensions department, some systems still offline CBS News DWP confirms cyber attack on pensions and benefits services BBC Department for Work and Pensions confirms cyber-attack on...",
+          "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+          "title_zh": "台湾执政党民调获胜后中国坚持“统一”",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGpaZkl5enl3ZUpWS2FpbVB2ZXVSVmIyYXduY3ZiUXhuTXVUUUV3SEJNUndreXByTUhMYkkwbnpNT05rS1BOVEJQbTNfdjZlNm1WajhnLU5VOVhBVHhMa1JzN0J5dzVOVVNCNDRTTHhHOE9VZTRfaDJFd1dZU1ZlTkw1OV85TG9sOVFrTVRaa1dvajRSekF1SmNnODJQNjZIUVJuYkhNQUVlQVJsdmVMdW85c9IBuAFBVV95cUxQdmlrWGczazR4UHZSaEkySllTTUs4c2tDN2xlbFBmODFlRFo1N0VUUHVWSktySVNjbXM3dVRiaDlsY1VYOHhyd1h3TGd2ZFNnclhoLU9EV2pxdFlYOVc1aDQ1MmE4RnRzVXJBa3UzNHd2YjhBa3VvWWNiODQ4OVZ0QnRlazdkNUIyT1ZMNkxhdmdUT0w4aU1VWGc0Wk5LNkhpalRad0o4SlpwdnE1cTVqOVQzQTg2cWVo?oc=5",
+          "source": "Al Jazeera",
+          "published": "2026-11-29T12:19:26+08:00",
+          "summary": "China insists on ‘reunification’ after Taiwan governing party’s poll gains Al Jazeera Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty BBC China responds to Taiwan local elections with new call for 'reunification' Reuters ‘Victory for democracy’: Taiwan’s...",
+          "summary_zh": ""
+        },
+        {
+          "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
+          "title_zh": "她花了很多年才在印度找到一份政府工作。然后它被取消了。",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQREpYQWlHcG1CQjFjVVI3dVEyY3hqc2hZOV9YWWtqSzVjbTZjbW9DRFhZWlJRYktFTkFZSVg4S21BTlgzanRSUWk0Sk93SmJmQnhUQS1fQUZDZWJBU0llRGdPUzNpY2dDRl92eWhBQjlHeVpkQWJaQ0owV05xTER6UkVwWTl6blFjd1hVcE4yUE9IWVR3Umdz?oc=5",
+          "source": "The New York Times",
+          "published": "2026-11-29T14:06:16+08:00",
+          "summary": "It Took Her Years to Land a Government Job in India. Then It Got Canceled. The New York Times Jharkhand Cancels Jobs of 3000 Government Employees Demokratis.co.id Jharkhand High Court Reserves Verdict on Four Cancelled JPSC Exams bsinews.id Jharkhand Cancels Government Jobs...",
+          "summary_zh": ""
+        },
+        {
+          "title": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones",
+          "title_zh": "据报道，俄罗斯击落无人机数量接近创纪录水平，乌克兰各地至少有 10 人死亡",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEN2eWpEYnUtZ2NrX1RpUU8xRGc1ckpRQzBhdElncEpiLTNZeGFLeVlwUS10Y2p4eEdKYW5IWXFsQ0c4cHlkckxVM09qVW1tcURfRW9xYmg5b3U4dkpkRmEzZU5KMDVld29ycjM3Rms2aTFqcnVFUDJXM3JsZ0ZxNW5VcXJfQUhPT05mQm13SDNFcWFsdjZZLXFlUkFudEJxN0NScjdmbWxHUFE1bGpOcA?oc=5",
+          "source": "AP News",
+          "published": "2026-11-29T00:52:00+08:00",
+          "summary": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones AP News See more headlines & perspectives on Google News",
+          "summary_zh": ""
+        },
+        {
+          "title": "US forces reportedly repel suspected Iranian drone incursion at British air base",
+          "title_zh": "据报道，美军击退了疑似伊朗无人机入侵英国空军基地的事件",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUU3N2pUTWxwUElIREVpeFB1X0ZBSGVTYXRHU0lZcEhBeXJ6cG1WbDBDMVN4ZHNVZEY1cmJXUXc5cUJidzZXVWFmbVpVZVJMQTFPUXhvRVZEd2pTRTVrYmZsT0xZczBzSlBCaHBaVGFZMDB1OE5xRk9sQUdiUzBtVzJON2lZdkpGLW5Za01td3pzM21SbGtrNEo0dnnSAaIBQVVfeXFMTnh3QlJtRUpCUlpoaXIwbW9RR29UZGFsQS1yU0FVazNLejRwal95eThiWTFuZTZQLWhHT2ZIX2VjZElybWp3Vl96cmZaOUx3V1Q3VEJiTFBZQnVDd0ZWeWZZTzROc2dpX3FGdFp4b2hteE9RLURCeUNFMmZDY3F4dFpzcERHYVJHeEhSOGlaMHJaOUV4Q2lMU0p2QjBEbTVtc0FB?oc=5",
+          "source": "Fox News",
+          "published": "2026-11-29T09:35:09+08:00",
+          "summary": "US forces reportedly repel suspected Iranian drone incursion at British air base Fox News U.S. repelled drone incursion at British air base The Washington Post Drones ‘swarmed’ US army base at RAF Lakenheath in Suffolk in November The Guardian Drones attempted to swarm US...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Political novice turns kingmaker after New Zealand’s deadlocked election",
+          "title_zh": "新西兰大选陷入僵局后，政治新手变成国王拥护者",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTUQ1YzJiOVpUQWczN2lmR3E0aGRNSXFuMWtkVUY2c2NrQWo5ai1XX3B4M2hLazYyaWJhLUl0V1pqRTNHaW5JUm9vU3YtMjJwdjNlV1pGZURab0ZsRjlfbUhMOV9kemw4eVBFUkxuNjNBcjczQWE0X3N3Y3JSbDUteEx6djZWUWhGalNXOENKRmdwN3RxSkNmdngtUFhaRzk2STNPV2NNYlZReVc5Y0M2X19ONmd1dw?oc=5",
+          "source": "The Washington Post",
+          "published": "2026-11-28T10:15:00+08:00",
+          "summary": "Political novice turns kingmaker after New Zealand’s deadlocked election The Washington Post New Zealand PM Luxon holds 'constructive' coalition talks with Opportunity's Wong Reuters Deadlocked final result in New Zealand’s election leaves a centrist newcomer as the decider...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff",
+          "title_zh": "无国界医生组织谴责以色列袭击造成两名加沙工作人员死亡",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR1VvVlo3VzNDbkZjakp2XzBjdUxfVWEzSFhGM0ZwOVRhMTlXSVlfMzJmSlViNzVHZHFwLUJlVFd4OFJuTW55YVVNcjM2b1BqOHBHYWQ1YjdBdDRUbTA5aEZHYXU1a1ExaHlDV2pNS29mM2c0aVYxR2U3RVFrVlJkYWNPeERxWURLbEdRVkxOQ2pLTFRiVFBBT3FXUDZzdDBJSWQ1NHdfV3pPYmd3Qndrd1BULWpTU0tmUlZRWjNBaw?oc=5",
+          "source": "Politico",
+          "published": "2026-11-29T00:05:00+08:00",
+          "summary": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff Politico Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news AP News UN chief pans IDF killing of 2 alleged terrorists who worked for Doctors Without Borders...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+          "title_zh": "国际刑事法院开始审判罗德里戈·杜特尔特，菲律宾前总统面临反人类罪指控",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb1JLX01wTmN4RUtqN01Zb0FnLV9hdUJnOGJEeFktTWNjX2NHRHpyVTV6WUVWbjFCRU5OSUI3M2NFNXF3OWU0bHF1UGRFTlF1UnczdjZ0YXYxUTV1UWxFNmdOb3JFVThUb1FNTmt2T2tqWklPN1NTLWtKWUUxNGdyLTdBRU1lRmp6YTR5UFNHNjJCclFrQnV6UjRTZlR3SXBlQXV0Y0VzbkRoSVJtSmIteWFVRVdBZEFQdS1qRnUzNlg0UlNkbGZuWUdsZi1YZw?oc=5",
+          "source": "The Guardian",
+          "published": "2026-11-29T12:02:00+08:00",
+          "summary": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges The Guardian 'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war BBC Ex-Philippine President Duterte faces ICC...",
           "summary_zh": ""
         }
       ],
       "china": [
         {
-          "title": "中共四川省委召开党外人士座谈会 征求对省委十二届十次全会文件的意见建议",
+          "title": "巴基斯坦各界人士：巴中航天合作将激励更多年轻人投身科研",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fcmxKM2M0dDFxZHl3RjdFaXJjVjRPVDVnSDBNS3VwMWJKZDBSRTZuWEZuMzBpQmphYW1FQWhRWWZGZTdTeXc3ZjRpcDZJV1RpMGxRY2FTZG5Mc1c3YXdmSVVxcw?oc=5",
-          "source": "四川新闻",
-          "published": "2026-11-28T18:35:04+08:00",
-          "summary": "中共四川省委召开党外人士座谈会 征求对省委十二届十次全会文件的意见建议 四川新闻 四川对持之以恒推进全面从严治党作出系统部署- 中国日报网 China Daily 中共四川省委十二届十次全会举行 人民网－四川频道 把“文化家底”变成党性教育“活教材” 四川从三方面发力｜解读全会精神 Sohu 习言道｜乡村振兴“好样子”！石椅羌寨生活越过越红火 中国新闻网",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1T0NBVjB4ejJzSXN0RzNHbVlJcG1BZm83SWFzeGY3WFBzOTk1aHJKbWFyQUpKc0NxWDRvbUVRZ0VWNXVXTHJ2V2N4bUZLNmh3Ykxjd3d0aDN4ZVVsUm1EYkxFLVdkNHBKNllIZDI1UQ?oc=5",
+          "source": "中国经济网",
+          "published": "2026-11-29T10:59:00+08:00",
+          "summary": "巴基斯坦各界人士：巴中航天合作将激励更多年轻人投身科研 中国经济网 一周军评：天空和太空，都有我们的好消息 观察者网 视频丨天地通话现场巴基斯坦总理中文点赞巴中友谊- 中国日报网 China Daily 巴基斯坦总理与巴航天员天地通话并问候中国航天员 新华网 时政微观察丨透过“太空握手”，读懂大国胸怀与担当 新浪新闻_手机新浪网",
           "summary_zh": ""
         },
         {
-          "title": "习近平总书记关切事｜大河奔涌启新章",
+          "title": "天天学习｜“中国必须有自己特色的大国外交”",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0TUk1VVJDcXdzakNhWVJxeVh3TGdrX3FvM1pGWU9QSlMwbzQ1WmZGdFBES2lCWEZqOHFGVGlBX0lEaDdqVXlJdGJqLXBjX0k4NEQ0U25qOXdKX1lCNkxqcWtFbE9DR1I2OWJqLUI4RWJIUQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YdWZKaDRWYlpsYjFPMTdFaGZoYTV5aHVsY2tJNWVrTmhUMjVZejRkMDlvSzhkU2FGUkIzWDNsMk9tYlRmT09WQU1SVDI4SHZmaVJ5cDNlWUM0aXhIV2s4Z0lUdWFUZXhHWGF6ZDBJOHRydw?oc=5",
           "source": "人民网",
-          "published": "2026-11-28T19:39:00+08:00",
-          "summary": "习近平总书记关切事｜大河奔涌启新章 人民网 在Google 新闻上查看更多头条新闻和观点",
+          "published": "2026-11-29T14:38:00+08:00",
+          "summary": "天天学习｜“中国必须有自己特色的大国外交” 人民网 在Google 新闻上查看更多头条新闻和观点",
           "summary_zh": ""
         },
         {
-          "title": "内塔尼亚胡：愿让艾森科特先出任联合政府总理",
+          "title": "期待！运-20B首次参加中国航展、首次公开飞行展示",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQazhlTldwenB2cjdiVTgyenhZMUtoQWdiOUtHRW56SkRkQS1rY2VIUzBKSjl2X2FWcWRVT1NDVG1zdVVNUzdLR2JTREdnUmluVWc1SEI3YXhEeGV6MlhQVHpSTGxXUDh3VVhJOGtRbmNFQURoc1BNS2JxamJhQmdGTlpMb1FxbEdsRjRNck5mZG5UdVdHU0tKMFJ3?oc=5",
-          "source": "新华网客户端",
-          "published": "2026-11-29T02:23:12+08:00",
-          "summary": "内塔尼亚胡：愿让艾森科特先出任联合政府总理 新华网客户端 内塔尼亚胡，妥协了 凤凰网 内塔尼亚胡称其愿与埃森科特轮流执政 ThePaper.cn 以色列正直党与民主党就双边组阁协议达成一致 央视网 闪评丨埃森科特距离执政又近一步 但代价不小 Sohu",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tSFpPMm5XLXdIUlNFQWNYbTZfam5xT0h0WlBiYWx0YVJfZEpXWEFsbmw1dTFFRVRlbnZKZk54SXpUank5NnpUSEhDYjNPRVBPV29UV0NVQ0FzSFZwRVRaUW5HMDc5OW5NSGc?oc=5",
+          "source": "紫牛新闻",
+          "published": "2026-11-29T12:32:00+08:00",
+          "summary": "期待！运-20B首次参加中国航展、首次公开飞行展示 紫牛新闻 神秘万吨大驱，究竟是哪艘？ 新浪新闻 运20B、运油20A、歼-35A...多型战机飞抵珠海 ThePaper.cn 视频丨歼-35A飞抵珠海 将首次真机进馆展出 光明网 历史性一刻，今早2架新款“胖妞”运-20B抵达珠海，将首次亮相中国航展 ThePaper.cn",
           "summary_zh": ""
         },
         {
-          "title": "伊朗反复袭船，美国武力拦截！霍尔木兹海峡遭美伊双向封锁，战前通航水平恐难恢复",
+          "title": "习近平文化思想引领非物质文化遗产保护传承谱写新篇章",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5ZlBPRjJPemZXa1ZQY3k5cXNGLTVaZlUtMTRERUJvSjVpYlg3U2IyT1l6c25qOGpqbUVCY2xfOFhsLVhGMnhaYjRILUJLUUdwRFM0?oc=5",
-          "source": "华尔街见闻",
-          "published": "2026-11-28T18:35:00+08:00",
-          "summary": "伊朗反复袭船，美国武力拦截！霍尔木兹海峡遭美伊双向封锁，战前通航水平恐难恢复 华尔街见闻 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
-          "title": "台湾地方选举：”洋流”虽止步北市却挹注各地– 普通话主页",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMVpKU25NYWxmeG95N3BHbTd0RkYyUWVEQmhpeXA1dUhGN0d0V2ZHMGtaeVphZENKbEkySHhqdWQ4b2FpanZvQ2lrdUhka3FZYmdRTDE3STY1dTRjSGVZYm5tSmJEOUhrSDh3WDRzTEc3TGREYnBSVER2QlEyQzlYOFhOR3M?oc=5",
-          "source": "Radio Free Asia",
-          "published": "2026-11-29T00:50:16+08:00",
-          "summary": "台湾地方选举：”洋流”虽止步北市却挹注各地– 普通话主页 Radio Free Asia “台湾民主仍是赢家”：沈伯洋宣布败选 蒋万安连任台北市长 DW.com 台湾九合一地方选举结果揭晓，执政的民进党有新斩获，但在野的国民党守住台北市 美国之音 台湾地方选举：沈伯洋承认在台北市长选举中败选 RFI 十年头一遭！台北选前之夜，蓝营大咖齐聚一堂，郑丽文却被拒门外 凤凰网",
-          "summary_zh": ""
-        },
-        {
-          "title": "创意视频 | 一地三区，河北亮底牌啦",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZS2tvbXBZX1NLVWtGRUtPSWc0YXBaQVBJdkx5WmQwS1VOSlZqTHdTNlRsNlJVVW9meW5oZmYyclhPMW1wZzg0LVRzMHktTW1rUnFCUVlYTGlfdjFhM2tDUmY3ZW9adFZI?oc=5",
-          "source": "中国新闻网",
-          "published": "2026-11-28T20:58:30+08:00",
-          "summary": "创意视频 | 一地三区，河北亮底牌啦 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
-          "title": "省第十二次党代会主席团常务委员会举行第二次会议 莫高义主持",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMHItSF9veFVKRXZRNjk0dVpCNkRwckkySVViTGlkZi1wZVkxeVIxU0F1Z0dYU0hGWkRDOUVUbFh0Y0hRcjlQam0zUjl2UzFPcWJtQXdkZXp3dXp2SVR1V0w4ay1nYjFrcldPbVRyVmVzTXlyeTBtZUM2MzdZbHpUMHdHR0VJYlNPbS1oRQ?oc=5",
-          "source": "Sohu",
-          "published": "2026-11-28T19:24:12+08:00",
-          "summary": "省第十二次党代会主席团常务委员会举行第二次会议 莫高义主持 Sohu 云南省第十二次党代会特别策划｜@云南人，你的日子，这份报告都牵挂着 新华网 如何“树”立美丽云南新形象 Sohu 五句“家常话”，读懂云南发展深意 央视网 数说云南丨52.1%，产业投资如何为云南筑基？ 人民网",
-          "summary_zh": ""
-        },
-        {
-          "title": "巴基斯坦总理与巴航天员天地通话并问候中国航天员",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uTlFrSEI3QlEzMWY1bnBONGR0UUN6MVZwS1B3ZkJHbktEM2RzVWk0VDRPQTlYMWVPSVVFb3dzVXFFZ3BvSlBnVjlocWNkd3JzbFZtdUxDSnJaZ2dEejhQU2FtVTFZLUQtRUp3RWxwWEFZOWxMR1pIaFFZZ0NzVkE?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV1lIUGtBcDFERkVXVTJIa3VYY0hoMTRMYnRFWE1yb2tCYmlqcW1EM1I4SFBQbzF3SFFrNEwzZ245M2pZRmVudHl4a3IwZ0RTckQ5T0wwclVIcUpnRDhIemFTUmowZ0hnLUxFRWE1SUtYOENSVFJlcHNXdTR3SjFOQW5IV3B1Z2d5WjRqY05n?oc=5",
           "source": "新华网",
-          "published": "2026-11-28T22:40:09+08:00",
-          "summary": "巴基斯坦总理与巴航天员天地通话并问候中国航天员 新华网 在Google 新闻上查看更多头条新闻和观点",
+          "published": "2026-11-29T12:30:59+08:00",
+          "summary": "习近平文化思想引领非物质文化遗产保护传承谱写新篇章 新华网 在Google 新闻上查看更多头条新闻和观点",
           "summary_zh": ""
         },
         {
-          "title": "常州市商务系统举行学习贯彻党的二十届五中全会精神市委宣讲团宣讲报告会",
+          "title": "内塔尼亚胡将与反对派领导人艾森科特就组阁展开谈判",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oR2dVYVdTZVlSU1AtTm1fLVFFc092QzZoSHhfZXRBc0w3Mmp5OEhaVC03S3RVQjNiUDRpc2Nrb2lpaWliY3o5U2Nudl9VdlBXVTk2RmpLVm9CNzRwS3lyVWhn?oc=5",
-          "source": "常州市人民政府",
-          "published": "2026-11-29T02:32:34+08:00",
-          "summary": "常州市商务系统举行学习贯彻党的二十届五中全会精神市委宣讲团宣讲报告会 常州市人民政府 市学习贯彻五中全会精神宣讲团深入各区各系统宣讲 北京市人民政府门户网站 时代答卷——开创管党治党 兴党强党新局面 中国青年网 江西：以实干实绩推动全会精神落地见效 Sohu 深刻理解持之以恒推进全面从严治党的重要性紧迫性和原则（权威访谈·学习贯彻党的二十届五中全会精神） 人民日报",
+          "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQSUFfWmprNUF6XzVzMnJCMlZnTU0zX0Z0UzBiV01CVHgyX0ktRjVMVlJVdW8xaEhLazZTb3Bub1N0cUFzd3dkUVo1dldyeVFhY0F2MUYydHlKRWNqZEVhaGlsY3lBLWUtRmtsMkh2YmV1VUhWOXJQZm9LbWF2TjdKTlZuZ1QyNTVpemlDdkN1WHZtM25Gd0FuVk5QWmdxM0h6b0N0eTY3YTVCaGltYmk3b2ZrYk5PWlZhMU9mS0tlaGV0T2R5ZVJ1a05DOWQySnRDbWFxcGthSVZGMUVwLXR1Z2hvRVlxQnc3V011d2JNMVpVcnZNVEUwY2VVVzkwdGtxNnBxaVVsWlZIS3g5N3B3QU96TVh0SzlnNURtd2p3WlRiaTl2c1JZblRVSlJzM09xVmF0NS1nSl9KYnpKaDhhaWVhdzR0Y18xSHQ2ZWxBQUVjZEVQSGxvdUZIbVZ3NXJTSWoxLUswN29pTnl4ZFhGanBHbjVFeXp6U3czb3Y3MA?oc=5",
+          "source": "RFI",
+          "published": "2026-11-29T05:29:00+08:00",
+          "summary": "内塔尼亚胡将与反对派领导人艾森科特就组阁展开谈判 RFI 在Google 新闻上查看更多头条新闻和观点",
           "summary_zh": ""
         },
         {
-          "title": "吉林省2026-2027新雪季开板暨第32届吉林雾凇冰雪节开幕式举行",
+          "title": "新疆伊宁六星街：奏响民族团结最美和声",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uYTFKNDNxMkdfenpGSGZtWmJMQjdBN0h5cThJQ1ZrZjhKcUZtRkJUWmRkREFNRG4yeTJDQzJBZjVwTEtEdnZTRWVvQ000TFgyTTBTelZORlhKWTRuT2JYRw?oc=5",
-          "source": "ThePaper.cn",
-          "published": "2026-11-28T20:40:00+08:00",
-          "summary": "吉林省2026-2027新雪季开板暨第32届吉林雾凇冰雪节开幕式举行 ThePaper.cn 我们的雪场，48天后就是赛场 ThePaper.cn 吉林新雪季：“雪赛”“雪街”“雪假”提质升级 凤凰网 开板即开街！九台区点燃新雪季冰雪文旅热潮 人民网 新浪网· 新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82bTJ6emgxWF9aWjBIT2VFZG1xQkRtUXQ1MGhjeWN3QTFlVURrakF0cGpVUXRnLVJ6XzN5MFdvbXlQcDRKaVRPUllJTG52N1ROcWlXZlR0R2c1b1A3QnloWmFxRGxNN1dW?oc=5",
+          "source": "中国新闻网",
+          "published": "2026-11-29T10:00:41+08:00",
+          "summary": "新疆伊宁六星街：奏响民族团结最美和声 中国新闻网 新疆铸牢中华民族共同体意识实践观察 新华网 伊宁六星街：六芒星下 石榴花盛丨照“巷”·人文经济学一线调研 盐城要闻 尉犁县委组织部、县委编办、达西村开展民族团结融情联谊活动 中国新闻网 共情山河·同心致远丨方寸红纸寄情深 剪纸相融一家亲 央广网",
+          "summary_zh": ""
+        },
+        {
+          "title": "湖南日报头版关注| 谢卫江参加郴州市代表团、永州市代表团讨论时强调：因地制宜发展新质生产力全力以赴推动高质量发展",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FMjc2TjhfaWxaMVFqS2xvLUVQUHJ3TnkyZTJ5U1FRcE9OWktHZVhUdHNtYTdvVGI2VUU4SUwxODlyTmZMazBYY2VDV3J1ak5iMFVDTG1YcGpUWUFvREpF?oc=5",
+          "source": "新湖南",
+          "published": "2026-11-29T11:23:02+08:00",
+          "summary": "湖南日报头版关注| 谢卫江参加郴州市代表团、永州市代表团讨论时强调：因地制宜发展新质生产力全力以赴推动高质量发展 新湖南 中国共产党湖南省第十三次代表大会胜利闭幕 凤凰网 书记市长谈发展丨唐浩然：把省党代会“规划图”变成岳阳“施工图” 新浪财经 靳伟参加衡阳市代表团讨论 新华网 王志军谢卫江看望出席省第十三次党代会代表 讲政治 守纪律 担使命 共同努力开好省第十三次党代会 毛万春靳伟等参加 Sohu",
+          "summary_zh": ""
+        },
+        {
+          "title": "河北省第十一次党代会主席团举行第五次会议",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSmxPVk5QamFacTZ2YVREd2ZsajBpT0cteFA4Njd6bWp2V1ZFcHJqODlIWnQyRzNpdnlqcjgtaDVORWhvUV9YTjFxc29jamltMzI0TFRtdGdVYkxHYkJmY29SbVVpTkNtMER2QXJ6Y1hORW9PdllPSk4tRko3ZXZPR19oUmRaTHljd0E5aUpUQQ?oc=5",
+          "source": "Sohu",
+          "published": "2026-11-29T09:18:00+08:00",
+          "summary": "河北省第十一次党代会主席团举行第五次会议 Sohu 中国共产党河北省第十一次代表大会开幕 光明网 城市24小时 | “强省会”突围战，北方大省再开一局 每日经济新闻 河北省第十一次党代会特刊·聚焦“四大品牌”丨增强“河北制造”品牌竞争力 提高“河北服务”品牌信誉度 Sohu 我是家乡代言人丨把“关键小事”办实 让民生答卷“更暖” QQ News",
+          "summary_zh": ""
+        },
+        {
+          "title": "第21届世界非遗大会将于明日在福建厦门开幕- 民生",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8teXR3OXk2Um5Gd3NpakhNYUtJWFI1WlYxRG01S2poeXEzWXNURXdzV2d1aG5UQ2J4YTVvNlpJZkxUU3Y2ZUZFWDlxMjBQNndmRzA2YkV0Qmp1Y0pLWDQ5ejVINEw3aG4wMkRGMA?oc=5",
+          "source": "东南网",
+          "published": "2026-11-29T11:39:00+08:00",
+          "summary": "第21届世界非遗大会将于明日在福建厦门开幕- 民生 东南网 第21届世界非遗大会将于明日在福建厦门开幕_7x24快讯_新浪财经 新浪网 全城迎宾！厦门进入“非遗大会时间” 联合国非遗大会举办在即，城市迎宾氛围陆续上线- 中国日报网 China Daily 中国美食将进入联合国教科文组织非物质文化遗产名录 RFI 全球非遗盛会将在厦举办 五大重点活动展示中国魅力 投资厦门",
+          "summary_zh": ""
+        },
+        {
+          "title": "我国大部持续偏暖江南多地或暖到破纪录 新疆北部仍多降雪",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZOWFZS01pQ3RBOTlxN2tGekhuUlFsaXlhV0plYkF1bWJjRUZLSnpUQXJFbFNmbGEzR0VlZ3hVano1eFVhWk1la0NqOVVXZHM2bGw3WTdRaE9wa1h1b0N1cWUxRGwyOXBUSjlJdHJfT1dTZDhVOF8yZmkyU3Y?oc=5",
+          "source": "求是",
+          "published": "2026-11-29T11:21:44+08:00",
+          "summary": "我国大部持续偏暖江南多地或暖到破纪录 新疆北部仍多降雪 求是 在Google 新闻上查看更多头条新闻和观点",
           "summary_zh": ""
         }
       ],
       "ai": [
         {
-          "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-          "title_zh": "专家认为，人工智能实验室面临的“重磅炸弹”启示可能会导致全球混乱",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
+          "title": "Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI",
+          "title_zh": "人工智能与人权：人工智能时代保护人类尊严",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQkNaQVc5dl80NUF0OE9TU0lIZ3ZGU19ZdGN6UHNTMW9mXy1PVVVKMzV5anZ3bTg3TDcyNE9qajRTOWxUaVl1TDZGazI2VGhFM2dZSkNJWHdhN3JKaE5DS1BVME02MDJlbmIwT0VqT1ZDVk5RaTg4M3U2TEFkTWlmeTVXTjQtVFpycWtXeUpxVUtXcG9nSHVFVTM4S1JsZUJUQmFTbDJaSFBQWGM?oc=5",
+          "source": "UNESCO",
+          "published": "2026-11-29T13:39:04+08:00",
+          "summary": "Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI UNESCO",
+          "summary_zh": ""
+        },
+        {
+          "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+          "title_zh": "眼泪与反抗：数学家在一系列人工智能解决方案后努力寻找意义",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUU5cGE3MUZiN29oWXNmVlVxVzJqOVpMNGxHNzVIZGdfSUdZTHNsTmluMDR0WmJ4bnlyaTcya19nRDJqQjgzcTJlb29VV1JpU3VqNGVELUNQWG9kSHZRVk1SMnR4S2Z2cTBwTEdFYk56d2lOeGNIQ0Vjd0dBRXRnakNVV0IxUWpIZTZRSlNXR2JzdTRMTlNNMmtFdFk?oc=5",
           "source": "The Guardian",
-          "published": "2026-11-28T22:37:00+08:00",
-          "summary": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe The Guardian",
+          "published": "2026-11-29T14:00:00+08:00",
+          "summary": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions The Guardian",
+          "summary_zh": ""
+        },
+        {
+          "title": "503B FDA Inspection Surge Driven by Artificial Intelligence",
+          "title_zh": "503B 人工智能驱动FDA检查激增",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUTRsYUM3dmVIOW5TWjA0em53dzNLcUlFSHNkek4yWTlZQXRHWTlZbUpCWDR4Q1ZvQ2FMLU4zTUlwQVFtdDFncHFhc3c2TEh6eWd4aEh2c2R1cWh2dXJZZE4tZElHcTBNS0d0TmY0ODg5aTVyYzdqTEtqRGcyenlkUnVkdW5NeUc2eHN0dEdQRno0bXhjUFBadlNQbnVVQjlMUktsOHRPQVRrODlubmtZNEVteEJUdlNwcld5X1NxRk8?oc=5",
+          "source": "Pharmacy Practice News",
+          "published": "2026-11-29T13:00:35+08:00",
+          "summary": "503B FDA Inspection Surge Driven by Artificial Intelligence Pharmacy Practice News",
+          "summary_zh": ""
+        },
+        {
+          "title": "The Human Limitation of Artificial Intelligence",
+          "title_zh": "人工智能的人类局限性",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUZHX1B3UXJDeWxaVXNjQnE3T1ZUbl9aOG9YWXVvdzg4M1J3aGw4bUxiTzkzRkhOUUwybGphM0NKRGE0czdBcWFxZ24wMURnaldkQWdRZTVwQnNsajVLN3hYZGc4TGdrN21WX3dURVFxVzNzTDBMcm52S1RKWkZMUVhnejh3em01bjVaYXdaTmktUlVzZU05V1VUZGNmRHl5N3Mw?oc=5",
+          "source": "CPA Practice Advisor",
+          "published": "2026-11-29T04:49:25+08:00",
+          "summary": "The Human Limitation of Artificial Intelligence CPA Practice Advisor",
+          "summary_zh": ""
+        },
+        {
+          "title": "Trump says SEC’s Atkins will make the use of the term ‘SI’ mandatory",
+          "title_zh": "特朗普表示 SEC 的阿特金斯将强制使用“SI”一词",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVjRlV2s1a1ZodFl4M0o5blVaTVJGYmVvLUdwWTlhUFBQWVlTamtCT3VUeTlqMDEzRjhSekpSTnJDOUN0R19mS2xDMDRtMHl6UXdnVzFva2FJaUJhS1dIdEJ4R05rRHJLUVZfMVVhbkszc1pvd0M0emZFYldpdWk0Z3hxR1hNZ9IBiwFBVV95cUxQQ2xNSFk2U1lkUzJnNS1UV3lCdEVpY1hxVTRER0VfT2puS1B0SE9IblBvNFpUUGtMS0ZYRjFhaC1uZVgtb2g5WGVCZW0zcDhHZFFRT2NkR25TRXN0QkdFZzlaMFZLb0Q4cHdIdWt0YlQ1ZDNvSWFFTV9SeGZMTktwOFo5VzAwRmpTV2Nz?oc=5",
+          "source": "The Hill",
+          "published": "2026-11-29T05:38:00+08:00",
+          "summary": "Trump says SEC’s Atkins will make the use of the term ‘SI’ mandatory The Hill",
           "summary_zh": ""
         },
         {
@@ -207,12 +243,30 @@
           "summary_zh": ""
         },
         {
-          "title": "Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI",
-          "title_zh": "人工智能与人权：人工智能时代保护人类尊严",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQkNaQVc5dl80NUF0OE9TU0lIZ3ZGU19ZdGN6UHNTMW9mXy1PVVVKMzV5anZ3bTg3TDcyNE9qajRTOWxUaVl1TDZGazI2VGhFM2dZSkNJWHdhN3JKaE5DS1BVME02MDJlbmIwT0VqT1ZDVk5RaTg4M3U2TEFkTWlmeTVXTjQtVFpycWtXeUpxVUtXcG9nSHVFVTM4S1JsZUJUQmFTbDJaSFBQWGM?oc=5",
-          "source": "UNESCO",
-          "published": "2026-11-28T18:34:49+08:00",
-          "summary": "Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI UNESCO",
+          "title": "Artificial intelligence in gynecologic oncology: a scoping review of current applications, challenges, and future directions",
+          "title_zh": "妇科肿瘤学中的人工智能：当前应用、挑战和未来方向的范围审查",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0xFcEQzd0JHWlNLcDVGelNFLVM2RVpqZkRsSV80MkxoN2Y1aXpwUmpNUlNVcTB0R3lKRExHSjlmVVZUWFkzcVVKSWQ3Vk40dzRWODlqcU42bC01VTh3VkFtdWZYNFV6eU9lRW9IUDdvYXpaN1N0UUdva1VnS0lKQUN6VHloYjJnQlBSeUVmSWNlUUNXbkd2WGhzWXJNbjFBN2FtdmF3bWxRZw?oc=5",
+          "source": "springermedicine.com",
+          "published": "2026-11-29T13:45:10+08:00",
+          "summary": "Artificial intelligence in gynecologic oncology: a scoping review of current applications, challenges, and future directions springermedicine.com",
+          "summary_zh": ""
+        },
+        {
+          "title": "Trump erupts at Fox host for not using ‘SI’ when talking about artificial intelligence",
+          "title_zh": "特朗普对福克斯主持人大发雷霆，因为他在谈论人工智能时没有使用“SI”",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTUVQLWVOVXlXRTZVUE84UFVsSWtNa2ZqT3MwMlpXbDYxMHN0MEVRRVE5NmZuc2U5Ykc2MVV3bkRaYU5fU2kyQm1pUnlGcTJ2V3NMZWlWMzJyWWJXYV9SM3ZVUWM2THl1WVR0NGgwMkJ3SGRqc1VUeEl2T2QyT2RXVS1iMDh6ZklvWlBqVEIzUGhkSl9SUWFySE1FV0dvOXFfUzREZFVFRlU3SVRFSzB0b3V1MFNhUQ?oc=5",
+          "source": "The Independent",
+          "published": "2026-11-29T06:45:00+08:00",
+          "summary": "Trump erupts at Fox host for not using ‘SI’ when talking about artificial intelligence The Independent",
+          "summary_zh": ""
+        },
+        {
+          "title": "Study Outlines Architectural Framework for Building Regulatory Compliant AI Chatbots",
+          "title_zh": "研究概述了构建符合监管要求的人工智能聊天机器人的架构框架",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONmc0MU44eEstNWxzYmJ2SG5zcUdiUjBpbG1rMTZ0c0tXT2VvanNVYXB2T1BMZ095aDA0TzBPRmZvVmluNHpHWmx0U0NKbGlxY2xicjd0OGQ0QUlPVWpWOUxlZUxpUmVXQXFDSFJDM3hXX3VSejlEQ1FoMTEtUWdGdXo0MHYtU0hxbjVxWFBheTZxSlBqMFNtWGF3S1FNSkRTUXZzZFRNVXJ1N0FBUkE?oc=5",
+          "source": "Bioengineer.org",
+          "published": "2026-11-29T15:49:08+08:00",
+          "summary": "Study Outlines Architectural Framework for Building Regulatory Compliant AI Chatbots Bioengineer.org",
           "summary_zh": ""
         },
         {
@@ -222,60 +276,6 @@
           "source": "InForum",
           "published": "2026-11-29T00:19:29+08:00",
           "summary": "Guest column: Local news is everything that Artificial Intelligence isn’t InForum",
-          "summary_zh": ""
-        },
-        {
-          "title": "Restricting Artificial Intelligence to Development Stage Preserves Design Students’ Conceptual Autonomy",
-          "title_zh": "将人工智能限制在发展阶段保留设计学生的概念自主权",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUk1XzRzcXN4LXluUlNMU2JwODE1TWlEd2ladlNGWVdYc1d0bVBhZzRldVJGMEZyV3FJM2dMU2ZxYnpEdEdkMnNHNS1KTjlENmpUMFA1SzlpU1NNOWVfUXpqWjNIMS1OcWlHQm45UGpWdV9VTS02Y0haSk1mT0VINWVZejUyRzFEM3FjcXptaDVBdHNKZ1hUbnUxVEV2VlVHUGxDcVcyWEZIZXFvTjNRQUlkSnJVUXN3S1pFZUtKaUNtWkdmeVE?oc=5",
-          "source": "Bioengineer.org",
-          "published": "2026-11-28T22:13:55+08:00",
-          "summary": "Restricting Artificial Intelligence to Development Stage Preserves Design Students’ Conceptual Autonomy Bioengineer.org",
-          "summary_zh": ""
-        },
-        {
-          "title": "OpenAI counter-sues Apple, alleging unfair competition and theft of intellectual property",
-          "title_zh": "OpenAI 反诉苹果，指控不公平竞争和盗窃知识产权",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFNYbVlmZ1RHRnVIY0VPRmtBY2F5dkxlS3d4cnlicVRMeVRhbEhyTVZ0MzY1NnJFeUhNRnFPYTR6WGhQcWJpWDJwZlY1QXZ2QnpBeUlvU3dONE9nSzRiTFNPVEMwa0RlVUk2M3FZTENqWmRFOF9VSXdiRXVoTjZtNVUtbzl6ZDNLMGotNV9UZ0gtd20tbDc5Q0EtODN1amdqYVgyd3pyVQ?oc=5",
-          "source": "Mashable",
-          "published": "2026-11-29T01:03:22+08:00",
-          "summary": "OpenAI counter-sues Apple, alleging unfair competition and theft of intellectual property Mashable",
-          "summary_zh": ""
-        },
-        {
-          "title": "Artificial intelligence and the impending crisis of global cryptography",
-          "title_zh": "人工智能与迫在眉睫的全球密码学危机",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZTFVZVBwUHpVeUNzYnFXODUxRUd5c2loVTRvSTV5TE1mZlZRMWs0WTM3b3R5clFWZDE1UWZ5VXNEMzk0M3NTTVpsTERzTWRJbGJXa3ZpbWZmU25TT1Fkdl9kXzNyQ0xwVlMtMWtaMDlYVE9aNEZMdHA0czRfcWxSRVNHY3Y0R3YtWDZSSzdMVjF1MXBySEVCTzNtZmRKVUVBOFBlZW93?oc=5",
-          "source": "www.lvivherald.com",
-          "published": "2026-11-28T23:45:13+08:00",
-          "summary": "Artificial intelligence and the impending crisis of global cryptography www.lvivherald.com",
-          "summary_zh": ""
-        },
-        {
-          "title": "The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models",
-          "title_zh": "皮肤科医生标准：评估消费者皮肤分析人工智能模型的拟议框架",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNLVNwSWJFaUFLSndEbnk0QVlNUHlZeXc5MXdtZmdxRmxnb21OY2ZQUTY0SjRWa2h3aHJDbzBLWGRNTU0xc3JTcUFrOXpWN3lRSGpKT2dqZEcwRmpNSUJZRUZ4d1BOUF9JbkpDcjhaM2hmbEV0cXFkTldiaXRMOWNJTHduYW1jT0FVMS1yM25PX2kwYXVxZXBydFBzR3hvQ2dkdTdjSEpNMjVXcWhGTlZIYUtiSnc4SkhJajRFR3hETDNJdEJPVUJZYVUyQVNxYkFlVHYxdWpQNzRXdElFbVdzQjNfenh2Ui0xYWJB?oc=5",
-          "source": "Cureus",
-          "published": "2026-11-29T02:10:13+08:00",
-          "summary": "The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models Cureus",
-          "summary_zh": ""
-        },
-        {
-          "title": "AFL-CIO Calls for Worker Protections as Retail AI Shapes Hiring and Scheduling",
-          "title_zh": "AFL-CIO 呼吁保护员工，因为零售业人工智能影响着招聘和日程安排",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVWdnVHJ6OVJpSVFORUM3NlFWbDludFA1UG5ua3JwYVh6S01KeHNPa25BeldoWUk1bmxPZ0stc3NZSHp4cGctUndrb2lKS1hQaVhBRDZlWHg5ODJNU2RlV0tsc2pqd1ZYTTAtNTRiQWtiXzRDZ3pSamh2ZkR0WjBSQWNYNjZycGg5M2Q3OGRqYnBpUzA2T2QweHEtbGxtY0MyRXhEM2dFVmN5LXFKUVR3Q01takRqYXUz?oc=5",
-          "source": "Bitcoin Foundation",
-          "published": "2026-11-28T14:51:29+08:00",
-          "summary": "AFL-CIO Calls for Worker Protections as Retail AI Shapes Hiring and Scheduling Bitcoin Foundation",
-          "summary_zh": ""
-        },
-        {
-          "title": "State Legislature examines opportunities in artificial intelligence innovation",
-          "title_zh": "州立法机构审查人工智能创新机会",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTXY0Q3Q4TGRhdEZrRl9VemlNZ2VjOVlKX0pEVEUyRDFTQ2d1Tjc2T2FmX1VVcnczVWFxR2o4YzVUZ1hRNXlXWk9DTTlUQzByd1ZHWjBOV3V3eDJ6M2lQTUhiQWp6TS14QkxBZWdNTGZHVThIRTlLRndKOXl3djM5TmNsZVNOMDhBUVhKVTlFTXd3R1pFc0ZFZmRMSFJmMXh3aUVEdlRNUEFOY3ZHc3RoQVNPdzNBam1Lb3VJOWtqVjEtUTY4bkxQS0VYYUd1VHc?oc=5",
-          "source": "The Garden Island",
-          "published": "2026-11-28T18:03:00+08:00",
-          "summary": "State Legislature examines opportunities in artificial intelligence innovation The Garden Island",
           "summary_zh": ""
         }
       ]
