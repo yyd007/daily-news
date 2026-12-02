@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "morning": {
-    "generated_at": "2026-12-03T06:37:52.276878+08:00",
+    "generated_at": "2026-12-03T07:18:46.776211+08:00",
     "sections": {
       "worldwide": [
         {
@@ -10,7 +10,7 @@
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meThBYm1lUk16b3haRUlkNEV1UmlVbHBBNzM4aWVQUmVzRl9zWTZUMHlXYXBaUWxqeVFYOTlIOGU1Q0xwOWVvRGxvN1dwOHlLbFVKcGNzVWR5cDg?oc=5",
           "source": "BBC",
           "published": "2026-12-03T06:23:32+08:00",
-          "summary": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say BBC Strike in Kyiv kills 9, damages another European diplomatic building The Washington Post Russian Strikes, Including on Opera House, Kill Civilians in Kyiv The New York Times...",
+          "summary": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say BBC German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv The Guardian Russian attacks across Ukraine kill at least 17, including eight in Kyiv Al Jazeera...",
           "summary_zh": ""
         },
         {
@@ -18,8 +18,26 @@
           "title_zh": "卢比奥警告乌克兰战争蔓延到其他国家的风险越来越大",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFFZmI4ZVJtSUxOUXVBcVRDcmdtN182Z0p1dkg0cktVWEctQ2JCUTJVWWM4dmlEOVVyb1N4cVp4eXRJMmExR193aXh5dkJVSGw3NW5HYUdfc1E4UGJxUi1zMjJ4Q0hJbTdfTkVDNmFDWXlsaHZBb05wWlYxR2xTNDZUd1B3dzIxVlY1aFpEcmtrVzVwVU5OX1o5NEpaTFM1TEE2cmRYRWlNMEFHQy16ag?oc=5",
           "source": "The Washington Post",
-          "published": "2026-12-03T06:18:43+08:00",
+          "published": "2026-12-03T06:30:57+08:00",
           "summary": "Rubio warns of a growing risk of Ukraine war spreading to other countries The Washington Post Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers Reuters Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO PBS Russia’s...",
+          "summary_zh": ""
+        },
+        {
+          "title": "'Every effort' was made to prevent casualties from 'undetected' Iranian drone in Kuwait, Army says",
+          "title_zh": "陆军表示，已尽一切努力防止伊朗无人机在科威特“未被发现”造成人员伤亡",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU3RWTHk0aGZNcmY2UlVnWDN5anYtY0VyZW4wVU15SW0zY2hwRGNFWS1qOHJwcnZoNnJUV2RPOTBSLW50b0xjdkdoTTRaaE1fNXR2b2RVSzVYbWN0dGZUQ3llWFlWQ085OXU0dUNIVnBSRUxBVE13RnlRa1lCS2hKdmt1dDFTSEtQRWtLT25SdnpSLVJPNHJGUXRvSUNtdw?oc=5",
+          "source": "AP News",
+          "published": "2026-12-03T06:21:00+08:00",
+          "summary": "'Every effort' was made to prevent casualties from 'undetected' Iranian drone in Kuwait, Army says AP News Army investigation defends handling of deadly Iranian drone strike after criticism from Gold Star families CBS News U.S. defenses failed to detect Iranian drone that...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Chile fines French runners over damage to ancient hillside site",
+          "title_zh": "智利因破坏古山坡遗址而对法国跑步者处以罚款",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSG04RFltcjEtWXZ3VjhGdTVvVWljdUNVaHkyZzlzZ291VHRaZkRsR3U5TEZvSm5PNUNYeXU1RTFRdEtLSTEtSjltMjlaR1R5UGVOdWpXNVd3TDFtLUR4enkwb090ZGdDR1dsTzNmekp5UUcxU0VJLTlTVXZ1UjJPd0FMT0xIYWIyRFJ0V3ZKRDZpdS1rUGt1TTQ5WXJHNzRHTUJWREFOQzRnUQ?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-03T04:50:10+08:00",
+          "summary": "Chile fines French runners over damage to ancient hillside site Reuters Chile judge frees French athletes held after posing at off-bounds geoglyph BBC Chile fines French runners $50,000 for allegedly damaging famous archaeological site CNN Chile frees French runners who...",
           "summary_zh": ""
         },
         {
@@ -32,33 +50,6 @@
           "summary_zh": ""
         },
         {
-          "title": "14 runners arrested after sponsor posts video near ancient desert artwork",
-          "title_zh": "赞助商在古代沙漠艺术品附近发布视频后 14 名跑步者被捕",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcE8xblJsTlZLcXFGQzJRdzlULTNfZGlBanRSUWk3Ry1KcGJIdUp6aVItMkl3RHdjSUNzc2lyeEliVkR2TlRlRE9ORWtMa2JvT3cwMWhCTEdQUHMtazlGQzBoQkZfeTFrQjkxVnFWVFNGQU5WelNvY3VsSWlDUDdQZkJhMm51VGEzdlFvcTBYenBBTHZ0MVpkWTllTWRlYjc2eDJVZUJtS010aVR4NExBRFVfcmR5R25R0gHMAUFVX3lxTE16WUkyTmVMa3JaeFdNb0dPdTZ1clVFa3kyazIzQzVFS1dmRlBoREd6SWFuekVrUk1udW1BM2J0Z2RWcEx3ZzlwdnZQTjBqa1RqZ1gwMklYSW9UWlFkckRXN2tSQkh5bnI4OHNBTHNuQ1hyUk9oWWo5TTRpLURwZzg4amstUEZic2daY09DMFZ1WVdSN1dqcWFIZXNsTHI3Vjg0aUk5NVZ3UEZfbjN4eFNWb0RNZHctSDgtaU9tRHdqXzZCOEF3MzhWcG1RMQ?oc=5",
-          "source": "Cleveland.com",
-          "published": "2026-12-02T21:30:00+08:00",
-          "summary": "14 runners arrested after sponsor posts video near ancient desert artwork Cleveland.com Chile judge frees French athletes held after posing at off-bounds geoglyph BBC Fourteen French Runners Allegedly Filmed a Promotional Video on a Hill Bearing an Ancient Geoglyph in Chile....",
-          "summary_zh": ""
-        },
-        {
-          "title": "UK arrests two on suspicion of aiding Iranian intelligence",
-          "title_zh": "英国因涉嫌协助伊朗情报而逮捕两人",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPR2Q1dXJaWjRHTjUxVjl3V19vbGdpTi1KeW81ZTVlVWpBakw5MGpoaEU5eTZKVXV0ZTU4NFRGbThqeDNoc0VuMkxSMXRORC1oZGc?oc=5",
-          "source": "Iran International",
-          "published": "2026-12-03T01:45:00+08:00",
-          "summary": "UK arrests two on suspicion of aiding Iranian intelligence Iran International Two arrested in UK on suspicion of assisting Iran BBC British police arrest 2 in London suburb on suspicion of aiding Iranian intelligence AP News UK police arrest two on suspicion of aiding Iranian...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Spanish Police Ask to Investigate Pedro Sánchez",
-          "title_zh": "西班牙警方要求调查佩德罗·桑切斯",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNXzdTUndNLUNQMmMxVjRUX1BMS2hVdWF5T1NseEw5RFpwNWxoSTBraTFLb3hibHNGOXBHNTZLRElRS0FoZnV2X2YyT2EzczI0b2xsWnBtOEVLMEF5aWV5UHVCbGJqbU80U3BHbzBCdHdVV3hON3RLaElGX25ZcEJJcnhyVHJ5SnM?oc=5",
-          "source": "The New York Times",
-          "published": "2026-12-03T03:10:54+08:00",
-          "summary": "Spanish Police Ask to Investigate Pedro Sánchez The New York Times Pedro Sánchez denies role in alleged plot targeting corruption investigations The Guardian Pedro Sánchez faces investigation over ‘plot’ to foil corruption inquiry The Times Sanchez involved in plot to disrupt...",
-          "summary_zh": ""
-        },
-        {
           "title": "Two Elderly Israeli Rabbis May Decide if Netanyahu Is Ousted",
           "title_zh": "两位年长的以色列拉比可能会决定内塔尼亚胡是否被驱逐",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSl9GazM0V1BXbWhDQm1TVVBwLTBzam9qRUJZY21mc2hvWHhCVnJhbVpCMVBVU3Jyc2xfTGZUMVQ1R2tyQlcxSjRXNXphNGtvbHU5aDNSMHQ4SVUzQzhqWHJ2QVhrbWJnTkk1aGVTWGFqcUhvQ25kQ3Q5eXl4WXJHUWNKWHpWdDBUbllQZG9KSmtxMFFPaUNFNUNYd1pONEZtZEE3VF93?oc=5",
@@ -68,41 +59,59 @@
           "summary_zh": ""
         },
         {
+          "title": "Russia Seeks to Prioritize State Fuel Supplies After Refinery Strikes",
+          "title_zh": "炼油厂罢工后俄罗斯寻求优先考虑国家燃料供应",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY3k0VTZNLWhFMzBCcDRuQVc5NTdXODNWQnppZkNDMjhRa0FjSVB3c1VIem96SWN2cTdBc1lidVB5blo1VkNINHhWd19vOWVNdjFUeDVZQ0tPcE9yNHB3VE9JajNYWlRuam1VT1NmV3k4N2VQVDZEVEZzNEhPVXNxVnVNSk94MnA2ckNKRVh0Qnhrem94bWNZT2pnQ0N5azI2aDZ5dHd3QUlmTXBtOUd5bGg1djRMLTJvbEs4?oc=5",
+          "source": "The Moscow Times",
+          "published": "2026-12-03T00:13:05+08:00",
+          "summary": "Russia Seeks to Prioritize State Fuel Supplies After Refinery Strikes The Moscow Times EXCLUSIVE: Russian gasoline output falls 24% in November as drone attacks hit refineries, sources say Reuters Diesel Powerhouse Russia Ramps Up Imports After Drone Strikes Bloomberg.com...",
+          "summary_zh": ""
+        },
+        {
           "title": "41 elephants found dead in Botswana, apparently from lack of water",
           "title_zh": "博茨瓦纳发现41头大象死亡，显然是因为缺水",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WVThsLUItS3V3V01hMGxHZTJocmtBX1FnUWRQS3ZxcVRrUmZtN3Q0TGtvbHZpREs5dU1mVG4wQ01SZjRSNkUwWUdsQmVBTkdzbHNITXhSa1NudUlOTDZzOXNocWdhODM0TzRWa3JuQXRlTGs?oc=5",
           "source": "CBS News",
           "published": "2026-12-03T04:00:58+08:00",
-          "summary": "41 elephants found dead in Botswana, apparently from lack of water CBS News Forty-one elephants die of suspected thirst in Botswana France 24 41 elephants die in Botswana’s Kalahari reserve, water deprivation suspected A News Water System Failure Kills 41 Elephants in...",
+          "summary": "41 elephants found dead in Botswana, apparently from lack of water CBS News Forty-one elephants die of suspected thirst in Botswana France 24 41 Elephants Found Dead in Botswana Newser Water System Failure Kills 41 Elephants in Botswana Reserve cwibc.co.id 41 elephants die in...",
           "summary_zh": ""
         },
         {
-          "title": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial",
-          "title_zh": "“看看他多么自鸣得意”：被杀菲律宾人的亲属观看杜特尔特审判",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2JwVFhMNDM4VFBxaF9nMnp4YUJKWmZNbklDU3lNWDhuVDFMQTRfaXp0dFlkdzlUSnIzUWUwRGlMYVUxQmZxV3E1QnhTdlVTWXFXNFRSbXcxRVhfY3NVOHNaRWFRYjN6QWdGS0ZvMlNXaTlYQ25tYWlvZTZTb084emIxZlFCTGFZUi1UVEdlc1dvdGNDRlE?oc=5",
-          "source": "The New York Times",
-          "published": "2026-12-02T22:37:05+08:00",
-          "summary": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial The New York Times Duterte trial opens at International Criminal Court | International Criminal Court Duterte made Philippine population safer, defence lawyer tells ICC trial Reuters U.S.-Sanctioned...",
+          "title": "NATO: 'No consensus' on shooting down Russian missiles over Ukraine",
+          "title_zh": "北约：就击落乌克兰上空俄罗斯导弹“没有达成共识”",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZU9sMVl0YzhWRV9oV00zeF9kX0JKaEY3RGpSM3M1TjNreUMxY0c3ZzkwYl9MQnp5eEo0b0U2MjJBSHRIeS1oX2lJR1pZY2s1MVZaeTRIZHlIV0RRSnBIc2g5dWxWaEJHUDUwdHViX21DUG04SEV4Mm5wMFVfZmVjMkV5Sl80bkhHN2EwQ191b1A0NHBKT1BvQl9kMFJfTlB3b2c?oc=5",
+          "source": "DW.com",
+          "published": "2026-12-03T01:38:24+08:00",
+          "summary": "NATO: 'No consensus' on shooting down Russian missiles over Ukraine DW.com NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders WSJ Russian missile incident in Poland poses a new challenge to NATO as allies mull how to respond AP News U.S. Weighs...",
           "summary_zh": ""
         },
         {
-          "title": "Zelenskiy, visiting troops, says Ukraine halted Russian advance on Zaporizhzhia",
-          "title_zh": "泽连斯基视察军队称乌克兰阻止了俄罗斯向扎波罗热的推进",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ2hXcmoyWFI1bWRSQk8yNnhlTVBEbXRNX1pZRFhvRnZ5clh2cHc5YUxGWjMzbERRamdLd0ppUFRIOVRnYXVHSGFzVlowLWYya3BMMzBpcFhlT2hzT0VDNUdBc1dLV253bGF5U2ZyclZ4cHA1aV94WTBXRUFraEFYNFdYY3ZkTW5tLS1EbVJLbEE5WWU2TVprZU9aTkdaMnAxSkkxd25McFQxbWEyQ3h5ajVjQjRQQW5TaUJmUzFieE8?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-02T23:22:45+08:00",
-          "summary": "Zelenskiy, visiting troops, says Ukraine halted Russian advance on Zaporizhzhia Reuters Ukraine Goes After Russia’s Bomb-Carrying Warplanes—10 Destroyed in a Month, Zelenskyy Says UNITED24 Media Zelensky visits 128th Brigade command post in Zaporizhzhia sector Ukrinform...",
+          "title": "UK arrests two on suspicion of aiding Iranian intelligence",
+          "title_zh": "英国因涉嫌协助伊朗情报而逮捕两人",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPR2Q1dXJaWjRHTjUxVjl3V19vbGdpTi1KeW81ZTVlVWpBakw5MGpoaEU5eTZKVXV0ZTU4NFRGbThqeDNoc0VuMkxSMXRORC1oZGc?oc=5",
+          "source": "Iran International",
+          "published": "2026-12-03T01:45:00+08:00",
+          "summary": "UK arrests two on suspicion of aiding Iranian intelligence Iran International Two arrested in UK on suspicion of assisting Iran's intelligence service BBC UK police arrest two on suspicion of aiding Iranian intelligence Al Jazeera British police arrest 2 in London suburb on...",
           "summary_zh": ""
         }
       ],
       "china": [
         {
-          "title": "首次21响礼炮、国宾规格接待金正恩 北京图朝鲜什么？",
+          "title": "习近平和彭丽媛同金正恩夫妇茶叙",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuMmlKU1hsSXFKalZSY2czX25XdjZCbTlibjVPbVR1OW9EN000RV9VSFpwcFRZTFF0QS1sQW54bVdhdEljV0NEQ2FBYVcxUUlUUVBqVlFBaC13aHBiTVM1SkFBZ9IBZkFVX3lxTFBtM0RhOHV5UFRQakFTQ0x5OC0zTm84RjJ2Ny1nRV9vQzFfZDlGX2N5SWlURVUwTGRxT3o2M1ptc2E5WWFwYWxZT2tudlJGaFR1N2Q2YjIxYm9CRlBQSWdPU2FSNW5jdw?oc=5",
-          "source": "美国之音",
-          "published": "2026-12-02T22:46:20+08:00",
-          "summary": "首次21响礼炮、国宾规格接待金正恩 北京图朝鲜什么？ 美国之音 在Google 新闻上查看更多头条新闻和观点",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yZVMyMUE1N2FvMEd2X01INVlOS1FMaTREWnRCOF9WN1BYT0x3Ykc0S1pUR3ZSYldILXU1WXdrcWhEMVFiVjhQNVlITjNqMXRnYVA3dlpwWnIwT3BkR3NMWFBZUDdKandOWkVMRTJJOA?oc=5",
+          "source": "人民网",
+          "published": "2026-12-03T06:17:00+08:00",
+          "summary": "习近平和彭丽媛同金正恩夫妇茶叙 人民网 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "黎巴嫩前总理谈中国包容性发展 理解独特发展理念",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MT1l6U2NXWURDaG8yUmN4VXZxc01mUDRvbmUyZEdwRlg0azBUanJ6Mi1xOXRMcGdtTFgxVkV4b2FBTEVoX0ZudWdBMDRFaDlQeWdkOVVkWVZvaGJxSFZqQWltTEtOQng0SXVoaUNGTXE?oc=5",
+          "source": "中华网",
+          "published": "2026-12-02T22:33:25+08:00",
+          "summary": "黎巴嫩前总理谈中国包容性发展 理解独特发展理念 中华网 习近平复信“读懂中国之友” 人民日报 原中共中央党校副校长李君如：让世界读懂中国发展的确定性 ThePaper.cn 郑永年：高水平开放不等于被动接受，中国可以制定高于西方的规则 观察者网 三国外宾：中国发展带来机遇而非冲击 中国日报网",
           "summary_zh": ""
         },
         {
@@ -111,25 +120,25 @@
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PbXNtWjBwanBja1VpZ01XQ3hnNUVIME9zdnZqNkY1blNUMmEwWXVXbER2LU1iR0tzMWFZZ3dVQW9yX1VnSUFRSjJoSTNqRkp6Y2N2STFZS21CNFRPX3E0X3lFZTVHMk5Oc0lOblhUbVJZbjRlbjFEQnc0VnRWX0E?oc=5",
           "source": "新华网",
           "published": "2026-12-03T05:45:07+08:00",
-          "summary": "伊朗外交部：伊朗有权反击美国海上封锁 新华网 伊朗外交部：我们有权反击美国海上封锁 凤凰网 伊朗议长：美军解除封锁是霍尔木兹海峡开放前提 新华网 伊朗武装部队总参谋长......_7x24快讯_新浪财经 新浪网 伊朗高官：伊朗正经历通货膨胀，部分民众对通胀和汇率问题感到不满，但伊朗人绝不会选择屈服，就算吃土，也绝不会交出土地 Sohu",
+          "summary": "伊朗外交部：伊朗有权反击美国海上封锁 新华网 伊朗外交部：我们有权反击美国海上封锁 凤凰网 伊朗议长：美军解除封锁是霍尔木兹海峡开放前提 新华网 伊朗武装部队总参谋长......_7x24快讯_新浪财经 新浪网 伊朗最高安全官员：如果美国重启战争，伊朗将制造美国的“经济危机” ThePaper.cn",
           "summary_zh": ""
         },
         {
-          "title": "2026年“读懂中国”国际会议在广州举办",
+          "title": "持之以恒推进政法领域全面从严治党 锻造忠诚干净担当的新时代政法铁军",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjdTeEVGMUh2YUFhaU9YMEo4dm9HUmVST2syTzFjcGRRQXdod3Z3eDhfaHRsNVRqRGxKSVY3SjU4dDJqRk40MU41WUJYbmdnY1hQaHJrcE51ck8tel9taW1OdVJiRDFDYkRwRU9aVlFnNmM4VHVMcHV1aHFPWm1kbTNCMlVFQQ?oc=5",
-          "source": "新华网",
-          "published": "2026-12-02T17:26:25+08:00",
-          "summary": "2026年“读懂中国”国际会议在广州举办 新华网 习近平复信“读懂中国之友” 人民日报 原中共中央党校副校长李君如：让世界读懂中国发展的确定性 ThePaper.cn 郑永年：高水平开放不等于被动接受，中国可以制定高于西方的规则 观察者网 三国外宾：中国发展带来机遇而非冲击 中国日报网",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xODRFbE9qaWZ6cFdWc05PbmNKSVRicjJmSUQ0VlBYbTJXT3g0bV9kUkxTWm5JVVB2R3BYcGpGdm1HWnBHakpQcTg3ZHRrU3JXdHlKa2VHb2hyajN3SkVISw?oc=5",
+          "source": "光明网",
+          "published": "2026-12-03T04:15:00+08:00",
+          "summary": "持之以恒推进政法领域全面从严治党 锻造忠诚干净担当的新时代政法铁军 光明网 顺义区学习贯彻党的二十届五中全会精神宣讲报告会举行_各区热点_首都之窗 北京市人民政府门户网站 黄建发人民日报撰文：加强干部管理监督 ThePaper.cn 田培炎主讲“形势任务报告会” 宣讲党的二十届五中全会精神 人民网理论 学习贯彻党的二十届五中全会精神县委宣讲团动员会召开 Sohu",
           "summary_zh": ""
         },
         {
-          "title": "第十六届中国航展前瞻 三军齐亮相新装备首秀",
+          "title": "歼-35A、歼-20A、歼-16、运-20B、运油-20A……第十六届珠海航展，攻略来了！",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EbDZ4OGZzZmtlZWFBZm5yR1ZKTGtwTnZFUE9VeHhiMGt0ZTF3UmFuUEs2X0NMZ25RTzM4MkdmZmg4QWE3bmhDREhZX2Mwc05ZMUpYcnYxZ0UzY1l3WWc0SXZjWTJrOVNSTENIdXdSS2s?oc=5",
-          "source": "中华网",
-          "published": "2026-12-03T01:54:56+08:00",
-          "summary": "第十六届中国航展前瞻 三军齐亮相新装备首秀 中华网 空军发布第十六届中国航展主题曲《长空王者》 新华网 珠海航展：空军多型战机展开适应性训练 中国青年网 于适眼里的不服输，藏进了试飞员邓放的骄傲与柔软|于适|邓放|长空王者_新浪新闻 新浪网 小新说丨歼-20A、运-20B首秀 珠海航展释放哪些信号？ 浙江新闻",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OcFM4RVJSdjVTTk9rN2licXFkQTZLSUR6WnMtUXBNVkktekVFQklvSDd1TDZONllyRTAxclNIUkpVci0wZEJoTXFCNzhvUUhWTkV4aHVONUQ2NU9JVXUtTjBpN3lJa1Ja?oc=5",
+          "source": "中国新闻网",
+          "published": "2026-12-02T20:14:22+08:00",
+          "summary": "歼-35A、歼-20A、歼-16、运-20B、运油-20A……第十六届珠海航展，攻略来了！ 中国新闻网 珠海航展：空军多型战机展开适应性训练 中国青年网 于适眼里的不服输，藏进了试飞员邓放的骄傲与柔软|于适|邓放|长空王者_新浪新闻 新浪网 空军发布第十六届中国航展主题曲《长空王者》 新华网 小新说丨歼-20A、运-20B首秀 珠海航展释放哪些信号？ 浙江新闻",
           "summary_zh": ""
         },
         {
@@ -142,21 +151,12 @@
           "summary_zh": ""
         },
         {
-          "title": "审计揭部分高标准农田问题：规划不当、管理不规范、管护不到位",
+          "title": "读懂中国大会对话热议中俄美元首深圳会晤",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wUFM1VnJyNGo3eUNFRnhlUks1NXpRWGZsMExmT1Z0RGRLdUpTQXAwOUhWbEZLelVmV3pWRGFUbFV3VnBVVnlVcjFMRE1RLXlGS3Nj?oc=5",
-          "source": "第一财经",
-          "published": "2026-12-03T03:44:21+08:00",
-          "summary": "审计揭部分高标准农田问题：规划不当、管理不规范、管护不到位 第一财经 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
-          "title": "中国驻美大使：中美元首“深圳之约”为两国关系提供新的战略指引",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1reXVXYkp0Q1diNlE1Y3pTZU9JYzlYdEI3X2FfdWVWUlB1QmtSMjVUN0ZlZk1ERUxFTXpidExoTXlEOWFhLTNCbEM1V2NmVW5jSHlnbjNBUVIzRUFRVzZNaGhmN1ZOVWVE?oc=5",
-          "source": "中国新闻网",
-          "published": "2026-12-02T22:29:39+08:00",
-          "summary": "中国驻美大使：中美元首“深圳之约”为两国关系提供新的战略指引 中国新闻网 大国关系缓和本该众望所归，为何有人反而倍感焦虑？ 凤凰网 中俄美元首历史性会晤为什么在中国？释放什么信号？专家解读 Sohu 文章精选 清华大学战略与安全研究中心 驻巴塞罗那总领事孟宇宏在《三角报》发表署名文章《大国的时代担当》 中华人民共和国外交部",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IZ2VkdmpWTkdmd2pnZlRWUk1JTU92NjVzQjBuYjZrcUYwOHNOZ1pJX1RhZ3lhYmJXUTFSdXRRS283eDZXNF9OWFRwQ1o1YmQwZjZqcWhqdUlVWkVNUWc?oc=5",
+          "source": "同花顺",
+          "published": "2026-12-03T00:33:46+08:00",
+          "summary": "读懂中国大会对话热议中俄美元首深圳会晤 同花顺 大国关系缓和本该众望所归，为何有人反而倍感焦虑？ 凤凰网 中俄美元首历史性会晤为什么在中国？释放什么信号？专家解读 Sohu 文章精选 清华大学战略与安全研究中心 驻巴塞罗那总领事孟宇宏在《三角报》发表署名文章《大国的时代担当》 中华人民共和国外交部",
           "summary_zh": ""
         },
         {
@@ -169,25 +169,34 @@
           "summary_zh": ""
         },
         {
-          "title": "全球媒体聚焦丨中餐申遗成功中国饮食智慧被世界看见-中国吉林网",
+          "title": "全球媒体聚焦丨中餐申遗成功 中国饮食智慧被世界看见",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOaTctRmNZdXEtOVVzdExsOVJNcG43WWVFZi1nRk4yMnE4RXQ2d2wyQUlEWmdkVHp0Zm5pczBBbHpjVTVOMEdycGJRS0hDLVJkNkg3SVZvN3NsWUVm?oc=5",
-          "source": "第一新闻",
-          "published": "2026-12-02T21:21:00+08:00",
-          "summary": "全球媒体聚焦丨中餐申遗成功中国饮食智慧被世界看见-中国吉林网 第一新闻 中餐，“舌尖上”的中华文脉 新华网 我国“非遗”最新全家福，来了！ 上海热线 一日三餐,何以成为世界读懂中国的窗口 新浪财经 一箸起，五洲香：世界共品烟火中国 中国日报网",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9saGNtXzZzVTM2anBGZC1pbTZuTWh3aFdVTno4UldlUnJRUnlLeUh5aTYwVGMyZXVjYXlFTXNuR2NxMEh2YUJaaXBJamtEN2x3M1ZVUldRVjg0YXFEZzJUYVlCbnNvbG0y?oc=5",
+          "source": "中国新闻网",
+          "published": "2026-12-02T22:05:24+08:00",
+          "summary": "全球媒体聚焦丨中餐申遗成功 中国饮食智慧被世界看见 中国新闻网 中餐，“舌尖上”的中华文脉 新华网 这些冬日风味，接续你我的乡愁（神州看点） Sohu 为国际非遗保护事业贡献中国智慧 新浪财经 一箸起，五洲香：世界共品烟火中国 中国日报网",
           "summary_zh": ""
         },
         {
-          "title": "世界艾滋病日丨普及防艾知识 守护健康家园",
+          "title": "内蒙古“九五”普法规划出台",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnWmdSdTMzQXRjdHNSeFlDX1VTenlFMXdOWXRsZklOZ2dMSUJFY2JHTUlQWmZkdWRKbUsxeHJvUm1oaTIyNWVtVDFjRjg1Y2F4M3pkRjB3TUZpNHlQRmlwblNSb0VjU1JhNXdOYkZUck5EZw?oc=5",
-          "source": "https://www.aksxw.com/",
-          "published": "2026-12-02T16:37:52+08:00",
-          "summary": "世界艾滋病日丨普及防艾知识 守护健康家园 https://www.aksxw.com/ 刘国中在北京调研时强调 持续抓好艾滋病防治工作 不断巩固提升防治成效 北京市人民政府门户网站 广东艾滋病新报告病例数连续五年下降|广州医科大学|广东省|广州市|全省|检测_手机新浪网 新浪财经_金融信息服务商 “事前事后”防艾滋 ThePaper.cn 第39个世界艾滋病日，成都疾控提醒：健康是一切的起点 凤凰网",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOE4xeGVQQXFNZUx0MXpfSUdYUXpFeml5TUQ1U3REUlZYZnQ1TDN3RHQtbk1oeXZ6a2FqYUlEOS14RjJhZXVJYkVNeU8zMjQtVXNzMEhhMGhFSWJNZFczelZGVnd6LUlQdkthQUcyY0o5eExCOEFWRnhXNk1kcEMtWkg0QVlERWdITEwtWQ?oc=5",
+          "source": "Sohu",
+          "published": "2026-12-03T04:00:57+08:00",
+          "summary": "内蒙古“九五”普法规划出台 Sohu 【央视快评】推动建设更高水平的社会主义法治国家 新浪新闻_手机新浪网 法治宣传教育走进千家万户（法治头条） 人民网 从“活动式”走向“常态化” 普法育人同谋划同推进——湖北科技职业学院法治实践育人案例 中华网 普法进终端 守法促经营 ——宁陕烟草开展零售客户普法宣传活动 中国日报网",
           "summary_zh": ""
         }
       ],
       "ai": [
+        {
+          "title": "How artificial intelligence is offering new hope for stroke patients in Alaska",
+          "title_zh": "人工智能如何为阿拉斯加中风患者带来新希望",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVdFUzcHZyS2JySUZDdjAzRGNsdkRJMnhTQkZNd0EzaWZhSTFHd2MzWkI2UjlzSkc3dEdHRTNCME5sc1BrWlJGTjAyNF85Nkw5T3VjMmhpRnhrRExOaHItMWJrUnpCZw?oc=5",
+          "source": "University of Cincinnati",
+          "published": "2026-12-03T06:41:15+08:00",
+          "summary": "How artificial intelligence is offering new hope for stroke patients in Alaska University of Cincinnati",
+          "summary_zh": ""
+        },
         {
           "title": "Artificial intelligence and the future of public opinion research",
           "title_zh": "人工智能与舆情研究的未来",
@@ -198,21 +207,30 @@
           "summary_zh": ""
         },
         {
-          "title": "How artificial intelligence is offering new hope for stroke patients in Alaska",
-          "title_zh": "人工智能如何为阿拉斯加中风患者带来新希望",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVdFUzcHZyS2JySUZDdjAzRGNsdkRJMnhTQkZNd0EzaWZhSTFHd2MzWkI2UjlzSkc3dEdHRTNCME5sc1BrWlJGTjAyNF85Nkw5T3VjMmhpRnhrRExOaHItMWJrUnpCZw?oc=5",
-          "source": "University of Cincinnati",
-          "published": "2026-12-03T02:10:35+08:00",
-          "summary": "How artificial intelligence is offering new hope for stroke patients in Alaska University of Cincinnati",
-          "summary_zh": ""
-        },
-        {
           "title": "News - Hospital staff learn advanced tools in artificial intelligence",
           "title_zh": "新闻 - 医院工作人员学习先进的人工智能工具",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbC16X1kyc1VUTkd1emZuYmV4V0hLNUppZVNaSUQwNWcwV0pNeUtia2YtbFJuS180aERwR2dhd0lSTFltcGo2NEtjTUZabS1SSUJtYmNiREhlbUExdUs3OHlhWkQ0WkFyQldZT1U5WG4wY2x3T09VVUxxZ3YwREpDM3lsLWczOVloTVZnMTlvZHBXVXlPeV9VVkVFUUk?oc=5",
           "source": "DVIDS",
           "published": "2026-12-03T05:27:00+08:00",
           "summary": "News - Hospital staff learn advanced tools in artificial intelligence DVIDS",
+          "summary_zh": ""
+        },
+        {
+          "title": "US senator calls artificial intelligence a ‘national emergency’",
+          "title_zh": "美国参议员称人工智能为“国家紧急状态”",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONU9yY0Z6dGJxaV9lakZVUmJoQXJweW95dDBHR3pUVnU0YkxHVTZDWXZvdUc2eEVnMnRhLUhZYjJtbE1oUnJDQWxwMlRpSTVtTkJjdzY2ZVFZSFZwVHBTaGpYbTl0eDNTRjVZSENXR2tyakdtc19mLUJBYTlRWlk4UmZuMkdyZGEwaXNld1RjYnJGX004R1VXX1lrSGlBekpiTzd0SHAwbw?oc=5",
+          "source": "Anadolu Ajansı",
+          "published": "2026-12-03T07:11:20+08:00",
+          "summary": "US senator calls artificial intelligence a ‘national emergency’ Anadolu Ajansı",
+          "summary_zh": ""
+        },
+        {
+          "title": "Artificial Intelligence Used to Find Potential Lung Cancers in Patients Not Being Screened",
+          "title_zh": "人工智能用于在未接受筛查的患者中发现潜在的肺癌",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORXFNVWZkZElrVGZRSjJYVkVNUmRMRy1fcUp3QTgyYmw0LW5hSG4zazhDbi1aZ2VGOGtRUDFSd2xaaU9yRFpuTVkyUmJjRnR0blUtcnl3UWZpMnlkNDhETWtsWEVVX1gyZFU0LUVJYnczcTg4UTNuV3RqQ2tvdm1aQmpsRHJ3cEpPVVJuanFZR0docVhjWmVaejE0cXAtZnNrSW13SzlnMHU2YTR4WDVKYUp6Tk1hZnVXcTFrV0tWZ1VsRzN0dnhia3NzTXZoUkYtOG93bVNn?oc=5",
+          "source": "Florida Hospital News and Healthcare Report",
+          "published": "2026-12-03T07:04:17+08:00",
+          "summary": "Artificial Intelligence Used to Find Potential Lung Cancers in Patients Not Being Screened Florida Hospital News and Healthcare Report",
           "summary_zh": ""
         },
         {
@@ -243,39 +261,21 @@
           "summary_zh": ""
         },
         {
-          "title": "AI can make healthcare more efficient. But should it?",
-          "title_zh": "人工智能可以使医疗保健更加高效。但应该吗？",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeWxPUklnSE96TXd6S1JNdmVmdG9QZ25yNlVuQ3J1LUJXd2NvUjJ4UEl6a1lndUd5c3hjVWtjTFA3MDRkbkMxcktuYU5GcFBFcGtNVmc2aE5EbzZPQ1YxdHUwNUVEZGx0RnYteGxrbXhXWkI4el82am9LWHBuMW16RU5LVnJicThHSXhDQWNONDZHLU5jcC0zNg?oc=5",
-          "source": "Texas A&M Stories",
-          "published": "2026-12-03T03:08:26+08:00",
-          "summary": "AI can make healthcare more efficient. But should it? Texas A&M Stories",
-          "summary_zh": ""
-        },
-        {
-          "title": "AI companies will likely come under EU financial supervision, regulators say",
-          "title_zh": "监管机构称人工智能公司可能会受到欧盟金融监管",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOelp3SUFfSGY3ekJjcDZUNkF2WS1nZ3g3ZzhxN2plbWdOX0V3NDUxVi1UWUFSMmpkVFdxeWJ5a3RndEJxaTVqNVM2cGpmQm45a3RVT1FLd0U5Zk0xSHhsanNuQzR3TnlSNXU4Wk9NRnFRNFliZkk2Q1BBbnF1YmVkZ3hoSUg0eFlrZGJIUXhQdGlKR3VqYjJqOGl4V3JPbnhzMFVjbTlaZFVxT2UyTGpVZFVuOWRmZGg3dFFsVkVUUTB5QVBTM0NF?oc=5",
+          "title": "Character.ai to sell app and ongoing business for $24.7 million cash",
+          "title_zh": "Character.ai 将以 2470 万美元现金出售应用程序和持续业务",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN1V1aWlOSWE3SjMzbXJsRUotZElKaVo3QjdRMlNJN1RCcjdCaXN3Zm11ZVlDLVVkLVVfRkVpcFBQemdmWU1QNzBNdVdna1VPTU1BanlBMl9jUjJENERYVS1adFBObXlSRUtZRUs5YXNPZHFoMGtha0hYbzlXVmo1eHo1QmZYM001ejVDWmhfVGRMTDRRZmI4RGt5XzZRUWZRMkg2Q21oUU02ZV9xdkY4?oc=5",
           "source": "Reuters",
-          "published": "2026-12-03T01:24:29+08:00",
-          "summary": "AI companies will likely come under EU financial supervision, regulators say Reuters",
+          "published": "2026-12-03T06:25:43+08:00",
+          "summary": "Character.ai to sell app and ongoing business for $24.7 million cash Reuters",
           "summary_zh": ""
         },
         {
-          "title": "Technology creates monsters. The impact of artificial intelligence on work",
-          "title_zh": "技术创造怪物。人工智能对工作的影响",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdF9LZU1LbGNxYmNjTE9NVXZqRk9ya2F6VkhYZmdyLUhIbTZseGVMcnV3b3BzQUU4M1VhbW04UkVxM1IteE44V2JPQi1yaEJPelhsVnZ0am05VDVVRkJTWi1aY0kwanVrMmxzYnRNVEYxUWRGYjZsLVloY2ZJNzc3NnI4VDdLUzhoYjA0ZDQtSnNIZUpyaWdnc2VTaTM4NEhwMXRZeC1FZEZoOGNt?oc=5",
-          "source": "International Viewpoint",
-          "published": "2026-12-03T05:32:23+08:00",
-          "summary": "Technology creates monsters. The impact of artificial intelligence on work International Viewpoint",
-          "summary_zh": ""
-        },
-        {
-          "title": "Valparaiso University Receives $5 Million Lilly Endowment Grant for Responsible Artificial Intelligence Stewardship Project",
-          "title_zh": "瓦尔帕莱索大学获得 500 万美元礼来捐赠基金用于负责任的人工智能管理项目",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUm5pR2ItbkVFaXZkTU9idzN2ckNLaXRMQS1ycDhQZ19fZ19PdFEtSkVhaENEZWVSMG9KQ3hDR2pzR3I3SV90Zi0yVWFPUERNSFRtcnhXWkNodXowSWJsM3ZzOUlFb2o2cUR3aFU1a1RhclVBR2JWMDg0S29SSm0xT1VSUDFkWUlEUExSUHlXNnVzXzVmZ1dHVjNtLXpkLWkxNFhJakxhQ3prMnlfd3NqMG1qVzB0d2gzazhJeS1lXy05bWlKbDZ3OXc5bEtsTVZhSHRRM3hTNUh4LWVJOTluV0NyZEk0U3VoSEEzWjFXUW92X1NkREE3TDZKWQ?oc=5",
-          "source": "GreatNews.Life",
-          "published": "2026-12-03T01:43:03+08:00",
-          "summary": "Valparaiso University Receives $5 Million Lilly Endowment Grant for Responsible Artificial Intelligence Stewardship Project GreatNews.Life",
+          "title": "Will access to artificial intelligence become a human right?",
+          "title_zh": "获得人工智能会成为一项人权吗？",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdi0zcDNzTU1iR01xanY0LURBVmlkTTdUMzdZNTNYMzkxM1RGZFluRU5aeVRCRE85T1BUN2VBOUROTjZSZm42bXNnYXFlOFJGNHIwUUxBVjdwbVhxS2tVX1dnRFF1VXJ6TEQ5MHAtQ3RCZ1M1eFI1Q1NPRURIaTdXU1FjTlAxNXRxVWl3MXlJWGVwMkU3TnM4ajMtMTZnRnpC?oc=5",
+          "source": "Digital Journal",
+          "published": "2026-12-03T06:17:10+08:00",
+          "summary": "Will access to artificial intelligence become a human right? Digital Journal",
           "summary_zh": ""
         }
       ]
