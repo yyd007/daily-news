@@ -1,9 +1,18 @@
 {
   "date": "2026-12-05",
   "morning": {
-    "generated_at": "2026-12-05T03:40:23.823116+08:00",
+    "generated_at": "2026-12-05T03:52:31.373685+08:00",
     "sections": {
       "worldwide": [
+        {
+          "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+          "title_zh": "俄罗斯主要核武器研究中心爆炸造成5人死亡，但官员称没有辐射泄漏",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5",
+          "source": "AP News",
+          "published": "2026-12-05T02:55:00+08:00",
+          "summary": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked AP News What is Sarov, and why is it central to Russia’s nuclear weapons programme? Al Jazeera Five dead at Russian nuclear arms research facility after ammunition explosion...",
+          "summary_zh": ""
+        },
         {
           "title": "How an Omani smugglers' cove became front line in Iran's war on shipping",
           "title_zh": "阿曼走私者的海湾如何成为伊朗航运战争的前线",
@@ -14,39 +23,30 @@
           "summary_zh": ""
         },
         {
-          "title": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
-          "title_zh": "俄罗斯因涉嫌伪造马克龙-伯纳姆成绩单而召见英国和法国大使",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRklSaFY4UmkyZ0NyY0kwdC1XNURmX3p1YzJGWVo3eVQzNHBHMjJQSkszel9SdGpkd0VYTHdsZWZIc2NwY1YzNHlEZXdZQlJRYkJLaUpiclRCc0IxVWp1dXNVTTRYbmZyZDRfWWJlMk9IWG1pdGNvTWpveEVXYVB5bFE5Qm9uOFhVU05kQk1weGtxbTdObTNKUkpySDNHcEg0U28yMnd0bkN2MkVsN1ZGMQ?oc=5",
-          "source": "AP News",
-          "published": "2026-12-04T21:52:00+08:00",
-          "summary": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake AP News Moscow Threatens the West Over a Call the U.K. and France Say Didn’t Happen WSJ Russia's claims of Burnham-Macron call 'a new low', say UK and France BBC Kremlin Seizes on...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Explosion at Russian Nuclear-Research Facility Kills Five",
-          "title_zh": "俄罗斯核研究设施爆炸造成五人死亡",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRnFuNklsWmprbTRlQ1NEWHAtanU3UE81ZWtKWVNfeHNaZzBfN1MzckJKenQ4eF92WC1HRXhSMFpxZG5KaHVUdjJGYXlJam9HQW9senVlX0FCYzhWRHlkS3kwbnN4MWVjc3hDNkRYamxZVy1EdTdlbHVDekdYT1BfS3hoVDVFMzVsR2tEVkFzQzhVdmduSFRlTmc4V2tBU1pj?oc=5",
-          "source": "WSJ",
-          "published": "2026-12-05T01:43:00+08:00",
-          "summary": "Explosion at Russian Nuclear-Research Facility Kills Five WSJ Five dead at Russian nuclear arms research facility after ammunition explosion Reuters What is Sarov, and why is it central to Russia’s nuclear weapons programme? Al Jazeera Five killed in fire at Russian nuclear...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Insane videos show hero pulling unconscious friend to safety just as train barrels past",
-          "title_zh": "疯狂的视频显示，当火车驶过时，英雄将昏迷不醒的朋友拉到安全地带",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNklxX2VDM1JwSm1vSEdDa1g0Qm5xYUtZRXpJeEhKWERjNHEzalNYYTdmQlVpNnVnM2ViRVNDS1lJR3VWWUFLTEMxX3dwaU9aTENxZUszS3FUcEhJZXJheUlMN2Frb1U4X0M3MVlYM0R6eGpJc1VlaTdlaGdwUi1iSXJSWE5zekxfcjB4S2x0aFp4eVlBUjNCNXlqZU5rMENHcnc?oc=5",
-          "source": "New York Post",
-          "published": "2026-12-04T22:45:00+08:00",
-          "summary": "Insane videos show hero pulling unconscious friend to safety just as train barrels past New York Post He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend The New York Times Vietnamese farmer saves friend one second before train passes ABC News &...",
-          "summary_zh": ""
-        },
-        {
-          "title": "German minister warns Putin after drone strike near Kyiv embassy",
-          "title_zh": "德国部长在基辅大使馆附近遭遇无人机袭击后向普京发出警告",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOckV4eXN5R1JUWW1EdnlHVk43T3VYMXAwa2diaFRfZGNwc3BwUTBWSGlDTGd6UlBhSkRrM3FSMVcyOENxUTE4UWpTdTYxT1JiQ0IzZnVQc2pDRHRyNHM5bG5Ta21lNTZKOGlJT0pOcldRWG9tMlRZYVpZMVhkWnlzanNaTWhKdUdWcXdDWllVNmRtN0NwTGNSMEVTaTFyb0laaTYzSHZrNmRyQ0xt?oc=5",
+          "title": "France and Britain row with Russia over Macron-Burnham call",
+          "title_zh": "法国和英国因马克龙-伯纳姆通话与俄罗斯发生争执",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDNYRVBQQUNxVG9DMHhtVDZjdGxlY2VvRExMSWhYa3FLWXBWNi1Yekw3aWZWQzBOZHIya1o4ckpfLU5ETW5HOEpVS0pyZ1o3aWhWcGpoVGxXaUp0a2tMOHFzN0g4VThGNlEtVHBGMzN6RU04dl9GOW9tWVdreHc0eXNocUFGcTQ1YnpaTmtyQ2lhTnFmN2dhamlleUFvX2xMTmhUYS05dTJOZw?oc=5",
           "source": "Euronews.com",
-          "published": "2026-12-03T22:39:06+08:00",
-          "summary": "German minister warns Putin after drone strike near Kyiv embassy Euronews.com Russia, failing on the front lines, hits Ukraine’s cities instead The Economist La Scala dedicates ‘Otello’ to Kyiv Opera House after deadly Russian attack The Seattle Times Ukrainian ballerina vows...",
+          "published": "2026-12-04T16:55:37+08:00",
+          "summary": "France and Britain row with Russia over Macron-Burnham call Euronews.com Moscow Threatens the West Over a Call the U.K. and France Say Didn’t Happen WSJ Russia complains to UK and France over alleged Macron-Burnham transcript branded as a fake PBS Kremlin Seizes on...",
+          "summary_zh": ""
+        },
+        {
+          "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
+          "title_zh": "他救了一个躺在铁轨上的人，然后意识到这是一个老朋友",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbDFLWFByT0ZTRUtBelBjdThuczF5LWFpbjFUVjA4TTBRb01sWWw3NXBMMjNNYWdFY3k4a3F4VUpOYmpFc1VQTE01U3RmUHNnSDdWYjhlbWZRbzBBbzNUVUh3UmJkWUNMOTRfZ3ZtcUFJSU1FZVJMaTYyeXVqSlpmTkhwbklLTU9SOUNnSUVwdzdEajY4Z3pN?oc=5",
+          "source": "The New York Times",
+          "published": "2026-12-05T02:43:51+08:00",
+          "summary": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend The New York Times Vietnamese farmer saves friend one second before train passes ABC News & Headlines – Australian Broadcasting Corporation Motorcyclist saved at last second from oncoming train The...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Russia strikes Ukraine’s cities because of front-line failures",
+          "title_zh": "俄罗斯因前线失败而袭击乌克兰城市",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRmRSLUVKOUtIbWhLQjRKWDhTRHpBVUpHV25DWmlaTDVMWFRoT0twWmtFeV84SlUzbFF6bXNSbGFUVVhZdmppUzQ2N2wyOVU3aFh5dkdCNUF4OVc1YVZIamhMbzU5ekNOclM2c3VGMkcwakRMUUJSTFNxZVBGLWtZQjEwSWJFUkI4LW5tY3Mxc2NfaVpnd2JzcTMxVGVFLXViZHpISlJLblg?oc=5",
+          "source": "The Economist",
+          "published": "2026-12-03T23:03:33+08:00",
+          "summary": "Russia strikes Ukraine’s cities because of front-line failures The Economist Russia, failing on the front lines, hits Ukraine’s cities instead The Economist Ukrainian ballerina vows to dance on after Russian drone attack Reuters Russian strike kills 10 in Kyiv as Ukraine...",
           "summary_zh": ""
         },
         {
@@ -59,12 +59,12 @@
           "summary_zh": ""
         },
         {
-          "title": "Forensics student jailed for life for killing woman in murder plot inspired by TV series \"Dexter\"",
-          "title_zh": "法医学生因在受电视剧《德克斯特》启发的谋杀阴谋中杀害妇女而被判终身监禁",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKQmwzdlRmakpSSG91RDVfOVNXYWcwOFR5RnpSOHctWGRzMmF4T3VfdmE1RlQ4STlZZHFQbkRUdWsycUZrVXJlbDdFZzJrVWkyR0JiMFZpMG91OVdyczhlZTlNUGtFTTI5eHBHTFl4N29hRHE4TktaajVn?oc=5",
-          "source": "CBS News",
-          "published": "2026-12-05T00:04:00+08:00",
-          "summary": "Forensics student jailed for life for killing woman in murder plot inspired by TV series \"Dexter\" CBS News 'Dexter' killer binge-watched every episode one summer - months later he murdered a woman BBC ‘Dexter’ Fanatic, 20, Sentenced to 25 Years After Stabbing Woman 78 Times...",
+          "title": "The Iranian Regime Actually Got Close to Falling During January's Uprising, Report Claims",
+          "title_zh": "报告称，伊朗政权在一月份的起义中实际上已接近崩溃",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1E5T3A5WXUyUVdQcG4wT1JqT0pIMjAzVXIwVkhXWENOMG5Xaml3bzM2U2tDR2lkZjR2dnNCQkJZSFpPTFpMeEs0Vlg0TUUtQzNaQWRhV3RxM0xRVV9LRzhqNGdaWjR2V2NRcVNoWWdJTzFlV2gwaVpXS2V2dXlOeHIzNC1rOEZOZElJaEVOYVd2dmND?oc=5",
+          "source": "Yahoo",
+          "published": "2026-12-04T20:45:39+08:00",
+          "summary": "The Iranian Regime Actually Got Close to Falling During January's Uprising, Report Claims Yahoo ‘Like the Walking Dead’: Life After Iran’s Bloody Crackdown WSJ Iran's January uprising came close to toppling the Islamic Republic - WSJ Iran International The 48 Hours When...",
           "summary_zh": ""
         },
         {
@@ -77,50 +77,50 @@
           "summary_zh": ""
         },
         {
+          "title": "Forensics student jailed for life for killing woman in murder plot inspired by TV series \"Dexter\"",
+          "title_zh": "法医学生因在受电视剧《嗜血法医》启发的谋杀阴谋中杀害妇女而被判终身监禁",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKQmwzdlRmakpSSG91RDVfOVNXYWcwOFR5RnpSOHctWGRzMmF4T3VfdmE1RlQ4STlZZHFQbkRUdWsycUZrVXJlbDdFZzJrVWkyR0JiMFZpMG91OVdyczhlZTlNUGtFTTI5eHBHTFl4N29hRHE4TktaajVn?oc=5",
+          "source": "CBS News",
+          "published": "2026-12-05T00:04:00+08:00",
+          "summary": "Forensics student jailed for life for killing woman in murder plot inspired by TV series \"Dexter\" CBS News Benjamin Day murdered Maria Saceanu in attack copying Dexter TV show BBC British man inspired by TV serial killer Dexter jailed for gruesome murder CNN Student obsessed...",
+          "summary_zh": ""
+        },
+        {
           "title": "Trump to make a rare SoCal visit Friday for speech at Ronald Reagan Presidential Library in Simi Valley",
           "title_zh": "特朗普将于周五罕见地访问南加州，并在西米谷的罗纳德·里根总统图书馆发表演讲",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS3M5eV9mYTNiRmhDY2pueWtDcHpPLWN0WmFQcWlHSVhydURrc0hVTDhSSXhfUmhfWVR5b0d1SHJueWljZmN6LW1ZX0tzOXI4UUYxZmtEQi15RERSUU5Db3JpZWZzZ291WlBKNUhOcXhzaXY2aTJyVjJFVDZFV3ctOW1KUm5kU3Q0Q1AwYVFaaGJaekkyQ1A3elAtY0E4cFFUM3lCZmUwQWpkeGg2aElZUGpDV2dIYnNiN29QTNIBwgFBVV95cUxNQXRXbVpJVmY0TzF4UmNvckM5Y0o5cGY3VDZMZFZNclBxWV9oS3l0TDROSlY2R1VGbTVab2pCWVZhVTFNcXk1cnBEUGRwd0Z6bmJMR28wU3RrTGgyMGQwaTRkcklMUk5ETzJ6YVZXWDRxaEhERUVUWW0yZ0Z1Z1NaRWg0R2trSDNORmpiTDhJTHJHcHNQSHY0cTYzZThsQ2UzNTZFd0lJZU1RQXl4cFdkbHZqcG9zMG1VZWFxREVHS1NvUQ?oc=5",
           "source": "ABC7 Los Angeles",
           "published": "2026-12-04T21:21:21+08:00",
-          "summary": "Trump to make a rare SoCal visit Friday for speech at Ronald Reagan Presidential Library in Simi Valley ABC7 Los Angeles GOP hopes Trump can find his inner Reagan at defense forum Politico Trump's LA Visit Could Throw Friday's Commute Into Chaos Patch Tomorrow, let a library...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Head of Nobel Peace Prize committee won't get second term in rare move with global implications",
-          "title_zh": "诺贝尔和平奖委员会主席不会连任，这是具有全球影响的罕见举动",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS29WRExubVBVb3UwU1B4NTBBdU1aWk1hQjZHWkhzeDdNMnlaME5YYlkwOFliLXlpYXpZbWZ3b0tHQjNURGg1REhuajdlY0JtaDNVUWloV1VGS0Y0SUotbkc3OWJRcmdqczF2Y0k4LVBlellBN190dlhFVWVuNU50V09zMUtZZG0xRENGSWJkazRZU3drenZlOVBn?oc=5",
-          "source": "AP News",
-          "published": "2026-12-04T20:53:00+08:00",
-          "summary": "Head of Nobel Peace Prize committee won't get second term in rare move with global implications AP News Head of Nobel Peace Prize committee won't get second term in rare move NPR Nobel Peace Prize chair removed after unprecedented snub by Norwegian government CNBC Trump again...",
+          "summary": "Trump to make a rare SoCal visit Friday for speech at Ronald Reagan Presidential Library in Simi Valley ABC7 Los Angeles GOP hopes Trump can find his inner Reagan at defense forum Politico Trump's LA Visit Could Throw Friday's Commute Into Chaos Patch Trump to make rare SoCal...",
           "summary_zh": ""
         }
       ],
       "china": [
         {
-          "title": "院坝话民主、校园学宪法 渝中区人大系统开展国家宪法日宣传活动",
+          "title": "山东多地开展国家宪法日普法活动 将法治课堂搬进社区校园",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qX282RlJNR3lJQnhFZmVyWHBhVFY1bm1Pb0lnTm1LeEctZlRZeGJSekRlNENmM1ZMeXJaTUVkUFgyTW5IMW9rOFMxbG53cmxnTURRdGhwTEM5a2g2TE5rZUlTRUVESlRFT21B?oc=5",
-          "source": "华龙网",
-          "published": "2026-12-04T19:47:44+08:00",
-          "summary": "院坝话民主、校园学宪法 渝中区人大系统开展国家宪法日宣传活动 华龙网 市委常委会召开会议 传达学习习近平总书记重要指示精神 研究部署法治宣传教育工作等事项 市委书记尹力主持会议 北京市人民政府门户网站 南湖新区开展国家宪法日系列活动 新浪财经_金融信息服务商 宪法浸润、平安志愿、藏蓝守护 北京警方“平安有我”主题宣传走进校园 央视网 时政微观察丨法治建设，总书记这些用典意蕴深远- 中国日报网 China Daily",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50VTB3NWFOaElzbnA1TlEzWEpQRnh0bldrWGtUeFdZVVhRWHZtdlhuTWN2YUJUdjdBaUdMaUVCbWY1Q2gyUTA3T1ZpU2l5anNkcFVMMmtuWVFzOVFKTmwzb0VMMFBObFVi?oc=5",
+          "source": "中国新闻网",
+          "published": "2026-12-04T17:00:56+08:00",
+          "summary": "山东多地开展国家宪法日普法活动 将法治课堂搬进社区校园 中国新闻网 市委常委会召开会议 传达学习习近平总书记重要指示精神 研究部署法治宣传教育工作等事项 市委书记尹力主持会议 北京市人民政府门户网站 南湖新区开展国家宪法日系列活动 新浪财经_金融信息服务商 宪法浸润、平安志愿、藏蓝守护 北京警方“平安有我”主题宣传走进校园 央视网 时政微观察丨法治建设，总书记这些用典意蕴深远- 中国日报网 China Daily",
           "summary_zh": ""
         },
         {
           "title": "泡桐树下｜总书记常念的县委书记",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pRF9JTUlmR1ZkLTQ4YTFlZ04xYnRqOC1BYktpbG1DYkdQRWF2aDlyZEFXWTcwbUl0OUw3R2R0NVRLUWpsYTFqemljSjdGSlJPRVBYY0w1c1A5ell6R2dqZ1dOUHNRY2Z0?oc=5",
-          "source": "中国新闻网",
-          "published": "2026-12-04T21:43:48+08:00",
-          "summary": "泡桐树下｜总书记常念的县委书记 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mOFZkYlV4UEFYT1c3dHY1bXRfSzJPc21tSlNXdG9fTkFuU3RxRkVvRlhYNFg5d1NoRmlOQ080Y09kMmJkd19rem15UW90emw5UE9ZeFF6N1NGWmU0azg0cHMxMm9RX1BldVVvS20zSENGdw?oc=5",
+          "source": "人民网",
+          "published": "2026-12-04T20:24:00+08:00",
+          "summary": "泡桐树下｜总书记常念的县委书记 人民网 在Google 新闻上查看更多头条新闻和观点",
           "summary_zh": ""
         },
         {
-          "title": "2026年“读懂中国”国际会议（广州）闭幕 各类活动共90场创历届之最",
+          "title": "微视频｜“这就是好样的！” 致敬法治“燃灯者”",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YaDJ3ZURmTlRObHNnQ2RtSGhZMkNmbFlOTEZRZjdBNkR0YjVWdDc5b092RVA3ZnNxekNzYU1aOE9pOGV3SUhFSEJ3UGllX1RqbS0xYXlR?oc=5",
-          "source": "新快网",
-          "published": "2026-12-04T07:48:00+08:00",
-          "summary": "2026年“读懂中国”国际会议（广州）闭幕 各类活动共90场创历届之最 新快网 “读懂中国”国际会议（广州）“湾区对话一”召开 科学网—新闻 读懂天下大势 共享发展机遇 人民日报 “读懂中国”平行研讨会“中国叙事创新与全球共识构建”成功举办 观察者网 黎巴嫩前总理：为何不去读懂中国？与中国合作无需犹豫 中国日报网",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEQV9PWVRMVjAxemMyekhzZEJmOGczaU1MUlpNSFd6TVp0LW1VX3BVam1oRHlJclNsWTlvTGV6OE9PckU1R0lYdHd2bFA4ZE42WTFyd0FBbXB0QzU1OW9ob19SeGRxMDVD?oc=5",
+          "source": "中国新闻网",
+          "published": "2026-12-04T21:43:40+08:00",
+          "summary": "微视频｜“这就是好样的！” 致敬法治“燃灯者” 中国新闻网 “这就是好样的！” 致敬法治“燃灯者” 新浪新闻_手机新浪网 微视频｜“这就是好样的！” 致敬法治“燃灯者”_重点推荐_HRB蓝网 哈尔滨广播电视台",
           "summary_zh": ""
         },
         {
@@ -133,15 +133,6 @@
           "summary_zh": ""
         },
         {
-          "title": "微视频｜“这就是好样的！” 致敬法治“燃灯者”",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pa1dKeEwtRVJXeC1yc2JCM2RLOXZUQ1ZMeFhld25OZ21aeWtKb3dyZGxUYTNvN3BWbHhzbFBpVDBucm53UFBTVkgyc1BIWHo4WUVqX1BDSHIxdVFudUlmdnZLaEROT0NoVVdtWjhzMlo0QQ?oc=5",
-          "source": "人民网",
-          "published": "2026-12-04T20:24:00+08:00",
-          "summary": "微视频｜“这就是好样的！” 致敬法治“燃灯者” 人民网",
-          "summary_zh": ""
-        },
-        {
           "title": "多地中小学放雪假，康养冰雪游升温，12月国内航线机票预订量超1249万张",
           "title_zh": "",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10dHNxRktDMTdScnVLQTVwM2lRQ1ZlY3dmTG9QS1YyMWFPLWI3bmNPcGszbWxCMl9KeFZPU3FsbW1adVptX0IxaEVQMzhUYjFTZTRDOEFiVmtkT0JVM2plZmZn?oc=5",
@@ -151,12 +142,21 @@
           "summary_zh": ""
         },
         {
+          "title": "好评中国｜经济新图景：服务贸易的增量，藏在结构变化里",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KSXhjUTY1UWlWTVBEbW1BLWtDejl5WUpMRWExZFlmOGtIQXUwNFpQc2dmYVl1QjY0T09ka2UyaEp1Nk1OQ3Yzci00NnJCTFp2UVBvX3UtS05jbm5LM3NUNGpRTzBJUHdu?oc=5",
+          "source": "中国新闻网",
+          "published": "2026-12-04T17:02:39+08:00",
+          "summary": "好评中国｜经济新图景：服务贸易的增量，藏在结构变化里 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
           "title": "航展彩排军迷用9倍镜看歼-20A 空中作战链条亮相",
           "title_zh": "",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44YTJacm5CQlhrVmljOF9wZHlDRE9hUzdTZ1hSQ25NdmFNekh6My0xZWJtbnBKdWJSVG1Ycl95WmdDN3dGUDJUMUFLcFhlZmtkbVg5SmRxdWtya244b2JOMmNsdGFXbzliMUQ5TEJBYTc?oc=5",
           "source": "中华军事",
           "published": "2026-12-04T22:53:24+08:00",
-          "summary": "航展彩排军迷用9倍镜看歼-20A 空中作战链条亮相 中华军事 在Google 新闻上查看更多头条新闻和观点",
+          "summary": "航展彩排军迷用9倍镜看歼-20A 空中作战链条亮相 中华军事 第十六届中国国际航空航天博览会组织多型参展飞机进行适应性飞行 新华网 蓝天之约｜震撼出场！八一飞行表演队全流程演练 看点十足 光明网 20家族新成员歼20A运20B同框 新浪网 珠海航展：空军多型战机展开适应性训练 China Daily",
           "summary_zh": ""
         },
         {
@@ -178,12 +178,12 @@
           "summary_zh": ""
         },
         {
-          "title": "正式揭晓！14人获2026“腾冲青年科学家奖”",
+          "title": "云南算力金属产业如何发展？院士专家与行业代表出谋划策",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVc2Wi1xVG1tUjFfTlhNN09Wb3Z2eGdlNXY1OWRMRmFYTXVYdVgzT29uVEo2RWJRSFRwLXhVaGFtd0l0N1JNZkdHNFdXSmhhVFpuandpMUl2YlZfOGlDZTBCdktiMzJVa3FsV1BWTURiVVVneVZFRlIzTHFlemZpendIeThhOUdrdUxGYg?oc=5",
-          "source": "Sohu",
-          "published": "2026-12-04T16:00:08+08:00",
-          "summary": "正式揭晓！14人获2026“腾冲青年科学家奖” Sohu 2026科技创新驱动交通发展研讨会在腾冲召开探索“人工智能+交通运输”创新场景落地- 中国日报网 China Daily 2026青年科学家论坛——荣耀加冕·院士领航 共话科学未来 科学网—新闻 没有捷径但有路径 百余名专家为云南高原湖泊保护治理“问诊开方” Sohu 新华语典读云南｜腾冲科学家论坛赋能地方发展的闭环逻辑 新华网",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGXzFrNC1HUWNfYkQ5YnFWbXZDUERrZURPTGJFTnJhRW9qMzFoeGcyVWEwYjc4Z1l4dTZKdEhLSnEydXQ3a1J6RU1KaW9raERIdVlkdnRSYXVIWm9vZUNBU0k4cHkwbmhv?oc=5",
+          "source": "中国新闻网",
+          "published": "2026-12-04T22:31:08+08:00",
+          "summary": "云南算力金属产业如何发展？院士专家与行业代表出谋划策 中国新闻网 14人获2026腾冲青年科学家奖 首设“未解之问”时间胶囊封存仪式 Sohu 2026青年科学家论坛——荣耀加冕·院士领航 共话科学未来 科学网—新闻 探索“人工智能+交通运输”创新场景落地 中国交通新闻网 2026腾冲科学家论坛·量子科技研讨会将在德宏芒市举行 昆明信息港",
           "summary_zh": ""
         }
       ],
@@ -198,15 +198,6 @@
           "summary_zh": ""
         },
         {
-          "title": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027",
-          "title_zh": "2027 年前将买入的 2 只人工智能 (AI) 芯片股",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEJpelc3UkNOSDZVLUdIXzZHNkMtMjdkSWxpQ1h2X1JOUDFiLXI5LUtlU3pjbFYwVzlhUXJ1SnZXV2pzZDlVU2N0dnM3RTJPYkVLWnVOcHNHd2dmYmdQRzNWOUIzc3BZbmVGejV2YllBV0R6THZnbW4yVkUyWDJtT1hEN2pOTi1tZkJGamxpOFNPUHNEY055UGRLYUw?oc=5",
-          "source": "Nasdaq",
-          "published": "2026-12-05T00:20:00+08:00",
-          "summary": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027 Nasdaq",
-          "summary_zh": ""
-        },
-        {
           "title": "What a fireplace screen taught me about artificial intelligence",
           "title_zh": "壁炉屏风教会了我关于人工智能的知识",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3MwY2RfbUZhWEJyZ3Atc3FDM2hCdWFHNmNVcGt1eDY2ekZWU19mYWVlam1BRWRiNGZqcG8ydU5taU8xNlNIM2VXSkVMdm0tTWJONmhvSVNXMWtSaXlrZTZuU21ranF6b1p1YXB6YVBFbU9CVG1TeXVOQUljem50R0NwZmRKRUF3ZjVRZE4wbkd5eVR6M1ZTXzJScWdvV0t3QlZfaEpwNDlxVW9qMWVn?oc=5",
@@ -216,12 +207,12 @@
           "summary_zh": ""
         },
         {
-          "title": "AI and the power to transform society",
-          "title_zh": "人工智能和改变社会的力量",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOVg0WUJNaHc2RzFFekxLOV81VHlfdERlRUpSREI1WXltQ0MzdXAwUlV2ME5sQ3FMMV9jZmNWU3h4SXR3ZU44RTl5NHcxTGM4MVFSMVlXOVd1aU9nMEE3Z1dhY3ZZNWdKRDEyMzRkMjZoTTZ0SGdoNnFsNDBmVURzdFpuXzBlbENkaS1veV82aW1vUQ?oc=5",
-          "source": "The Guardian",
-          "published": "2026-12-05T01:41:00+08:00",
-          "summary": "AI and the power to transform society The Guardian",
+          "title": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027",
+          "title_zh": "2027 年前将买入的 2 只人工智能 (AI) 芯片股",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdklwUU11WDRaMlJFUFN0eFpJdWZFUnhyc2laWmJXOVdoUjA3ejh1a3plc19VbTNReHRwR0ZVM2lnaHJ1U0ZtZ0duTXFYb24yY1ZnZDN2MjVuMC1kTE9Idm83UjRCN0dLLWdWcUpQUUFtcjE5ejdtU1NOclRKeDA0VGtkTl9ZYUtwcGtPRmpBeDc0Z0JINmtqckloMHJoQQ?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-05T00:20:03+08:00",
+          "summary": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027 Yahoo Finance",
           "summary_zh": ""
         },
         {
@@ -234,12 +225,39 @@
           "summary_zh": ""
         },
         {
+          "title": "AI and the power to transform society",
+          "title_zh": "人工智能和改变社会的力量",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOVg0WUJNaHc2RzFFekxLOV81VHlfdERlRUpSREI1WXltQ0MzdXAwUlV2ME5sQ3FMMV9jZmNWU3h4SXR3ZU44RTl5NHcxTGM4MVFSMVlXOVd1aU9nMEE3Z1dhY3ZZNWdKRDEyMzRkMjZoTTZ0SGdoNnFsNDBmVURzdFpuXzBlbENkaS1veV82aW1vUQ?oc=5",
+          "source": "The Guardian",
+          "published": "2026-12-05T01:41:00+08:00",
+          "summary": "AI and the power to transform society The Guardian",
+          "summary_zh": ""
+        },
+        {
+          "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
+          "title_zh": "特朗普总统的投资团队购买了两只超受欢迎的人工智能 (AI) 股票",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd0RvUjNPZmlKM0hsR0J0WTlGM3hDcGFZNnJnZVduaTZOOXF0ZmVmZHNyenBXNS1IUDlrMXlUUzVMUWxNSTJ6Ml92VTE0c0Q2THdiamxRWUFYc2NvVEoxX0hTSXFuWmlpSHlUcTF3TjhaOU5jNVRGQ3E0bUNyaF9qdkVIWnRnNmdDLW9INTYzQ2YzZXdIUng2ZmdCU0pMeGNDQ2V6UDc3NXNiTWhtVm9HQ0tOdk03U205YVM4?oc=5",
+          "source": "Nasdaq",
+          "published": "2026-12-04T18:17:00+08:00",
+          "summary": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks Nasdaq",
+          "summary_zh": ""
+        },
+        {
           "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
           "title_zh": "OpenAI 收入报告重燃人工智能恐惧；人工智能股票下跌",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5",
           "source": "Investor's Business Daily",
           "published": "2026-12-04T23:19:00+08:00",
           "summary": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall Investor's Business Daily",
+          "summary_zh": ""
+        },
+        {
+          "title": "Artificial Intelligence, Real Pollution",
+          "title_zh": "人工智能，真实污染",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DSFNPM3RoNzB6ZGdmb2YxRUYtRGdCV3V6RmtJcGxSdlg3Z1BUNHE0d01Gd1V3OWNGRnRqZ3Q4Yy1ZanYyUzlLUnpJbnJGd2dEU2xMQzZtM3BBdktzVjRxSVBySTY2YWRaSzdNU3RlRnNWLVZ5UEpFTml3?oc=5",
+          "source": "Sierra Club",
+          "published": "2026-12-04T09:56:52+08:00",
+          "summary": "Artificial Intelligence, Real Pollution Sierra Club",
           "summary_zh": ""
         },
         {
@@ -258,24 +276,6 @@
           "source": "World Economic Forum",
           "published": "2026-12-05T00:41:15+08:00",
           "summary": "AI in healthcare: Lessons from El Salvador's DoctorSV tool World Economic Forum",
-          "summary_zh": ""
-        },
-        {
-          "title": "Biomimetic olfactory waveform encoding for artificial intelligence gas sensing",
-          "title_zh": "用于人工智能气体传感的仿生嗅觉波形编码",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43ajBEOG8yS2loclVyZ3A4dDN6X25oQk5FUU9rdmFkTWE2b2xoOERvS2hDelpwb0RhMVFFQTE2QWYyTnAxaWUtNFVWdi1odE95Z3h2eDJ1QWhHZW93LWw0?oc=5",
-          "source": "Nature",
-          "published": "2026-12-04T19:40:48+08:00",
-          "summary": "Biomimetic olfactory waveform encoding for artificial intelligence gas sensing Nature",
-          "summary_zh": ""
-        },
-        {
-          "title": "House to Examine AI Safety as States Move to Regulate Technology",
-          "title_zh": "随着各州开始监管技术，众议院将检查人工智能安全",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Db3F4ODN1WVNTQ3lEWDZKb0FyTUlJQndmdzAyQjloeUpTcE1QR0VERkpmdmNDaE14VWRzanVSem1YWkVrNlA0WUVMMXEtV0hRTTctQzBqaGhVa0VHWTNUc0p5Y1JoLXBmNlE2UV9XYXlnU2wzRC1LOA?oc=5",
-          "source": "Legis1",
-          "published": "2026-12-05T01:46:45+08:00",
-          "summary": "House to Examine AI Safety as States Move to Regulate Technology Legis1",
           "summary_zh": ""
         }
       ]
