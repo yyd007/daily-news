@@ -1,18 +1,9 @@
 {
   "date": "2026-12-06",
   "morning": {
-    "generated_at": "2026-12-06T03:10:59.423055+08:00",
+    "generated_at": "2026-12-06T03:28:36.562372+08:00",
     "sections": {
       "worldwide": [
-        {
-          "title": "Gunmen attack copper and gold mine in Pakistan, kill 5 and take foreign hostages",
-          "title_zh": "枪手袭击巴基斯坦铜金矿 造成5人死亡并劫持外国人质",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON0JyVUM4RG9YMHVYWHg1TzhsT2swQ013XzBpRUdLT0ZVUzRRTFU4a3pXTzM5dVhiM3BGTDFNUGo5WnlmbFVTeWhxQVA5UkNDZTJ6Yk1OeWlXS1JXc0dnOURLT2hhSU9qdXZiMWk3c1M5YnIwUVk1VFl4UWcyaTlYSnI4U011YkluYzFFSVlYcl9MYUh2V3I2SmktNl9DSEkzejZBRUdZbHhfTzFLdzJnTVY0N3RZRXdfaUE?oc=5",
-          "source": "NBC News",
-          "published": "2026-12-05T22:29:50+08:00",
-          "summary": "Gunmen attack copper and gold mine in Pakistan, kill 5 and take foreign hostages NBC News Five killed and foreign hostages seized in militant attack on Pakistan mine BBC Pak Says All 7 Militants Dead In Mining Camp Attack Which Killed 3 Foreigners NDTV Pakistani official says...",
-          "summary_zh": ""
-        },
         {
           "title": "Incumbent Barrow seeks third term as Gambia votes for president",
           "title_zh": "冈比亚投票选举总统，现任巴罗寻求第三任",
@@ -20,6 +11,15 @@
           "source": "Reuters",
           "published": "2026-12-06T01:39:12+08:00",
           "summary": "Incumbent Barrow seeks third term as Gambia votes for president Reuters World’s Most Analog Voting System Is at Risk of Being Replaced The New York Times Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process The Guardian Inside The Gambia’s election:...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Gunmen attack copper and gold mine in Pakistan, kill 5 and take foreign hostages",
+          "title_zh": "枪手袭击巴基斯坦铜金矿 造成5人死亡并劫持外国人质",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON0JyVUM4RG9YMHVYWHg1TzhsT2swQ013XzBpRUdLT0ZVUzRRTFU4a3pXTzM5dVhiM3BGTDFNUGo5WnlmbFVTeWhxQVA5UkNDZTJ6Yk1OeWlXS1JXc0dnOURLT2hhSU9qdXZiMWk3c1M5YnIwUVk1VFl4UWcyaTlYSnI4U011YkluYzFFSVlYcl9MYUh2V3I2SmktNl9DSEkzejZBRUdZbHhfTzFLdzJnTVY0N3RZRXdfaUE?oc=5",
+          "source": "NBC News",
+          "published": "2026-12-05T22:29:50+08:00",
+          "summary": "Gunmen attack copper and gold mine in Pakistan, kill 5 and take foreign hostages NBC News Five killed and foreign hostages seized in militant attack on Pakistan mine BBC EEight civilians killed, foreigners seized: Can Pakistan protect its mines? Al Jazeera Pakistani official...",
           "summary_zh": ""
         },
         {
@@ -37,7 +37,7 @@
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFNTSzRKaDNNalY5cThadDZocl9pejR6NmhzaHZxcGhqZ0Vtb0pWUFQ0N0RtVVhMalVjTS02UVVJUVFOWVhkd3dycXVXcTFSRkk0X3RrMmlyRU4yQ2FBRVJ4VDMycDd4RFRoTi1USnhTT08zbFoyQ3NGa3FpTi1HUTY3OXFYR2wzOXZIcnRNalhIZ9IBkgFBVV95cUxPZHJzNVFhd2ViZ2ZTZVdGcHhGeVc0cDd5aE1MUVRaR0QwalFvdGtPZ3NLOUxzVE52czJxd1RBaDFVMW5PZ3pTcVZzbkVhei1MR0ppbG5faVl6RFdsMXZrUktvMVNNT1BLa3JYUXFwR2pOMVpaT296T29qbGZYZUxPQXlxMm1iR1owS2ZaYk1fTFMyUQ?oc=5",
           "source": "DW.com",
           "published": "2026-12-05T19:21:09+08:00",
-          "summary": "China: Dozens killed as truck catches fire inside tunnel DW.com Fire breaks out in Chinese traffic tunnel, killing 26 NBC News Dozens Killed in Chinese Road Tunnel Fire Newser At Least 26 People Dead After Semi-Trailer Burst into Flames in Highway Tunnel and Driver Flees the...",
+          "summary": "China: Dozens killed as truck catches fire inside tunnel DW.com Fire breaks out in Chinese traffic tunnel, killing 26 NBC News At Least 26 People Dead After Semi-Trailer Burst into Flames in Highway Tunnel and Driver Flees the Scene People.com Twenty-six killed in China after...",
           "summary_zh": ""
         },
         {
@@ -46,7 +46,7 @@
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQlNaLWlPQzk5UEdjOE9COG0xTl9EZDlYLXNDY1N0dTI1U2FSVGlGT1o5VkJIQnJtQUROUXpOaXUwaWNlTmFHUlFzYzdjSEg1eC1rWXM5ZW1pc25iMjZNWTJRVllKbWJDXzBURjhfbmVKc0lja2pUWE96UUhhVFdlYTJScG9OQVdDZ1hETy1Ldw?oc=5",
           "source": "POLITICO.eu",
           "published": "2026-12-05T02:13:00+08:00",
-          "summary": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility POLITICO.eu Five killed in explosion at Russian nuclear centre, officials say BBC Blast at Russian nuclear site raises an old question: When can you trust the Kremlin? NBC News Russia: At...",
+          "summary": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility POLITICO.eu Blast at Russian nuclear site raises an old question: When can you trust the Kremlin? NBC News Explosion at Russian Nuclear-Research Facility Kills Five WSJ Russia: At least 5...",
           "summary_zh": ""
         },
         {
@@ -59,12 +59,12 @@
           "summary_zh": ""
         },
         {
-          "title": "Five years into the Ukraine war, Putin’s meat grinder is losing more Russian troops than ever",
-          "title_zh": "乌克兰战争五年后，普京的绞肉机损失的俄罗斯军队比以往任何时候都多",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbEZsQTV2cmFrYmtRZkxyMmo2Ry1OSkNzSHBFeEk1WnVTSXhmeHlfTTQwdUxCaG1hX09lWTZhWmVVVlZhdDcta0U1Ynd6MHZaa0RtOU1xWWhjYV85WWxtaU9PVUM5dDFkME9IVmFuNlBJenlMTjhoRDhwekZqN3diWldydHR5NnMxcmVqekR6bVRsMmItRU1SSlRmTER0YkJnS3c?oc=5",
-          "source": "The Independent",
-          "published": "2026-12-05T22:52:00+08:00",
-          "summary": "Five years into the Ukraine war, Putin’s meat grinder is losing more Russian troops than ever The Independent Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says AP News Russia Suffers Record Military Losses as Ukraine Regains Ground...",
+          "title": "More than 600,000 Russian troops killed in Ukraine war, MI6 chief says in rare speech",
+          "title_zh": "军情六处负责人罕见发表讲话称，超过60万俄罗斯士兵在乌克兰战争中丧生",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41cGVLV1JLaU9zdENRUVBsWHhnRDlRYnMzYTFaM1JJM29DU1NidUVva21VVHdMRmxHUlN0cUN1dlhoS3ZuUW9rZmRWT0s3NWd6eE1HdUMwejJKSHdmM0NwX3lKRi1NQWIyWGxkb3RYYkFqQQ?oc=5",
+          "source": "CNN",
+          "published": "2026-12-05T21:06:38+08:00",
+          "summary": "More than 600,000 Russian troops killed in Ukraine war, MI6 chief says in rare speech CNN Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says AP News Russia Suffers Record Military Losses as Ukraine Regains Ground Bloomberg.com Russia...",
           "summary_zh": ""
         },
         {
@@ -86,32 +86,32 @@
           "summary_zh": ""
         },
         {
-          "title": "The Iranian Regime Actually Got Close to Falling During January’s Uprising, Report Claims",
-          "title_zh": "报告称，伊朗政权在一月份的起义中实际上已接近崩溃",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZHdheHdkTGhLWWt6M3RzaTYybzh2clhzb3pueU12OTlxcTJjeW9xV2RLdnQ4VGE4VlVOWHo5RjRrbjJZelJtT0xPeTZWaEE2OWtLb202TkVBMDVaR1FWZExTNERqalBvWExneHRZY0JDalRlUnd2cmtyVnBGOUc2NUZpTzdXTGVwTlc0WEI2TQ?oc=5",
-          "source": "International Business Times",
-          "published": "2026-12-04T20:45:39+08:00",
-          "summary": "The Iranian Regime Actually Got Close to Falling During January’s Uprising, Report Claims International Business Times Iran Will Crack Down Hard if Protesters Rise Up Again, Foreign Minister Says WSJ Live - Iran FM defends attacks on Arab states, threatens renewed crackdown...",
+          "title": "Man United arrive late at Old Trafford for Coventry clash after fan protest",
+          "title_zh": "曼联在球迷抗议后迟到老特拉福德参加考文垂冲突",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ09ySUMzdkxETFM0YzV5MlFlQTZ0REljOW81bmpZeVVyMkd6Rm52TWlUSGZ3X1ZoVTNVdl9KM1hlNDBiSzlTeHRySEM0b0d1WGw0ZXUyOG9CdlphbTV5eXRwQmdxTHVXTmFzd0pHbGRUSkN4VkVsbENhQVJNa1hKc0JoQUFZY2VyNzJGM1JxS09hY2xFUGdZY2c5Mjd2MDVSbkQw?oc=5",
+          "source": "ESPN",
+          "published": "2026-12-06T01:47:00+08:00",
+          "summary": "Man United arrive late at Old Trafford for Coventry clash after fan protest ESPN Protesting fans block Man United bus and forced delayed kickoff in Premier League game Baltimore Sun Manchester United lead Coventry after fan protest delays kick-off: Live updates The New York...",
           "summary_zh": ""
         }
       ],
       "china": [
         {
-          "title": "沈海高速隧道着火事故客车及货车驾驶员等5人被控制",
+          "title": "浓烟夺命26人——福建吉坑隧道火灾：货车司机分离车头逃生，公交乘客葬身隧道",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZmkyLWMxWUt1QVZEOVFyN2pGY1dnSENOX1FDOEdzRnVqWWlNTGp2Wl91djV0WDBkVHlzSGUzMWFWUUxZR2hJREpnUXFhaC10bXFkVkk3ckh3NzZ2UVlzOEtnQWVqT2twZXNfaDRIVy1YcWhPRmVIekgwNk9IWGlnUnhIbw?oc=5",
-          "source": "新华网",
-          "published": "2026-12-05T20:51:18+08:00",
-          "summary": "沈海高速隧道着火事故客车及货车驾驶员等5人被控制 新华网 新华视点｜沈海高速福鼎段隧道着火事故追踪 新华网 沈海高速福鼎隧道着火事故最新画面，滞留车辆正在有序驶离 观察者网 货车司机跑了，大巴司机锁门逃生，40 条生命困在隧道里|半挂货车司机|大巴车司机|新华社|鲁 BC3986|沈海高速_新浪新闻 新浪网 关于沈海高速公路吉坑隧道火情处置情况的通报 中国日报网",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeEs3RTg5M2pHbTFiMDU2TUY4ZG5jSFBjTDdoUW5WMHRjR3ZxR1BiSFRVemR4Zi1VbXl0ZU1EQVNOZlBGMUtTME4xbTZidW5SbmNWWEsyR1BROE1mT0NfOUM4NmY4LWNLZzdIN1ZucGZ1clVTb3BMNW5QNGJjcEVrMTBjXzhnb056UUlyMHJOZmxhTzlOT2RoYS05TjN1a2FJN1RtOXFoZTNBQjdFN29sNXQ4RVMza1I3OGhRbWRjTGZVNXlnaTFhOF9ydUtIZWFlenJPU3dKOW84QTByUXozMEI5TFpWS2pDaGlqR2FQbVRkV0dRQXE0NE05aTlMMmxKVGtHdHcwMWluSGJJejBDdWpBeXhIRFnSAZcCQVVfeXFMTnB4eWZhWS1DTDNqQWJrN1VRZ0J3SUgxbEw2WUhmTHcyX25obk4xQ0VBRUlHYVI4bGEzZ3BkZzdDTHRTYUlSaGlsT211ZWFlODdGZVFsNmtIQi11NUMtY2ZHRlRKdnB0RUFXaVZWSHZkR1JNaGRTRG1fdUNzNGNOYkRHYkRyYk44NVZTeldodDd1eG44X0gtV2k3d29mMDJMbDkxaGFVSXdxVHMzSlgyWlZGdHRTMU9HNU5VQ3ZVM2lxQ2dmTlFzMEplY2dCZ1lGNENxdDZDQkd4QmdRRXcxaGVaLUxkUWhiME9ybDdiS3QxTXVYblZHOUtuckpBZlkxVl81WTlmQTd1UE9Gald4eTRSelRfUDE4?oc=5",
+          "source": "DW.com",
+          "published": "2026-12-05T20:45:08+08:00",
+          "summary": "浓烟夺命26人——福建吉坑隧道火灾：货车司机分离车头逃生，公交乘客葬身隧道 DW.com 货车司机跑了，大巴司机锁门逃生，40 条生命困在隧道里|半挂货车司机|大巴车司机|新华社|鲁 BC3986|沈海高速_新浪新闻 新浪网 新华视点｜沈海高速福鼎段隧道着火事故追踪 新华网 沈海高速事故涉事客车司机被控制，同车队另一司机事发时也被困隧道，谈如何逃生：若车门打不开，可转动车门上方应急阀 ThePaper.cn 关于沈海高速公路吉坑隧道火情处置情况的通报 中国日报网",
           "summary_zh": ""
         },
         {
-          "title": "“宪”在诵读 与法同行！2026年国家宪法日教育系统“宪法晨读”活动重庆分会场举行",
+          "title": "宪伴伊吾·法骁骁邀你来学法 伊吾县举办“12·4”国家宪法日法治宣传趣味活动",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IWWx0UjNnXzN1MkNJbTl3OW9tam56Tk1hc0tDSGxqYlhxNzF2N016cEp1THowRFVzMFpJNFlMSnQtRXo2cGY1ZDFkeFdWaHpvLXJBTC00d21xaHRVWFUxY05PZ1QzdHE4OG5N?oc=5",
-          "source": "华龙网",
-          "published": "2026-12-05T20:04:35+08:00",
-          "summary": "“宪”在诵读 与法同行！2026年国家宪法日教育系统“宪法晨读”活动重庆分会场举行 华龙网 南湖新区开展国家宪法日系列活动 新浪财经_金融信息服务商 普及法律知识 宣传法治观念 光明网 河北迁安：时代风尚进乡村 宪法宣传润民心 人民网－河北频道 弘扬宪法精神，建设更高水平法治中国 央视网",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU1ZUNml6OFEwUmFESGJwanBlcmZQOVBQN0t4aWZ5dkIzUTBoYnB2YzJNaDVsenZTbDlYSXdiTWNMTkU3dXJmb25tUXUwRUxsS2xueE4zdHVBemRhRHFxamNXb0h4dkRkc21SSmhoY29QcWZqQi13S3B1ZEMwUkJmRVlQcw?oc=5",
+          "source": "中国新闻网",
+          "published": "2026-12-06T00:04:34+08:00",
+          "summary": "宪伴伊吾·法骁骁邀你来学法 伊吾县举办“12·4”国家宪法日法治宣传趣味活动 中国新闻网 南湖新区开展国家宪法日系列活动 新浪财经_金融信息服务商 普及法律知识 宣传法治观念 光明网 河北迁安：时代风尚进乡村 宪法宣传润民心 人民网－河北频道 弘扬宪法精神，建设更高水平法治中国 央视网",
           "summary_zh": ""
         },
         {
@@ -124,12 +124,21 @@
           "summary_zh": ""
         },
         {
-          "title": "CR450动车组完成设计定型 时速400公里高铁动车组距离获颁“合格证”只差一步之遥",
+          "title": "视频丨CR450动车组完成设计定型 主要技术指标国际领先",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IR0xtTmZ3cDlvWlJJbTROQzhsVnMzdWh1YWJ4VzNTUXM1WFBVRW5Lb2RYNUlxMUxMUk5JRnFvMTJkUUhnZmx1RnpYNTNiRXZrUjNqVThvRi1iTUJhc0R6dFZRRFlNejdKdzk0MEkzM2M?oc=5",
-          "source": "中国科技网",
-          "published": "2026-12-05T10:19:14+08:00",
-          "summary": "CR450动车组完成设计定型 时速400公里高铁动车组距离获颁“合格证”只差一步之遥 中国科技网 视频丨CR450动车组完成设计定型 主要技术指标国际领先 新浪新闻_手机新浪网 时速400公里，CR450动车组完成设计定型 凤凰网 CR450动车组向商业运营迈出关键一步 中国日报网 世界最快高铁列车完成设计定型 光明网",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KS2ZJbjBEU2N5Tm13YUZCaklBeWQ2OTR4bmlLV1BheE5KcUI0WkIyczdiR1pZNXIzeDFESk9Wc2hxazlSNC1xS05vYWpBVUItMjBpdUZ2YkktVG9XNUZaamFYNWRTZDk2MkFFem1B?oc=5",
+          "source": "中安在线",
+          "published": "2026-12-05T20:03:00+08:00",
+          "summary": "视频丨CR450动车组完成设计定型 主要技术指标国际领先 中安在线 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "遭围殴身亡华人厨师每天工作超11小时 地铁挑衅夺命悲剧",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YLTg0aU9ETm1rU1BIYzhyS3NVbU1ta1pUVGlfWV92Y3NrajRXdG9TODhBU1J0QXNJeFhubXlDaDBUR242eU9UOXlaUGlGNU0yamZDZk84R3FCbENhQVFhSlp1WFYtdk5GSDhMVUNoVjQ?oc=5",
+          "source": "中华网",
+          "published": "2026-12-05T23:39:20+08:00",
+          "summary": "遭围殴身亡华人厨师每天工作超11小时 地铁挑衅夺命悲剧 中华网 马斯克为42岁遇袭身亡的华人厨师发声 凤凰网 “华裔的命也是命”，马斯克：没错 观察者网 新浪网· 新浪网 42岁华人厨师在纽约地铁遭3名未成年人攻击身亡，亲人称“将捐献其器官”，妻子发声：感到非常恐惧；检方拟升级谋杀指控 ThePaper.cn",
           "summary_zh": ""
         },
         {
@@ -139,15 +148,6 @@
           "source": "紫牛新闻",
           "published": "2026-12-05T10:12:00+08:00",
           "summary": "苏州工艺美术职业技术学院打造艺术特色“学思践创”法治育人新格局 紫牛新闻 教育系统“宪法晨读”江西省分会场活动在昌举行 凤凰网江西 宪润童心 法护成长——清丰县检察院风筝未检工作室走进固城镇实验小学开展普法宣讲 中国日报网 视频丨诵读法条、趣味普法 各地开展形式多样宪法宣传活动 新浪新闻_手机新浪网 各地各部门举办国家宪法日系列宣传教育活动 中国青年网",
-          "summary_zh": ""
-        },
-        {
-          "title": "尼日利亚中部暴力冲突已致超60人死亡",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNzQ4dENnSXJjTDhzVTV1X2F5NUlhWlpBeE1UYlFwYXVQTFFqSllWNFZjM2Rtd2JKaXVKOXVYd0hQT1Z0X00zdGZfQm1MbmNDbVFIeGRWZ1c2ZmVIMmJiT0dxY0tDVjlRSWhTMnY3eVlGeVQ3Z0hoYlM1N09wTUMwNnpkQ0lldVVacFU5dmxOZm1KWGtudkFJR0lR?oc=5",
-          "source": "新华网客户端",
-          "published": "2026-12-05T23:37:39+08:00",
-          "summary": "尼日利亚中部暴力冲突已致超60人死亡 新华网客户端 尼日利亚中部多地发生武装袭击 至少52人死亡 中国新闻网 尼日利亚报告称袭击造成逾30人死亡—— 阿纳多卢 UA.NEWS 新浪网· 新浪网 尼日利亚村庄遇袭逾40人死亡—— 阿纳多卢通讯社 UA.NEWS",
           "summary_zh": ""
         },
         {
@@ -165,7 +165,7 @@
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SNzNKbkowVDJVU1NUOXBuaXF3c1ZGX3pYWWItOXZqMDZMbU1BRFptYU1fWk1ic0taOU1tWmhoZ19xeGd1ZGEybUFWVzQwRVhSaVVXOTNEN1VSMUl3QUJuZ2trU1d5ZEwzdlZ3TnhEcGVUdGduQTJMb2tuMA?oc=5",
           "source": "中青在线",
           "published": "2026-12-05T21:34:00+08:00",
-          "summary": "从街头小吃到八大菜系 吸引他的是中餐背后的中国文化与哲学 中青在线 鹭岛飘闽味 隔岸有同香 光明网 老外吃中餐，何以吃成了“老内” | 人民锐评 凤凰网 中餐里的“陕西味儿”——陕西非遗美食为中华美味添彩 央视网 一碗“汤”，熬出千年烟火 Sohu",
+          "summary": "从街头小吃到八大菜系 吸引他的是中餐背后的中国文化与哲学 中青在线 鹭岛飘闽味 隔岸有同香 光明网 老外吃中餐，何以吃成了“老内” | 人民锐评 凤凰网 一碗“汤”，熬出千年烟火 Sohu 五味调和，中餐里的中国世界观 央视网",
           "summary_zh": ""
         },
         {
@@ -189,12 +189,12 @@
       ],
       "ai": [
         {
-          "title": "Why Israel Matters in America’s Artificial Intelligence Competition with China",
-          "title_zh": "为什么以色列在美国与中国的人工智能竞争中很重要",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0lxZ2xlaloyS2J2Rzhkek11YXZ5YkRyN0NYaVV4MTBNVjMzbU5FVnp3bWpHVHBsRTg4MjVVeWNFTlhLU1NwcTh5MzV4UkVWUjNkLUZOV09xejZVNEVCWUVTY1dzTm1teXRoQVk3UDVlWHozVmxBQmtrSDN3WnkzdWpEVmgtajFUc1czTVZpbmxBel8zWURpUGVwRWZWVWotUjl5SkFBelVxS1pPbVpuTVY1b3g?oc=5",
-          "source": "Middle East Forum",
-          "published": "2026-12-05T23:02:57+08:00",
-          "summary": "Why Israel Matters in America’s Artificial Intelligence Competition with China Middle East Forum",
+          "title": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
+          "title_zh": "有 10,000 美元吗？ 2 只不可阻挡的增长股票正在构建人工智能 (AI) 内存超级周期。",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU3pxZDgtWkhXT24zR3dmdFFFNDQ0T1RLUEVpMmpGOE1DeDlFRS1lODRjMnNLdjVGVHpJM2ZCcGFTTWoxQjVqNE1tOVFZS1h3SGlJcjhJSFlITDFOMnZMOTNZLXNqTjZFZm9NSVdpODZHMjNGbjlQaU42ZDlpUzNyOThjUGlYa2hiS0xRNjU5TklvZFlYaFV0dWFMZ3hmNHIyN2JNeEdKV3FuNk40U0R6QkVIamlpZDYyamY0RmxiX0RtU0FGTGlRZWl0V19TeDha?oc=5",
+          "source": "The Motley Fool",
+          "published": "2026-12-05T20:15:02+08:00",
+          "summary": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle. The Motley Fool",
           "summary_zh": ""
         },
         {
@@ -207,12 +207,12 @@
           "summary_zh": ""
         },
         {
-          "title": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
-          "title_zh": "有 10,000 美元吗？ 2 只不可阻挡的增长股票正在构建人工智能 (AI) 内存超级周期。",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU3pxZDgtWkhXT24zR3dmdFFFNDQ0T1RLUEVpMmpGOE1DeDlFRS1lODRjMnNLdjVGVHpJM2ZCcGFTTWoxQjVqNE1tOVFZS1h3SGlJcjhJSFlITDFOMnZMOTNZLXNqTjZFZm9NSVdpODZHMjNGbjlQaU42ZDlpUzNyOThjUGlYa2hiS0xRNjU5TklvZFlYaFV0dWFMZ3hmNHIyN2JNeEdKV3FuNk40U0R6QkVIamlpZDYyamY0RmxiX0RtU0FGTGlRZWl0V19TeDha?oc=5",
-          "source": "The Motley Fool",
-          "published": "2026-12-05T20:15:02+08:00",
-          "summary": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle. The Motley Fool",
+          "title": "Why Israel Matters in America’s Artificial Intelligence Competition with China",
+          "title_zh": "为什么以色列在美国与中国的人工智能竞争中很重要",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0lxZ2xlaloyS2J2Rzhkek11YXZ5YkRyN0NYaVV4MTBNVjMzbU5FVnp3bWpHVHBsRTg4MjVVeWNFTlhLU1NwcTh5MzV4UkVWUjNkLUZOV09xejZVNEVCWUVTY1dzTm1teXRoQVk3UDVlWHozVmxBQmtrSDN3WnkzdWpEVmgtajFUc1czTVZpbmxBel8zWURpUGVwRWZWVWotUjl5SkFBelVxS1pPbVpuTVY1b3g?oc=5",
+          "source": "Middle East Forum",
+          "published": "2026-12-05T23:02:57+08:00",
+          "summary": "Why Israel Matters in America’s Artificial Intelligence Competition with China Middle East Forum",
           "summary_zh": ""
         },
         {
@@ -231,6 +231,15 @@
           "source": "Taipei Times",
           "published": "2026-12-06T00:00:00+08:00",
           "summary": "Artificial intelligence fears cannot be ignored Taipei Times",
+          "summary_zh": ""
+        },
+        {
+          "title": "Why we’re putting AI front and center",
+          "title_zh": "为什么我们将人工智能放在首位",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeWxnVEZSUnh6LW1nZlNvV3VTWEZJSFN1NGNpQWotUHhiRXN3U1VWYlI1Yk1oQm1odWFhRy1nZjUyelYzQ0NhZThPX3pNSU1hX1dFM0xPeUhwanBJWTBfS1Y0NzJDTFhudTdmeGNTaGdTQjhfYUc5ZWU5STJaemY1dTdqelkxNXM?oc=5",
+          "source": "AFRO News",
+          "published": "2026-12-06T03:19:03+08:00",
+          "summary": "Why we’re putting AI front and center AFRO News",
           "summary_zh": ""
         },
         {
@@ -267,15 +276,6 @@
           "source": "ABC News",
           "published": "2026-12-06T01:36:36+08:00",
           "summary": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead ABC News - Breaking News, Latest News and Videos",
-          "summary_zh": ""
-        },
-        {
-          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-          "title_zh": "人类投资者警告说，让人工智能处于人类控制之下，否则就有灭绝的风险",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
-          "source": "BBC",
-          "published": "2026-12-05T18:59:40+08:00",
-          "summary": "Keep AI under human control or risk extinction, Anthropic investor warns BBC",
           "summary_zh": ""
         }
       ]
