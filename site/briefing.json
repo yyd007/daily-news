@@ -1,70 +1,43 @@
 {
   "date": "2026-12-06",
   "morning": {
-    "generated_at": "2026-12-06T03:28:36.562372+08:00",
+    "generated_at": "2026-12-06T16:42:38.774999+08:00",
     "sections": {
       "worldwide": [
-        {
-          "title": "Incumbent Barrow seeks third term as Gambia votes for president",
-          "title_zh": "冈比亚投票选举总统，现任巴罗寻求第三任",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-06T01:39:12+08:00",
-          "summary": "Incumbent Barrow seeks third term as Gambia votes for president Reuters World’s Most Analog Voting System Is at Risk of Being Replaced The New York Times Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process The Guardian Inside The Gambia’s election:...",
-          "summary_zh": ""
-        },
         {
           "title": "Gunmen attack copper and gold mine in Pakistan, kill 5 and take foreign hostages",
           "title_zh": "枪手袭击巴基斯坦铜金矿 造成5人死亡并劫持外国人质",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON0JyVUM4RG9YMHVYWHg1TzhsT2swQ013XzBpRUdLT0ZVUzRRTFU4a3pXTzM5dVhiM3BGTDFNUGo5WnlmbFVTeWhxQVA5UkNDZTJ6Yk1OeWlXS1JXc0dnOURLT2hhSU9qdXZiMWk3c1M5YnIwUVk1VFl4UWcyaTlYSnI4U011YkluYzFFSVlYcl9MYUh2V3I2SmktNl9DSEkzejZBRUdZbHhfTzFLdzJnTVY0N3RZRXdfaUE?oc=5",
           "source": "NBC News",
           "published": "2026-12-05T22:29:50+08:00",
-          "summary": "Gunmen attack copper and gold mine in Pakistan, kill 5 and take foreign hostages NBC News Five killed and foreign hostages seized in militant attack on Pakistan mine BBC EEight civilians killed, foreigners seized: Can Pakistan protect its mines? Al Jazeera Pakistani official...",
+          "summary": "Gunmen attack copper and gold mine in Pakistan, kill 5 and take foreign hostages NBC News Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages KSAT Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen...",
           "summary_zh": ""
         },
         {
-          "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
-          "title_zh": "英国间谍局长警告人工智能的“灾难性风险”和未来的网络破坏",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
-          "source": "AP News",
-          "published": "2026-12-06T01:20:00+08:00",
-          "summary": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead AP News MI6 chief accuses Russia of sabotage, assassinations and cyber attacks BBC Spy chief warns 'we could be in for some difficult times' as wars around the world spread, overlap Fortune MI6...",
+          "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+          "title_zh": "英国军情六处间谍负责人警告人工智能危险，称与俄罗斯的冲突并非“不可避免”",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-06T09:22:17+08:00",
+          "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters MI6 chief warns of ‘cognitive warfare’ and increased threats by Russia The Washington Post MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare | AI...",
           "summary_zh": ""
         },
         {
-          "title": "China: Dozens killed as truck catches fire inside tunnel",
-          "title_zh": "中国：卡车在隧道内起火，数十人死亡",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFNTSzRKaDNNalY5cThadDZocl9pejR6NmhzaHZxcGhqZ0Vtb0pWUFQ0N0RtVVhMalVjTS02UVVJUVFOWVhkd3dycXVXcTFSRkk0X3RrMmlyRU4yQ2FBRVJ4VDMycDd4RFRoTi1USnhTT08zbFoyQ3NGa3FpTi1HUTY3OXFYR2wzOXZIcnRNalhIZ9IBkgFBVV95cUxPZHJzNVFhd2ViZ2ZTZVdGcHhGeVc0cDd5aE1MUVRaR0QwalFvdGtPZ3NLOUxzVE52czJxd1RBaDFVMW5PZ3pTcVZzbkVhei1MR0ppbG5faVl6RFdsMXZrUktvMVNNT1BLa3JYUXFwR2pOMVpaT296T29qbGZYZUxPQXlxMm1iR1owS2ZaYk1fTFMyUQ?oc=5",
+          "title": "New Zealand acting Prime Minister Luxon to be acting finance minister",
+          "title_zh": "新西兰代理总理卢克森将出任代理财政部长",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFGeUludldTSVFyVF9qQ2FMSnpHQmJhZmN2ZnRPaWd6MmZwMWRJUklyR0V0S0tjVXdPdmZYU050b1g2WWhOS2s0TnJPNDFqYm9kTGNvZnBwREhKc21tbzkwczFGb0pDZ2lwSFVpQUR4V294bTB1U0VILXE4TFhNeklBSERnVVotY2hrZGdjQ2J1YUR1MnBFb1Zaamt0S09BdlRuZkJCU3VycXhKSzl4ejVUNDZFaFdPN043MzJR?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-06T11:45:19+08:00",
+          "summary": "New Zealand acting Prime Minister Luxon to be acting finance minister Reuters See more headlines & perspectives on Google News",
+          "summary_zh": ""
+        },
+        {
+          "title": "Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz",
+          "title_zh": "伊朗革命卫队称他们在霍尔木兹海峡击中了5艘油轮",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSlo1VExZNUpOVHNYWjVWeV80WmpBWXNWdC14NFZ3cUhHRWljWktja05lMEJRMXNkSFNKOHRfVnc3THlMcUJHV21Bd1JKSm9QSzc1dEJuSW1sVS1NRGZiOTM1bjdKV3FhVF9ScVNqa0E2d0dlZFNOLVZsVWFpblZzaHdPV2tNTWxISWpBN3pLeW1NY082RXZUUNIBmAFBVV95cUxOQUI0QXlnQU5zbTBLWDZoeGdPVElwWE5sS2J2bzdDb0Z4YWFGYjhVUVhEOVpsaHp0ZVJhSEROM0RZNWVKTkEyYng3RmU3T2d6VWhhaUk4V2hqX25iYW1hbUszNVVzdjZRaE1uMzRSeDllSlFHRVFRTDFUT0IyUGtONWNPdjk2MW1sNFVBVUxoVGlTNUJodGlYQg?oc=5",
           "source": "DW.com",
-          "published": "2026-12-05T19:21:09+08:00",
-          "summary": "China: Dozens killed as truck catches fire inside tunnel DW.com Fire breaks out in Chinese traffic tunnel, killing 26 NBC News At Least 26 People Dead After Semi-Trailer Burst into Flames in Highway Tunnel and Driver Flees the Scene People.com Twenty-six killed in China after...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
-          "title_zh": "俄罗斯主要核设施造成5人死亡后，克里姆林宫表示一切“都在控制之中”",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQlNaLWlPQzk5UEdjOE9COG0xTl9EZDlYLXNDY1N0dTI1U2FSVGlGT1o5VkJIQnJtQUROUXpOaXUwaWNlTmFHUlFzYzdjSEg1eC1rWXM5ZW1pc25iMjZNWTJRVllKbWJDXzBURjhfbmVKc0lja2pUWE96UUhhVFdlYTJScG9OQVdDZ1hETy1Ldw?oc=5",
-          "source": "POLITICO.eu",
-          "published": "2026-12-05T02:13:00+08:00",
-          "summary": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility POLITICO.eu Blast at Russian nuclear site raises an old question: When can you trust the Kremlin? NBC News Explosion at Russian Nuclear-Research Facility Kills Five WSJ Russia: At least 5...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
-          "title_zh": "卡塔尔总理呼吁在中东及其他地区开展对话“拯救生命”",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWjJ0WjE0VFo4SC1lUkh4QllSd3lQTG1obENjbXNiWDYtaURQX1haS2cxQ0JfbEhRMWg5ZmpfWlVvdG5ndDAzRTNma3paX2d6SWx1QmczUjkxdzZNcl9UakpBRDZtVHNBZjhHcHN2ZndBdkZIeU91UEtHM2ZrdVpubURtNjlFbUdDZFctQ1E3c0RQa25xTkJSbXVkYjRmZnl1S2xMcVlnUVE2NWIt0gGyAUFVX3lxTE96aXlRMlNZV2xEY1BZYmZHdkg3ZmlyNk9kOVczT040Sk1lUHBPdjBxVndQN2xDYzVVc0t3Uk5zUXFLcG9LMVlHNUt6cHNremZxdEJVM2NrNXBNWS1xZUFULTlmeVFKSXZtYlp2b0ZlV0l6SlZ4ZG5fVXpGalpvTzBjX0xtY3dNdTdVaTBjdE8xeE9zc0tXZ1pPMWRDRWtSNElTaUVvdUpTUkpzRldSY3l2b2c?oc=5",
-          "source": "Al Jazeera",
-          "published": "2026-12-05T20:22:25+08:00",
-          "summary": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond Al Jazeera See more headlines & perspectives on Google News",
-          "summary_zh": ""
-        },
-        {
-          "title": "More than 600,000 Russian troops killed in Ukraine war, MI6 chief says in rare speech",
-          "title_zh": "军情六处负责人罕见发表讲话称，超过60万俄罗斯士兵在乌克兰战争中丧生",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41cGVLV1JLaU9zdENRUVBsWHhnRDlRYnMzYTFaM1JJM29DU1NidUVva21VVHdMRmxHUlN0cUN1dlhoS3ZuUW9rZmRWT0s3NWd6eE1HdUMwejJKSHdmM0NwX3lKRi1NQWIyWGxkb3RYYkFqQQ?oc=5",
-          "source": "CNN",
-          "published": "2026-12-05T21:06:38+08:00",
-          "summary": "More than 600,000 Russian troops killed in Ukraine war, MI6 chief says in rare speech CNN Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says AP News Russia Suffers Record Military Losses as Ukraine Regains Ground Bloomberg.com Russia...",
+          "published": "2026-12-06T06:38:19+08:00",
+          "summary": "Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz DW.com Iran war updates: Araghchi tells Doha Forum that US failed to achieve goals Al Jazeera Iran claims 5 oil tankers have exploded, and other Mideast news AP News How an Omani smugglers' cove became...",
           "summary_zh": ""
         },
         {
@@ -77,133 +50,178 @@
           "summary_zh": ""
         },
         {
-          "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
-          "title_zh": "真主党领袖与黎巴嫩政府摊牌以求生存",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHJwWkJuYWtobTdaMXF1TldCdERTZHRRN2dwcVZBNzJ3ZU5CdW9vNjNpc2FDNGU2VG9iRkd5dmlkdDNFb0xMbGJudXJpVVdCc2luSW1NLU1Hdm41WGJCTWZUOGU2cXNLS2NKTmFpTW5tV2hDam56bFNDSVFQSnRIZ0lDVzFPVTFXOEdnbkZyeEJpa2Q1?oc=5",
-          "source": "The New York Times",
-          "published": "2026-12-05T23:13:11+08:00",
-          "summary": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival The New York Times Is Hezbollah losing its ability to get what it wants in Lebanon? Al Jazeera Hezbollah supporters block Beirut roads as tension rises over weapons case AP News Hezbollah Protests...",
+          "title": "Hezbollah says it is launching political campaign to defend its existence",
+          "title_zh": "真主党表示正在发起政治运动来捍卫其存在",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJM3l6dlRTaTNBR2NmME9GVzNwSmNLUEZoZmVVYkcxclkzWTlHZ1BVT1NoTEhMbmlNaFBraDAxZTdLb3lHYVVnV2ctbnhUcWVpblo0X3VXQU92UHM?oc=5",
+          "source": "BBC",
+          "published": "2026-12-06T02:55:01+08:00",
+          "summary": "Hezbollah says it is launching political campaign to defend its existence BBC Hezbollah vows campaign to defend its ‘existence’ as street clashes persist Al Jazeera Lebanon’s president urges de-escalation after days of Hezbollah supporters’ protests The Times of Israel...",
           "summary_zh": ""
         },
         {
-          "title": "Man United arrive late at Old Trafford for Coventry clash after fan protest",
-          "title_zh": "曼联在球迷抗议后迟到老特拉福德参加考文垂冲突",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ09ySUMzdkxETFM0YzV5MlFlQTZ0REljOW81bmpZeVVyMkd6Rm52TWlUSGZ3X1ZoVTNVdl9KM1hlNDBiSzlTeHRySEM0b0d1WGw0ZXUyOG9CdlphbTV5eXRwQmdxTHVXTmFzd0pHbGRUSkN4VkVsbENhQVJNa1hKc0JoQUFZY2VyNzJGM1JxS09hY2xFUGdZY2c5Mjd2MDVSbkQw?oc=5",
-          "source": "ESPN",
-          "published": "2026-12-06T01:47:00+08:00",
-          "summary": "Man United arrive late at Old Trafford for Coventry clash after fan protest ESPN Protesting fans block Man United bus and forced delayed kickoff in Premier League game Baltimore Sun Manchester United lead Coventry after fan protest delays kick-off: Live updates The New York...",
+          "title": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term",
+          "title_zh": "冈比亚投票结束，选民使用弹珠而不是选票，巴罗总统寻求第三个任期",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
+          "source": "AP News",
+          "published": "2026-12-06T13:09:00+08:00",
+          "summary": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term AP News Incumbent Barrow seeks third term as Gambia votes for president Reuters Why Gambia’s Unique Marble Voting System Faces an Uncertain Future The New York Times Gambians...",
+          "summary_zh": ""
+        },
+        {
+          "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+          "title_zh": "12 月 6 日的最后期限迫在眉睫，以色列政府：情况如何？",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXJuY0tsell4Zm1TRzdYbF9HeFRHY3JPRWdvWjA4WEtfSzRkeklSTTBzUGktRWRzc2ZyZ2JEeFNIY0ppTkNIdjNfWUxDbHA1RzM3S1ZEREhFQzB4bFRnd2RCdXQ3bXBtMG0yQkx3MmM4UEtpTThJeW1JX2N6VjJCd210V2tlRlVFWG5QSW41bFk1Tm12X0FFa0Y2ZTZpOXJpVlhhNEUyMmxTS2xIOHlUUNIBtgFBVV95cUxPRjRNaU4yZWZiWDJkQnotdlh6bDVpaWFmSmdhS2tkMms3Q05ITG12emVOUEd1LXZkSVF1LWVoMzdiQWg5Rk9zd09VUDVxeExMM3JDM2dDc1NxU0ZHX3BxZmVnd19fa0pRRVFGNEkyazByRlhPZEM1Nk5TNmdZQk1wc0lBSDd5UFRsTjhlU25jQ241UmlNZkVrUUc1amNqWDVwcncyaE5NZmhZSnF6ckxjcDFBbUFrQQ?oc=5",
+          "source": "Al Jazeera",
+          "published": "2026-12-06T03:50:21+08:00",
+          "summary": "December 6 deadline looms for Israel’s government: Where do things stand? Al Jazeera Gadi Eisenkot’s Path to Power in Israel The New Yorker All six members of Bennett’s B’Yachad to join Yashar, bringing it even with Likud The Times of Israel Eisenkot rebuffs 11th-hour unity...",
+          "summary_zh": ""
+        },
+        {
+          "title": "26 killed in smoke-filled tunnel after truck fire in China’s Fujian province",
+          "title_zh": "福建省货车起火 隧道浓烟26人死亡",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONGFGNTNoOXdXd01YUmRYLXVfQmtLcHhTUVlaZ3hFVW95dnV0ZHpfdnJQQklxUkRWMTN0TGZzVzNYSmpjNm5ZRXVqUTZwUXhVdm5ReVpialVXQ2otWDlUZ0JxRWh0SkItaWd4RVh2M2o5enNiUDRJQ3gyUlJTMVYtaG5uN3AyTFpvN2JXLUgyVEVqN2JldjVmclpYS3ZqZWQ0WXhabjhLVGJWVWRHT3FvdnB1LXdMSFlDeDVaRVQzN3lvRnpONWVJbnVHOFMxYXc0ZGfSAdIBQVVfeXFMTk9zN3FOOE5Kb05LTmF5OV9tU08tMDRWZ21JSXlYQlJ6NUUyVlNHam5oSEM3bGdlV3ZWTm1EcmhBOHB3M0VyVUliekZUMjlOWkRvQ09xWWdQczZJakNPdzFYZkR1bE5KdU93LTZDSTEzVndCU0RqS3RBd2VGNDZoSC1lWG1sdW5VU1NfS3hJM25uRzNaRklLWV96c3Y1blZzLU1aeVNCV0I5dWk5YzJXd3BsWk5EUVBkU2tCdG1HZU1xNHBib29EZ3hkTXEtRTBESjNB?oc=5",
+          "source": "South China Morning Post",
+          "published": "2026-12-05T09:44:43+08:00",
+          "summary": "26 killed in smoke-filled tunnel after truck fire in China’s Fujian province South China Morning Post Highway tunnel fire in China kills 26, state media reports BBC At Least 26 People Dead After Semi-Trailer Burst into Flames in Highway Tunnel and Driver Flees the Scene...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
+          "title_zh": "中央情报局局长表示，俄罗斯不太可能在春季之前考虑结束乌克兰战争的协议",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-06T10:08:10+08:00",
+          "summary": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says Reuters CIA director: By end of month, Iran will have no more oil revenue NBC News CIA chief: Trump using ‘strategic patience’ against Iran; they’ll ‘run out of rope eventually’ The Times of Israel...",
           "summary_zh": ""
         }
       ],
       "china": [
         {
-          "title": "浓烟夺命26人——福建吉坑隧道火灾：货车司机分离车头逃生，公交乘客葬身隧道",
+          "title": "良法善治｜从张居正“法之必行”看总书记用典考量",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeEs3RTg5M2pHbTFiMDU2TUY4ZG5jSFBjTDdoUW5WMHRjR3ZxR1BiSFRVemR4Zi1VbXl0ZU1EQVNOZlBGMUtTME4xbTZidW5SbmNWWEsyR1BROE1mT0NfOUM4NmY4LWNLZzdIN1ZucGZ1clVTb3BMNW5QNGJjcEVrMTBjXzhnb056UUlyMHJOZmxhTzlOT2RoYS05TjN1a2FJN1RtOXFoZTNBQjdFN29sNXQ4RVMza1I3OGhRbWRjTGZVNXlnaTFhOF9ydUtIZWFlenJPU3dKOW84QTByUXozMEI5TFpWS2pDaGlqR2FQbVRkV0dRQXE0NE05aTlMMmxKVGtHdHcwMWluSGJJejBDdWpBeXhIRFnSAZcCQVVfeXFMTnB4eWZhWS1DTDNqQWJrN1VRZ0J3SUgxbEw2WUhmTHcyX25obk4xQ0VBRUlHYVI4bGEzZ3BkZzdDTHRTYUlSaGlsT211ZWFlODdGZVFsNmtIQi11NUMtY2ZHRlRKdnB0RUFXaVZWSHZkR1JNaGRTRG1fdUNzNGNOYkRHYkRyYk44NVZTeldodDd1eG44X0gtV2k3d29mMDJMbDkxaGFVSXdxVHMzSlgyWlZGdHRTMU9HNU5VQ3ZVM2lxQ2dmTlFzMEplY2dCZ1lGNENxdDZDQkd4QmdRRXcxaGVaLUxkUWhiME9ybDdiS3QxTXVYblZHOUtuckpBZlkxVl81WTlmQTd1UE9Gald4eTRSelRfUDE4?oc=5",
-          "source": "DW.com",
-          "published": "2026-12-05T20:45:08+08:00",
-          "summary": "浓烟夺命26人——福建吉坑隧道火灾：货车司机分离车头逃生，公交乘客葬身隧道 DW.com 货车司机跑了，大巴司机锁门逃生，40 条生命困在隧道里|半挂货车司机|大巴车司机|新华社|鲁 BC3986|沈海高速_新浪新闻 新浪网 新华视点｜沈海高速福鼎段隧道着火事故追踪 新华网 沈海高速事故涉事客车司机被控制，同车队另一司机事发时也被困隧道，谈如何逃生：若车门打不开，可转动车门上方应急阀 ThePaper.cn 关于沈海高速公路吉坑隧道火情处置情况的通报 中国日报网",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wVmN2WTBDTWNuXzBDc1NsVjRkY1ZCU0pNSUpDMlo4dnNtNEltQUlXSjA1SXZJNTZDWjB1OEk2cF9hY2FjQ0xuVi1GUXBWbFJvZm9ETDJTTWtxUjRyMklzc2xZekFMVHBhT19kS0pXRWw2UQ?oc=5",
+          "source": "人民网",
+          "published": "2026-12-06T15:08:00+08:00",
+          "summary": "良法善治｜从张居正“法之必行”看总书记用典考量 人民网 良法善治｜从张居正“法之必行”看总书记用典考量- 中国日报网 China Daily 全民普法怎样实现精准滴灌（政策问答·回应关切） 人民日报 市委常委会召开会议 传达学习习近平总书记重要指示精神 研究部署法治宣传教育工作等事项 市委书记尹力主持会议 北京市人民政府门户网站 时政微观察丨法治建设，总书记这些用典意蕴深远 光明网",
           "summary_zh": ""
         },
         {
-          "title": "宪伴伊吾·法骁骁邀你来学法 伊吾县举办“12·4”国家宪法日法治宣传趣味活动",
+          "title": "中国国际志愿者行动统一标识发布，五色祥云纹样环抱成圆、汇聚成“心”",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU1ZUNml6OFEwUmFESGJwanBlcmZQOVBQN0t4aWZ5dkIzUTBoYnB2YzJNaDVsenZTbDlYSXdiTWNMTkU3dXJmb25tUXUwRUxsS2xueE4zdHVBemRhRHFxamNXb0h4dkRkc21SSmhoY29QcWZqQi13S3B1ZEMwUkJmRVlQcw?oc=5",
-          "source": "中国新闻网",
-          "published": "2026-12-06T00:04:34+08:00",
-          "summary": "宪伴伊吾·法骁骁邀你来学法 伊吾县举办“12·4”国家宪法日法治宣传趣味活动 中国新闻网 南湖新区开展国家宪法日系列活动 新浪财经_金融信息服务商 普及法律知识 宣传法治观念 光明网 河北迁安：时代风尚进乡村 宪法宣传润民心 人民网－河北频道 弘扬宪法精神，建设更高水平法治中国 央视网",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nZVBxQ0lZTGpXZ1lIMmo5ODVsa3R6YmZIazZGd0V2LXNQZmtTTlM4TnNXMEkzbUpRY01rWVAyaUNBb1FUSjR0czhNUlVsYTQ0RGVVWEI4ZkhZOUQ4VFY1bg?oc=5",
+          "source": "ThePaper.cn",
+          "published": "2026-12-06T14:30:37+08:00",
+          "summary": "中国国际志愿者行动统一标识发布，五色祥云纹样环抱成圆、汇聚成“心” ThePaper.cn 各地开展志愿服务活动 弘扬志愿精神 凤凰网 来罗定赶场文明集市，解锁不一样的国际志愿者日 Sohu 中国国际志愿者行动发布统一标识和服饰 中国网新闻中心 志愿同心 世界同行——南通市举办2026年“12·5”国际志愿者日主题活动 China Daily",
           "summary_zh": ""
         },
         {
-          "title": "海军参加第十六届中国航展舰艇编队夜泊珠海",
+          "title": "沈海高速福鼎段隧道事故伤者病情趋稳",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc0R0X1k4NDJJRE9kS0ZKWkFYUDY3cUpZV01IOXNGeXY4Q2ZvSWowRHdYQjIzU19XQ0R3c1FNM1NuR3V3UnlyMjhaM1BaSnZnOGhqTGxhNkxVSTNaTTFpQTZPS0h2NU1Idnl4OHVaSm9TdzM5WU1IR1d5TU9rMnBiSWJjU1Uwdw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZW1BUVNyLVA4STRHdHJaa196MS1BZlJxbUlLYWNoRzROd2poYXJUb2x6ZHRkVzI2TF8ydGs2UlVDMmJsOWcwSzh1OTlUN196ZHN4bXB3THRxTm5WSzdmcFYzRVpnSXcwVXlJVHQzSmprbWZxSFFDdUNOazV1d1VYTjY5SQ?oc=5",
           "source": "新华网",
-          "published": "2026-12-05T22:20:32+08:00",
-          "summary": "海军参加第十六届中国航展舰艇编队夜泊珠海 新华网 海军舰艇编队陆续抵达航展现场，055大驱命名城市即将公开 观察者网 海军参加第十六届中国航展舰艇编队抵达珠海 中国网 新055大驱，首次亮相！ 新浪新闻_手机新浪网 中国航展现场｜“海上浮岛”：直击湖北舰靠泊珠海港口，台湾退役舰长现场激情讲解 ThePaper.cn",
+          "published": "2026-12-06T15:45:16+08:00",
+          "summary": "沈海高速福鼎段隧道事故伤者病情趋稳 新华网 福建省委书记：沈海高速事故教训惨痛，进一步紧起来、动起来、硬起来、狠起来，眼睛瞪起来 凤凰网 记者直击｜沈海高速福鼎段吉坑隧道车辆着火事故后：当地组建救治专班，现场作业有序推进 人民网-福建频道 宁德高速隧道大火致26死 涉事客运公司成立一年半已被罚29次(含视频) 财新 吉坑隧道事故致26死，涉事客运公司成立一年半已被罚29次 ThePaper.cn",
           "summary_zh": ""
         },
         {
-          "title": "视频丨CR450动车组完成设计定型 主要技术指标国际领先",
+          "title": "“中餐”等60项非遗列入联合国教科文组织非遗名录",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KS2ZJbjBEU2N5Tm13YUZCaklBeWQ2OTR4bmlLV1BheE5KcUI0WkIyczdiR1pZNXIzeDFESk9Wc2hxazlSNC1xS05vYWpBVUItMjBpdUZ2YkktVG9XNUZaamFYNWRTZDk2MkFFem1B?oc=5",
-          "source": "中安在线",
-          "published": "2026-12-05T20:03:00+08:00",
-          "summary": "视频丨CR450动车组完成设计定型 主要技术指标国际领先 中安在线 在Google 新闻上查看更多头条新闻和观点",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13TEhJYnQ0QWc5eGxCYnJ5SlloNWZuaG5jX1NueTR3eUVYS0ZzV1M5cXM2Uk92U2t1WFFSUm9kd0F5MEFUWHFZbDU3RFhuR0V3WXVSX1JGUmhKVkJXYS1QVTVpQ0FqSEpwdEl5aHVvSWE4cTVkcV9IbnFIaFM?oc=5",
+          "source": "求是",
+          "published": "2026-12-06T11:00:36+08:00",
+          "summary": "“中餐”等60项非遗列入联合国教科文组织非遗名录 求是 一口锅一张桌，重庆人写出最朴实的“分享” 新华网重庆 中餐求新不离根 凤凰网 记忆 | 今天，格外怀念他！与天津有关！ ThePaper.cn 鹭岛飘闽味 隔岸有同香 中国青年网",
           "summary_zh": ""
         },
         {
-          "title": "遭围殴身亡华人厨师每天工作超11小时 地铁挑衅夺命悲剧",
+          "title": "知情人士：初步迹象显示美军误击己方F-16战机",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YLTg0aU9ETm1rU1BIYzhyS3NVbU1ta1pUVGlfWV92Y3NrajRXdG9TODhBU1J0QXNJeFhubXlDaDBUR242eU9UOXlaUGlGNU0yamZDZk84R3FCbENhQVFhSlp1WFYtdk5GSDhMVUNoVjQ?oc=5",
-          "source": "中华网",
-          "published": "2026-12-05T23:39:20+08:00",
-          "summary": "遭围殴身亡华人厨师每天工作超11小时 地铁挑衅夺命悲剧 中华网 马斯克为42岁遇袭身亡的华人厨师发声 凤凰网 “华裔的命也是命”，马斯克：没错 观察者网 新浪网· 新浪网 42岁华人厨师在纽约地铁遭3名未成年人攻击身亡，亲人称“将捐献其器官”，妻子发声：感到非常恐惧；检方拟升级谋杀指控 ThePaper.cn",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rdVJLZ0VQd2ZQbUdtaG9IWFFtZ3FtWG5ELW1QSHZJOXo0TDNlZl80aks4TU5fVWtNRGtCd0NxMHlJdlptMW53UVZlVHJHNlUzb2k4Rl9OYkY2UU1XZWlCdU1hSWpiUnQxUlVjb3RwRDJpRUhlWEp3aw?oc=5",
+          "source": "央视网",
+          "published": "2026-12-06T14:16:42+08:00",
+          "summary": "知情人士：初步迹象显示美军误击己方F-16战机 央视网 美军证实坠毁F-16战机飞行员获救 凤凰网 伊朗哈塔姆·安比亚中央司令部称美军F-16战机发生“误击”事件 中国日报网 自家F-16打了自家F-16？美军正在查 观察者网 一架美F-16战机在霍尔木兹海峡附近坠毁 浙江在线",
           "summary_zh": ""
         },
         {
-          "title": "苏州工艺美术职业技术学院打造艺术特色“学思践创”法治育人新格局",
+          "title": "珠海航展首设海上装备区 湖北舰踏浪而来",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0bmRCLXZzSThlSjFFdmQwemdYMjZJdllfMG5BelNucnNnaGV3RGxFSGwteDNyQ2pSRk1fNl9CcDViQUUwd1YxTlJjZHB0bnk1T3ZCdi1HOWxUVkduYVpQZ0MweGdSV29sZ21TT2N6V2ZLelFSRnAtQw?oc=5",
-          "source": "紫牛新闻",
-          "published": "2026-12-05T10:12:00+08:00",
-          "summary": "苏州工艺美术职业技术学院打造艺术特色“学思践创”法治育人新格局 紫牛新闻 教育系统“宪法晨读”江西省分会场活动在昌举行 凤凰网江西 宪润童心 法护成长——清丰县检察院风筝未检工作室走进固城镇实验小学开展普法宣讲 中国日报网 视频丨诵读法条、趣味普法 各地开展形式多样宪法宣传活动 新浪新闻_手机新浪网 各地各部门举办国家宪法日系列宣传教育活动 中国青年网",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kdDh5bjdBc3ozcjljd2hZS2NpQ05nSTgwM24zYWVZLUpxWGsxUFdydmtZdk1DUzNOX01OLVhsUFFnTm5nSWJNdlhxQkxqYS1jUmw5bjRhYXJtR1BMQUZoa1hSMHdyYXdpNjFpUGlIWThpdw?oc=5",
+          "source": "荆楚网",
+          "published": "2026-12-06T08:11:56+08:00",
+          "summary": "珠海航展首设海上装备区 湖北舰踏浪而来 荆楚网 在Google 新闻上查看更多头条新闻和观点",
           "summary_zh": ""
         },
         {
-          "title": "一习话·良法善治｜“树立宪法法律至上、法律面前人人平等的法治理念”",
+          "title": "中国海警依法驱离日非法进入我钓鱼岛领海船只",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52V2hDZXc4M3BzTlBrdG5KMmRwdzJjdXI0S2NyQVRQeXJJdjBRTnFjQ1R6VDd3QjRBWXVqRFZXcHhOX0dGOWlrS05qUE5WZDNxODFWZ2hwVU1KWDJVRHp0clFGSkNXTDQx?oc=5",
-          "source": "紫牛新闻",
-          "published": "2026-12-05T20:24:00+08:00",
-          "summary": "一习话·良法善治｜“树立宪法法律至上、法律面前人人平等的法治理念” 紫牛新闻 在Google 新闻上查看更多头条新闻和观点",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KSFgydklFak5DS2laeDMxNHVjWi14bVZwSmdiX3JHSzA3ak5QbkVneG9IcmNHcHhjZDFsQ0RlT0M5TDVTOTBLNjFjV3h2Y0gxODBiOC1ORWw?oc=5",
+          "source": "中华人民共和国国防部",
+          "published": "2026-12-06T15:00:23+08:00",
+          "summary": "中国海警依法驱离日非法进入我钓鱼岛领海船只 中华人民共和国国防部 在Google 新闻上查看更多头条新闻和观点",
           "summary_zh": ""
         },
         {
-          "title": "从街头小吃到八大菜系 吸引他的是中餐背后的中国文化与哲学",
+          "title": "北京今冬首场明显降雪，暴雪蓝色、道路结冰黄色预警生效",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SNzNKbkowVDJVU1NUOXBuaXF3c1ZGX3pYWWItOXZqMDZMbU1BRFptYU1fWk1ic0taOU1tWmhoZ19xeGd1ZGEybUFWVzQwRVhSaVVXOTNEN1VSMUl3QUJuZ2trU1d5ZEwzdlZ3TnhEcGVUdGduQTJMb2tuMA?oc=5",
-          "source": "中青在线",
-          "published": "2026-12-05T21:34:00+08:00",
-          "summary": "从街头小吃到八大菜系 吸引他的是中餐背后的中国文化与哲学 中青在线 鹭岛飘闽味 隔岸有同香 光明网 老外吃中餐，何以吃成了“老内” | 人民锐评 凤凰网 一碗“汤”，熬出千年烟火 Sohu 五味调和，中餐里的中国世界观 央视网",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TV01yZ1R2NG41UG94c0h1SV9jbFd2QjJjMzJPNTdHUlEtU1c5dk9MYWpLdzlYcTZRNTJqZ1hBZWM0WHNhQVlaNlBRVUthM21qUjFpQkN1UU41S2JESHNhOVNUUnU?oc=5",
+          "source": "新京报",
+          "published": "2026-12-06T13:36:00+08:00",
+          "summary": "北京今冬首场明显降雪，暴雪蓝色、道路结冰黄色预警生效 新京报 7.4万人备勤！北京扫雪铲冰备勤力量物资全部到位 北京市人民政府门户网站 北京多地区飘雪，暴雪蓝色、道路结冰黄色双预警齐发 ThePaper.cn 北京日报 新浪网 迎降雪 北京做好城市运行保障 新华网",
           "summary_zh": ""
         },
         {
-          "title": "中国航空工业集团将携370余项航空装备及技术产品亮相中国航展-欧时大参–欧时网",
+          "title": "大学校长聚首 发出教育科技人才一体发展“腾冲倡议”",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeTdicm9qNVkxQ0w5aTVRdHJvMW4zUXhUaWZJREtnLWcycjBQN21pbWF2bW1icUJoTm53WDdWWW5xVVE1RHJZcXQya0JSRE5LQ2NSVDNjVXhkRUhySmtTSTdCSnluZ25MQ2ZwdmstYjd0MkdqVDVrLUNZMGNtblBjaFROOXFzc1VkYW45WF9LM25JeTVqZ0E?oc=5",
-          "source": "欧洲时报",
-          "published": "2026-12-05T22:28:01+08:00",
-          "summary": "中国航空工业集团将携370余项航空装备及技术产品亮相中国航展-欧时大参–欧时网 欧洲时报 蓝天上的答卷 新华网 歼35A当着全场记者的镜头隐身消失 但这只是光学上的“隐身” 驱动之家 第十六届中国国际航空航天博览会组织多型参展飞机进行适应性飞行 中国日报网 蓝天之约｜震撼出场！八一飞行表演队全流程演练 看点十足 光明网",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PZy1aZzQxeWJTcy1GbDdrV3l5Q05CbXZSQ2hLR1JTckhnelVEZU44MFNiNWlVMUZUSml5WHVWcFZyYkhZakxDdXNBLWNzN3hqVUQ5ZVFoU3ZGRG9KblhER2pyMlJjeGtXUGMxMEFyRmw?oc=5",
+          "source": "中国科技网",
+          "published": "2026-12-06T11:40:14+08:00",
+          "summary": "大学校长聚首 发出教育科技人才一体发展“腾冲倡议” 中国科技网 刘奇凡会见腾冲科学家论坛外方嘉宾代表 ThePaper.cn 借智聚力，看“科创天团”如何献策活力云南- 中国日报网 China Daily 以科创之力破题 推动高原湖泊治理提质 人民网 免疫生物学家陈志坚获2026腾冲科学大奖 新浪财经",
           "summary_zh": ""
         },
         {
-          "title": "大雾、暴雪、寒潮、强对流天气预警齐发",
+          "title": "五大作战体系齐聚 航空工业集团370余项装备及技术产品亮相中国航展",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Nbmpkbk16eGZBQ205Yk5aUGxzMUlucHFVWUdUQlZnb0NGYXk1ODh6QmhENjdnbmJHb3NSNnlNV3JBZ0hZSWZSV3BmQ0xDWmNycmpJbVBTUm42RFFDSXNyZ3BCWXNqUDBPRlV4alJlMzVjQQ?oc=5",
-          "source": "京报网",
-          "published": "2026-12-05T19:37:00+08:00",
-          "summary": "大雾、暴雪、寒潮、强对流天气预警齐发 京报网 重大气象灾害四级应急响应！江西局地将有暴雨、强对流天 凤凰网江西 “暴热”后将直面寒潮降温“暴击”，大到暴雪范围同步扩大 光明网 12月5日至8日，我国将出现大范围雨雪和寒潮天气 ThePaper.cn 本周末南方气温将大面积创新高 华北黄淮等地将现雨雪转换 中国青年网",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1COFprSFdCVmlOLUZWa2Npb0VyYUFmeFhOTE5lUnJCX0tRRjVRM3FtLVRRUWgzTGFqWW4yLXZtVk12MmJGNHhUWHZB?oc=5",
+          "source": "凤凰网",
+          "published": "2026-12-06T12:42:13+08:00",
+          "summary": "五大作战体系齐聚 航空工业集团370余项装备及技术产品亮相中国航展 凤凰网 蓝天上的答卷 中国日报网 珠海航展明天开幕 近50个国家和地区超3000件装备参展 新浪网 中国航展｜首次亮相航展的运9反潜机有何特点？海军回应 ThePaper.cn 歼35A当着全场记者的镜头隐身消失 但这只是光学上的“隐身” 驱动之家",
           "summary_zh": ""
         }
       ],
       "ai": [
         {
-          "title": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
-          "title_zh": "有 10,000 美元吗？ 2 只不可阻挡的增长股票正在构建人工智能 (AI) 内存超级周期。",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU3pxZDgtWkhXT24zR3dmdFFFNDQ0T1RLUEVpMmpGOE1DeDlFRS1lODRjMnNLdjVGVHpJM2ZCcGFTTWoxQjVqNE1tOVFZS1h3SGlJcjhJSFlITDFOMnZMOTNZLXNqTjZFZm9NSVdpODZHMjNGbjlQaU42ZDlpUzNyOThjUGlYa2hiS0xRNjU5TklvZFlYaFV0dWFMZ3hmNHIyN2JNeEdKV3FuNk40U0R6QkVIamlpZDYyamY0RmxiX0RtU0FGTGlRZWl0V19TeDha?oc=5",
+          "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life",
+          "title_zh": "2只可以帮助你为生活做好准备的人工智能（AI）芯片股",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUhBVy0xVW9JTl84d3NKZGZNeFdseUQwcThaR0JOOVdzd3VleGs4eWNlYXk0aWxpTktCMk1OUzI2WTVIODQ0R1NqR1g3UU5hM3k0NjQ0ODdHaGFpWmt2WkxyenhMYWZ5eUxCWkZ4S0RSakhPUTRoVDlkSnloRzhDSkVmbWgzUTFIOXhnNlJrWVA5N2FvRDRNbWR5RWkxZjZuT0txYmxLb0JlWFBQRTYyZ0d5TnlVT2VUMC1v?oc=5",
           "source": "The Motley Fool",
-          "published": "2026-12-05T20:15:02+08:00",
-          "summary": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle. The Motley Fool",
+          "published": "2026-12-06T16:30:02+08:00",
+          "summary": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life The Motley Fool",
           "summary_zh": ""
         },
         {
-          "title": "How Artificial Intelligence Got Its Name",
-          "title_zh": "人工智能如何得名",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01R2R6c2V1UHp5bzAxRElMTXI2MGJoSkJMeDFHX2g3OEVsQW9Gdm94MjlOMWJfZ3plcXZXMlhRaU5zRkUwUzRjMTNQNldReUZ3N1BRWnpfb0wwdkR5ZWowQ3g0NmVaSnFBOGNCdThlUmZVZmNT?oc=5",
-          "source": "Nautilus | Science Connected",
-          "published": "2026-12-05T21:04:21+08:00",
-          "summary": "How Artificial Intelligence Got Its Name Nautilus | Science Connected",
+          "title": "Artificial Intelligence Companions, Loneliness, and Digital Overreliance Among Adolescents and Young Adults: A Narrative Review",
+          "title_zh": "青少年和年轻人的人工智能伴侣、孤独和数字过度依赖：叙事回顾",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNHZRUXA2NHVTRWhubVItNWktNDJQQVAxdU1fYV9tLVlZTS1yR2Z1VHZoYjQ0cFpDeENOc05rdENGNk00NGRUdUxKQlpBZEZ1NGp6MHZrdERtRldNUGNDdnFnRzMycDNMa1I1eWprczNpUTNZT1BCdVlHRzUzd0pUQnFGNUtDN1VpaW9nQTlYSmVjUjVyMXVIN3lndWkxUlRhSG1wbVg5MUZzYXh1RTNBUThVV0Q1V25vb0ppVE9kUm01VWlMaV96Ulp0QnV5ZGYxVUV2UjAwaGQ2a09yaFc3bGRRU3VJdHczT19tTXhkNUxndktfREE?oc=5",
+          "source": "Cureus",
+          "published": "2026-12-06T10:35:50+08:00",
+          "summary": "Artificial Intelligence Companions, Loneliness, and Digital Overreliance Among Adolescents and Young Adults: A Narrative Review Cureus",
+          "summary_zh": ""
+        },
+        {
+          "title": "How artificial intelligence got its name, and why ‘super intelligence’ isn’t the same thing",
+          "title_zh": "人工智能如何得名，以及为什么“超级智能”不是一回事",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaldEV1MzZDBZUFRfYlkxVnQtbkx4bDdSc0JDLU1YZDc3Nm1BSHZuLWRKY0NwbzhjSXZkZ2kzUzBQaXpROXJtbjlRVzhXVlY1ZE5KX2VBdWNtQWxWT2FVWlZIYWtEYVZJNlRVNjRnTW5QZlNrQ2JCRFZEQnR1eWlZbGViQXpjY2dJLUVjWEplaHZ1YWJ0VjlheGlSSWJJc2FGaTBaQzdRbEp6ZTZkZ1A0QUVDbmh6SHhBazlHQVpmbEk4NUhhdm9N?oc=5",
+          "source": "Local News Matters",
+          "published": "2026-12-06T08:00:00+08:00",
+          "summary": "How artificial intelligence got its name, and why ‘super intelligence’ isn’t the same thing Local News Matters",
+          "summary_zh": ""
+        },
+        {
+          "title": "The world needs an international agency to oversee artificial intelligence. Right now!",
+          "title_zh": "世界需要一个国际机构来监督人工智能。现在！",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXQ4bHhtX2RJS1ZERmhyckdJanRGbWZHZkoxQWduWG13Z1BoN2w0MndHLXFiZUhXaVhkWE1hNlMzMGJSLUVONGdtVmlCQ3gwckN2ZW1pZlpWMjlKaFk3OWFSZGRIVl9jT1dqb0ozVjk5VURhRDNjVG9WUERpWXdfcHRPazdSQmFTdHRjRFJ3NUpUaWVqaEZMaGdR?oc=5",
+          "source": "Bullying Sin Fronteras",
+          "published": "2026-12-06T09:43:26+08:00",
+          "summary": "The world needs an international agency to oversee artificial intelligence. Right now! Bullying Sin Fronteras",
           "summary_zh": ""
         },
         {
@@ -216,12 +234,30 @@
           "summary_zh": ""
         },
         {
-          "title": "Walters: Artificial intelligence fears and profits play yin-and-yang roles in California politics",
-          "title_zh": "沃尔特斯：人工智能的恐惧和利润在加州政治中扮演着阴阳角色",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajExbVBlaVdnZzRDM0x5bENENk5pODhxNlZfS09oM2ZndF9NdnA1cG9jQ2tEYWdqS09hSk9BVnFGeGtIdWJ3bS1HMUtyNExBU3I0RXlRSk9OM0dmdlBYdXIwSm1vVF9jZG1QUFZWb01zTnBINUlPVVM4WlQxWk5aS0EyYkpRelhNc29nNmNLc0dreF9mZTJ0cG44YmJYVzdyaEMyYjdVMVpHbzdoUlZYdUF6Q1RVTWdZb2FCMXdnSk1qXzBnWmRpR3A3Y3hLOU9FR3c?oc=5",
-          "source": "The Mercury News",
-          "published": "2026-12-05T19:00:32+08:00",
-          "summary": "Walters: Artificial intelligence fears and profits play yin-and-yang roles in California politics The Mercury News",
+          "title": "Olive Free Library adapts to artificial intelligence",
+          "title_zh": "Olive Free Library 适应人工智能",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcEFGYjNIREhlMWItOWpfd0tmOC0wQXJ5dk43OGxHMjlYOVp2M01JSGN5bzgxZHBXOWZoTDkzanBHZzVIanl2aWlGdHVCMUx4eE1sTjkxZnBvd0Niclk0S2NOZThRZVFuQkNENk9pdXE4TWcxR0tSVUdXS0xVNXJPcWdCT0h0alBwdGd1cXFWQUEtc3J1YXREaQ?oc=5",
+          "source": "Daily Freeman",
+          "published": "2026-12-06T04:16:11+08:00",
+          "summary": "Olive Free Library adapts to artificial intelligence Daily Freeman",
+          "summary_zh": ""
+        },
+        {
+          "title": "The Intelligent Economy: China's New Growth Engine Driven by Artificial Intelligence",
+          "title_zh": "智能经济：人工智能驱动的中国新增长引擎",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcEtjRG9xcVFpa3lDVzNNZkdGWVd5blRGTHR1MW53aHljRWZvWU5VU0ROaXYxNGFzOThGM09pSXRrTHlraHowR0hZOEJ0dFQ5T0hZQ3BkWDhSSTNrYTNxcEw1bC1ZVmpLVkYwRXZwMmxnTS1rSW90Z0ZidWJRbGN3WTV1R3QzZjZjM1U0RlNNekpLemcxQmR1S3BCVnd1cXM1N0pTRUVlbVdqZHpQblIwYg?oc=5",
+          "source": "Alwihda Info",
+          "published": "2026-12-06T09:15:47+08:00",
+          "summary": "The Intelligent Economy: China's New Growth Engine Driven by Artificial Intelligence Alwihda Info",
+          "summary_zh": ""
+        },
+        {
+          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+          "title_zh": "Anthropic 和 OpenAI 的 AI 模型发现在线数据保护的某些方式存在缺陷",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5",
+          "source": "AP News",
+          "published": "2026-12-06T05:25:00+08:00",
+          "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online AP News",
           "summary_zh": ""
         },
         {
@@ -234,48 +270,12 @@
           "summary_zh": ""
         },
         {
-          "title": "Why we’re putting AI front and center",
-          "title_zh": "为什么我们将人工智能放在首位",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeWxnVEZSUnh6LW1nZlNvV3VTWEZJSFN1NGNpQWotUHhiRXN3U1VWYlI1Yk1oQm1odWFhRy1nZjUyelYzQ0NhZThPX3pNSU1hX1dFM0xPeUhwanBJWTBfS1Y0NzJDTFhudTdmeGNTaGdTQjhfYUc5ZWU5STJaemY1dTdqelkxNXM?oc=5",
-          "source": "AFRO News",
-          "published": "2026-12-06T03:19:03+08:00",
-          "summary": "Why we’re putting AI front and center AFRO News",
-          "summary_zh": ""
-        },
-        {
-          "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
-          "title_zh": "英国军情六处间谍负责人警告人工智能危险，称与俄罗斯的冲突并非“不可避免”",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-05T22:03:48+08:00",
-          "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
-          "summary_zh": ""
-        },
-        {
-          "title": "Why Cerebras Systems Stock Surged This Week",
-          "title_zh": "为什么 Cerebras Systems 股票本周飙升",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95eVNFVUw5OG1vZEg0ZDNFc2Jsb21kVlFPNDE0aWcydXhWZFFmWER1bzFNR3NoSUMyWkk2R3l1SWRFNk5pN3BrVlJueENZTlJsa2ZSUk1JQkRZcEN2WGxvTGV4OExmbXIyVG9iUTJBTXIwT0NoSVVIUjdB?oc=5",
-          "source": "Nasdaq",
-          "published": "2026-12-06T02:16:00+08:00",
-          "summary": "Why Cerebras Systems Stock Surged This Week Nasdaq",
-          "summary_zh": ""
-        },
-        {
-          "title": "OpenAI Faces UN Human Rights Complaint Over Growing Climate Footprint",
-          "title_zh": "OpenAI 因气候足迹不断增长而面临联合国人权投诉",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaDEtZFA1aGlhMG9vWjVwd25TeDNib2pwVGN1TTBBVkdzZlowMFVCTjRBTXo5NExqUXBOMDNDc0VUdFVxdnkxNXNKU1JBc3VGLWhiRk95OGJ1aml1Q2MtSU1sc1pRaExYcHVBTlNBcWlBeWRyYmZqRkdKTFFnRy00aHpaVk5XRU1GYUM2dGhoRnlpOTRPeTFZVFNGU0V4bmd6RGFjam1HZw?oc=5",
-          "source": "KQED",
-          "published": "2026-12-05T23:00:00+08:00",
-          "summary": "OpenAI Faces UN Human Rights Complaint Over Growing Climate Footprint KQED",
-          "summary_zh": ""
-        },
-        {
-          "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
-          "title_zh": "英国间谍负责人警告人工智能的“灾难性风险”和未来的网络破坏",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOczFWTHNNOTB3SVlVOTZkZlJLM183LWRhdzlhcjdTVE5PaU5QRUxxeGhGZC1Nb1hfNnlzamh5VTEzXzZVT09RY3NxNDJhM2g5YkktM0VPRW5MdThzWDI3ejhXNnNkV3I3aG94WklQQTR1QWtFcHZYdXVmbmlkdUpvR1J0RnJyenRpbnlOQVpuRWtMV0RZM1k4WkdlLWNxVzR3YndEUG1R0gGrAUFVX3lxTE44NlRVVUlkWUxvQjc3eFJrZTZXaU93MzBxWFZSajVSU0lKTWU0Rmt1bkxBUkVfMHZiLU1TMko3UnQ3UWVlN0hzWGdWN01jOWpXTFQ2elhmTEtZSWQ1RjRPR2RHTFlFcFVmbEIyWUVhdkNMYWZQVlM1UnN3MmJaX0NkenNkZTM5Qk9WNS1HR2xLZzhnWmxrWmxyUTdqNGo3QXlWVGJ0cHJYWW1UZw?oc=5",
-          "source": "ABC News",
-          "published": "2026-12-06T01:36:36+08:00",
-          "summary": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead ABC News - Breaking News, Latest News and Videos",
+          "title": "Artificial intelligence for clinically significant prostate cancer detection: a modality-specific meta-analysis of MRI reader workflows and emerging ultrasound applications",
+          "title_zh": "用于具有临床意义的前列腺癌检测的人工智能：MRI 读取器工作流程和新兴超声应用的特定模态荟萃分析",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMkhpMW5CeWRaQV8zd01LSDdSQ2VBYXNLLVdiTXVJdTRjSlVyemRkempLbUFfLXcxbWRZcDFwaHdJa05KS2xScU5qQ0EzVWRjcmxyQ2lYYmJUTFlNQXZZUGR4MUVCY1A2ZENUd1BpaDlVbEF6aVI1a2FOQ0NXRDdia2ZIblRINWFLQm9rZ0R6dE1JREluWFRGMlJxQ1BiekduRDd4LWlNQ2hTdw?oc=5",
+          "source": "springermedicine.com",
+          "published": "2026-12-06T09:05:32+08:00",
+          "summary": "Artificial intelligence for clinically significant prostate cancer detection: a modality-specific meta-analysis of MRI reader workflows and emerging ultrasound applications springermedicine.com",
           "summary_zh": ""
         }
       ]
