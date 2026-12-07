@@ -1,34 +1,43 @@
 {
   "date": "2026-12-07",
   "morning": {
-    "generated_at": "2026-12-07T17:41:54.547332+08:00",
+    "generated_at": "2026-12-07T18:28:07.053141+08:00",
     "sections": {
       "worldwide": [
+        {
+          "title": "Malaysia says search for missing flight MH370 has resumed",
+          "title_zh": "马来西亚表示已恢复搜寻失踪航班 MH370",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNWVMVGlGTzZtamR6U0ZYQ2ZUUHFoQUtmNDhaemozRHRYMVhGTDlkTFdybVUxSjN5aGNUQk9TWjBland3TGdDaUdoVmJCZWNBR0lXV3Z2VWdPdTE2eER6ZXhOcXhUbFBENHctRmdwY0xiT2p4U3pkV2dQWDBKNmhwR01sWDZRYlBxRy1Jdk82YXcyRnVac0NveW56emlIWmdjeXZsNkNEMk9abDExU0FHS21DeGtNT0tNOHlIa3JPQ0xwSTlw?oc=5",
+          "source": "Euronews",
+          "published": "2026-12-07T15:28:27+08:00",
+          "summary": "Malaysia says search for missing flight MH370 has resumed Euronews See more headlines & perspectives on Google News",
+          "summary_zh": ""
+        },
         {
           "title": "Israel's Eisenkot says he's formed a government, vote expected this week",
           "title_zh": "以色列艾森科特表示他已组建政府，预计本周举行投票",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZklCUnFmSE5sTklCSTA0Vk1DQU9EMy0zZEZ0bWlySUxEc0F3djFSc2U3MjMweWVRdjlpenBzMEhSREFienRMZEVvZHNPaThJOGV0MzBDaDNETkRVdU9OV3VQdDJvdXBraWtKbERyZmFuRjFGM2V1ZGY0VWJOUQ?oc=5",
           "source": "Axios",
           "published": "2026-12-07T11:25:53+08:00",
-          "summary": "Israel's Eisenkot says he's formed a government, vote expected this week Axios Who is Gadi Eisenkot, the little-known Israeli politician who could end the Netanyahu era CNN Eisenkot Readies for Vote on Fragile Coalition to Oust Netanyahu Bloomberg.com Gadi Eisenkot Says He Is...",
+          "summary": "Israel's Eisenkot says he's formed a government, vote expected this week Axios Gadi Eisenkot Says He Is Ready to Form Government in Israel The New York Times Who is Gadi Eisenkot, the little-known Israeli politician who could end the Netanyahu era? CNN Eisenkot formally...",
           "summary_zh": ""
         },
         {
-          "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
-          "title_zh": "继续搜寻失踪的马来西亚航空 MH370 航班",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV2dIY0tvb2VMRHREczZzNTVsUHgyS2dPT0taSVBKTmZlNlVJeTZ2NzRJU1IzV0hteWwwRVhveXNNbThVbjJ4ZFZ3QmExaFlyV1R2bzdzS0ZjRHN6aGNCb1pUNWlHcGtKVlNkVm90YlVOcng3WjBJMDF6Vy1RZGttdGpPWV82c2NTT0FSd2J6QzJ0c19OaGNZUDUyTXNrWjTSAaQBQVVfeXFMUHFiV05qWUlJTV91Yk93NkFyOTM0a0NDLUR4bkdZTWRxMzRiUGlwcmFJZk1SeTNsWXdrSk43Vmt6elF6bm96dF9ZeGg1ZUxBYUtCUWxRdkZkN3lwVlVKeGsyMXpsamFGNDV2dmZMc3o1dnJtMTBiSENBanlTV2pxRjVSclRaU0k0d0FaMGR0ZEZEazU3Mm1xQ1JsVm9yUlM2ZWZDTzQ?oc=5",
-          "source": "Al Jazeera",
-          "published": "2026-12-07T11:18:41+08:00",
-          "summary": "Search for missing Malaysia Airlines Flight MH370 resumes Al Jazeera See more headlines & perspectives on Google News",
-          "summary_zh": ""
-        },
-        {
-          "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
-          "title_zh": "利雅得标志性的费沙利亚塔在胡塞武装袭击中被无人机击中",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+          "title": "Norway government secures backing for its budget, averting collapse, Norwegian media report",
+          "title_zh": "挪威媒体报道，挪威政府获得预算支持，避免崩溃",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmVLbmJveTYzb3FaN1VqUGFHWk5wRF9mSWVmMlp3Qk40SENMZ1AtM1RPRDI0Yms5azdsUlM4RFAyWHpiclYzb0F0Y2IwX0JUOG9RazVGamVHaXV1RVkwcUxFSXBFM2hxSm1YN1VvMEdoZ0ZDVFBEY2Y1VVI2Wlg4ZlNzRi1aTU9PMk5HMjlGTlY3UDNsM1NaMTBZT2xYQmRSLVRBVFdDVWtmUQ?oc=5",
           "source": "Reuters",
-          "published": "2026-12-07T11:43:30+08:00",
-          "summary": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack Reuters Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island The Guardian Yemen’s Houthis Hit Saudi Skyscraper in Riyadh The New York Times Iran war updates: Office tower hit in...",
+          "published": "2026-12-07T16:39:10+08:00",
+          "summary": "Norway government secures backing for its budget, averting collapse, Norwegian media report Reuters See more headlines & perspectives on Google News",
+          "summary_zh": ""
+        },
+        {
+          "title": "Houthi drone strikes iconic Riyadh tower",
+          "title_zh": "胡塞武装无人机袭击利雅得标志性塔楼",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
+          "source": "Al Jazeera",
+          "published": "2026-12-07T10:40:56+08:00",
+          "summary": "Houthi drone strikes iconic Riyadh tower Al Jazeera Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island The Guardian Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack Reuters Yemen’s Houthis Hit Saudi Skyscraper in Riyadh The New...",
           "summary_zh": ""
         },
         {
@@ -42,11 +51,11 @@
         },
         {
           "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
-          "title_zh": "巴基斯坦指责印度间谍机构策划了致命的地雷袭击",
+          "title_zh": "巴基斯坦指责印度间谍机构策划致命地雷袭击",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN0UtU0lYNmM2ck1vRkQwTm9ZMlBtZnIwUkc2T1JsU2JmYk54LW9pZlFRQnEteU5FbFRYd3lJUjJzMldZTE01UF9zZEpxMXktLUtmMGFsdkltb01FbFdKTUdPRjM5Q2NBcGxoRlJ1cHN0MjJHWnZlUko2Uk0wQi1OaXZ6dGRKejFIRXNWUzU4c1JnbE1GUGZBYWJCTTQ0LXJsYnUtY0MtMnh1aG9hRjhsbFF6czhNajVROWtQbzJMaWo5d2lR?oc=5",
           "source": "AP News",
           "published": "2026-12-07T02:13:00+08:00",
-          "summary": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack AP News Huge car bomb was used in Pakistan gold mine attack, regional minister says Reuters Canada's Barrick suspends Pakistan mining operations after militants kill 8 NPR Pakistan says India's spy agency...",
+          "summary": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack AP News Pakistan says huge car bomb used in mine attack, blames India Al Jazeera Bodies of three foreigners killed in Pakistan mine attack flown to Karachi Reuters Canada's Barrick suspends Pakistan mining...",
           "summary_zh": ""
         },
         {
@@ -59,30 +68,21 @@
           "summary_zh": ""
         },
         {
+          "title": "Hezbollah vows to continue protests against government 'indefinitely'",
+          "title_zh": "真主党誓言“无限期”继续抗议政府",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVHVVd0xvNnc0QWhyT3YtRU05T05ubEQtT29tMXNCLTd1SDFJUVcwNlNlaXFlLTFzendkRHByWEh3UWljbXJvTUE1U1RhRTV1TUFQRGNqMGdkZUV3eUFmZ0R0OTB6V25ucWQ4elhjS2drc1phOUx1QUtQd0kxdHZtd3l3S3Y1YVRNWlRsZThfVnRHTkh1dVNsbmVpLWpCMnVhZ1VBMk5YWGluVW1Fdl9JV2RZeFhsMVpXX1ZyRjJCanZoTWRz?oc=5",
+          "source": "Euronews",
+          "published": "2026-12-06T04:24:09+08:00",
+          "summary": "Hezbollah vows to continue protests against government 'indefinitely' Euronews Lebanon on edge as Hezbollah continues ‘existential’ protests Al Jazeera Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival The New York Times Hezbollah supporters block...",
+          "summary_zh": ""
+        },
+        {
           "title": "Israeli strike kills Hamas military chief in Gaza",
           "title_zh": "以色列空袭杀死加沙哈马斯军事首领",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnhNb1cySFZhVG9zOHE3VFBaYm00RzU5ZnF4czlmazFXMW5jcjkwUzNnNGkwblJvWjI0cXJza3FnZXZZSDVkMkNhNVBZUnFEOEdGeTR2NTBKemVycTdNNG1KR1VJd2IyOU1sODlPRXhoT2ZQZ3dqdjNsWng5aHpfR2VEcC1lSzJWOXZ5R2F5djBMdExlOE5GdGFR?oc=5",
           "source": "NPR",
           "published": "2026-12-06T22:55:35+08:00",
           "summary": "Israeli strike kills Hamas military chief in Gaza NPR Israeli strike kills Hamas’ military chief and 3 others in Gaza AP News World in Brief: Israel kills Hamas’s military chief; AI giants restrict access to cryptographic research The Economist Israel kills fifth Hamas...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Hezbollah vows to continue protests against government 'indefinitely'",
-          "title_zh": "真主党誓言“无限期”继续抗议政府",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVHVVd0xvNnc0QWhyT3YtRU05T05ubEQtT29tMXNCLTd1SDFJUVcwNlNlaXFlLTFzendkRHByWEh3UWljbXJvTUE1U1RhRTV1TUFQRGNqMGdkZUV3eUFmZ0R0OTB6V25ucWQ4elhjS2drc1phOUx1QUtQd0kxdHZtd3l3S3Y1YVRNWlRsZThfVnRHTkh1dVNsbmVpLWpCMnVhZ1VBMk5YWGluVW1Fdl9JV2RZeFhsMVpXX1ZyRjJCanZoTWRz?oc=5",
-          "source": "Euronews.com",
-          "published": "2026-12-06T04:24:09+08:00",
-          "summary": "Hezbollah vows to continue protests against government 'indefinitely' Euronews.com Lebanon on edge as Hezbollah continues ‘existential’ protests Al Jazeera Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival The New York Times Hezbollah supporters...",
-          "summary_zh": ""
-        },
-        {
-          "title": "France’s Le Pen meets Italy’s Meloni with eyes on European alliance",
-          "title_zh": "法国勒庞会见意大利梅洛尼 着眼欧洲联盟",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmVWS3M5aDI3UGU4RHhnRTJJSGd0aDRuOHdUVWp6azJVNGp4MEphVG1ZZjRZdHA1OFlsVXJtSFRqbzJ6Qmlvd0VUZ01FR2szaWdsVlg4b0lyWHFRNjRWVGVqbkluTlNxZ3NNWXJEUjl3dUU4T0lMSzZDa1VmOUJPY0dNWDV5VDhoZmpLc1JKWTQwNy1NR0g0UlRiQlVrWFkzYk1ReHJocm5sMXhz0gGyAUFVX3lxTE1Jamo5bUlDSDVfRFAycThHSjAtTEg2WlJieGE1MFZCd0F2UE45akRTbUVJMHBURHBHc01TeG04cnlOMm8zaldfSjhkM1g4dE1PWkIxcjdzNnlSVUFZb21JUXN2Vlk2U3FGajhFQlo2Y29pTjRrN0xVX1pvUFY2bzQ3Z2FRMVBBRkhYc3JUYUE4dzdRQnZpVjlsV2lxTWdXdzc2dk5OTWlJRzNKSnRFcjdkZVE?oc=5",
-          "source": "Al Jazeera",
-          "published": "2026-12-07T03:52:20+08:00",
-          "summary": "France’s Le Pen meets Italy’s Meloni with eyes on European alliance Al Jazeera Le Pen meets Meloni in Rome as Europe's conservatives and far-right weigh their next moves AP News Le Pen-Meloni: Europe’s far-right Renaissance moment Euronews.com French presidential hopeful Le...",
           "summary_zh": ""
         },
         {
@@ -97,97 +97,106 @@
       ],
       "china": [
         {
-          "title": "【新思想引领新征程】担负起新的文化使命 谱写文艺事业繁荣发展新篇章",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBZ3UwMjJ3SG5URU9kSXVVNXVRTjByRHk0R2JfZElUWC1wdDJhaERNVzA1YXVydjlSMTVrbkZTMGtGUDBGTzdhQVloakFSNkhpcnFlQVc5SFJOek02Z2liYW1MUUh4NUxGMWtWMVNGOHJwQQ?oc=5",
-          "source": "人民网",
-          "published": "2026-12-07T08:44:00+08:00",
-          "summary": "【新思想引领新征程】担负起新的文化使命 谱写文艺事业繁荣发展新篇章 人民网 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
           "title": "现场直击：中国航展开幕 飞行表演精彩纷呈",
           "title_zh": "",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOWlERXQyeEg4ZkRIeGpsY05adUJGTGRuY0d5UlB6X1l3bjRYUGpuQ2VPRU1ESkdyRC10MGhoZEh1a0wxSnFCVlRRNEMyUE1LTG5NSFlIallWQ3ZISmVBREYyMWFSLWJDV3dVR05KSlNiWDBTQlUxLXlVczFMaGFVc1UwYw?oc=5",
           "source": "新华网",
           "published": "2026-12-07T17:07:06+08:00",
-          "summary": "现场直击：中国航展开幕 飞行表演精彩纷呈 新华网 大国重器集结！珠海航展开幕，十大硬核看点 观察者网 中国航展规模再创新高 一批航空航天创新成果首展首秀 中国网新闻中心 一线调研丨一场航展如何带动一条产业链 中国青年网 第十六届中国航展来了 八一飞行表演队超燃亮相！ 中国日报网",
+          "summary": "现场直击：中国航展开幕 飞行表演精彩纷呈 新华网 大国重器集结！珠海航展开幕，十大硬核看点 观察者网 中国航展规模再创新高 一批航空航天创新成果首展首秀 光明网 实战明星歼-10CE战机以“新姿态”亮相航展，战力有哪些提升？ ThePaper.cn 小新说丨珠海航展开幕，国产航空装备亮出硬核成果 浙江新闻",
           "summary_zh": ""
         },
         {
-          "title": "以色列正直党领导人宣布成功组建政府并将提交议会批准",
+          "title": "以色列政坛深夜“变天”！前总参谋长宣布组阁成功，内塔尼亚胡急了",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85TGsxZU9NQ0w3VGoxMURVTEpIOGw0TXI2djJCLU1jTlFYZ2F2VjluU1hGVkgtcFNiX3hIUlZqUHN3ay1BSVg1Nko2UWpMYkJyT3NGeFl0c012blBqQ1ExM0lsRzBVbi12?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tV0p3WV94cmhqVi1rX3E5bWpkTGFBNEcxY2x0d0ZvdFdlOG55VFBJS1FVNDRVTlV3TnYtcjNmOUNZSE5DaGw4OWRFTVdtb2xvQzlCUEJLOV9vSGU3NUswMklZZlpuSmkx?oc=5",
           "source": "中国新闻网",
-          "published": "2026-12-07T10:32:02+08:00",
-          "summary": "以色列正直党领导人宣布成功组建政府并将提交议会批准 中国新闻网 内塔尼亚胡，再遭重击 观察者网 以色列正直党领导人宣布组阁成功 凤凰网 埃森科特或宣布组建少数派政府 央视网 内塔尼亚胡：将竭力推翻埃森科特组建的新政府 中国网新闻中心",
+          "published": "2026-12-07T09:32:03+08:00",
+          "summary": "以色列政坛深夜“变天”！前总参谋长宣布组阁成功，内塔尼亚胡急了 中国新闻网 内塔尼亚胡，再遭重击 观察者网 以色列正直党领导人宣布组阁成功 凤凰网 埃森科特或宣布组建少数派政府 央视网 内塔尼亚胡：将竭力推翻埃森科特组建的新政府 中国网新闻中心",
           "summary_zh": ""
         },
         {
-          "title": "东湖有理丨“中餐”申遗成功：品味人间烟火里的中国- 湖北日报新闻客户端",
+          "title": "学习·故事丨这些年 总书记给文艺工作者的回信",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41ODVkQU0xa2F2S2M3QlBORXQwOXhHUTZhMlNmUXgzdzFhYzJISEpoUjhXVk9hRUpzbm4yNXY4eHlnM2gyUHNHLV9PMlV6d1dveHY5aWVGYUE?oc=5",
-          "source": "湖北日报传媒集团",
-          "published": "2026-12-07T07:12:46+08:00",
-          "summary": "东湖有理丨“中餐”申遗成功：品味人间烟火里的中国- 湖北日报新闻客户端 湖北日报传媒集团 福建厦门：非遗嘉年华助力中餐“出圈出彩” 新华网 一浓一淡，炒出济南的实在与温润 凤凰网山东 徐州伏羊 香飘世界 ThePaper.cn 从中餐“申遗成功”到“传承有人”，上海职业教育的中餐育人实践 中国日报网",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TM053Vkxjcll5dDd2aVl3VVlVeDZKZE5DLS02MmxXRmJmQnU4Z3pjbWZHUjNnTmJtQ2RTbTJwQnY2RXFFZ3BTc1BFaUtkZjJ2d2xrYUctdVl1QU5lbXU4S0dB?oc=5",
+          "source": "https://www.hzsc.com.cn/",
+          "published": "2026-12-07T14:54:07+08:00",
+          "summary": "学习·故事丨这些年 总书记给文艺工作者的回信 https://www.hzsc.com.cn/ 为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象 新华网 天天学习｜十年嘱托的深沉回响 央视网 1206头条摘要 北京市人民政府门户网站 看图学习丨讴歌时代精神 抒发人民心声 总书记对文艺工作者提出这些希望 新浪新闻_手机新浪网",
           "summary_zh": ""
         },
         {
-          "title": "延时摄影看北京积雪有多厚 京城迎来首场明显降雪",
+          "title": "地表温度低！北京多区发布道路结冰黄色预警",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IQVlLY0R5RnE5ZmRkUDBYN2o1b0dnUEVkSm1Ud1pWaVhqQTh0Y1R0WVdtbzdUYTYzNjFCa3FxU1NiX3JVMjdSQlJkZmRwUzBWWGJSd3A5c1YyM3lUUFdrbm5RcDhKVFdkY1B6dGZleG0?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93djFpX2lIY29KWmJMdzdpUEhOQ3ZqTVBlb3h0V19MeFdzanhQRDNGeE1oRW9INW5jQnFPdlE5Mi1HTUU4TmppakpWSXh3QkxwOFp1RWVCX1VybmppQVE?oc=5",
+          "source": "京报网",
+          "published": "2026-12-07T16:31:12+08:00",
+          "summary": "地表温度低！北京多区发布道路结冰黄色预警 京报网 风雪虽寒 站区有暖 北京市重点站区护航旅客雪天出行 北京市人民政府门户网站 国铁沈阳局：多措并举保障铁路运输安全有序 光明网 北京迎来降雪天气 中国日报网 暴雪过后，他们赶在早高峰之前|姚猛|北京日报|北京市|上班族|市民_新浪新闻 新浪财经_金融信息服务商",
+          "summary_zh": ""
+        },
+        {
+          "title": "人民领袖｜那年冬天，总书记送了他一件棉大衣",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UclZSYWFVRjFHdU14MFRZS2x1NXpsN2R3aXhaRzlxWE5pVEoxMk5nOHczX1dGcEVUZ0xDWTIxSkoyTDBRdkh4YjhxQlQ?oc=5",
+          "source": "凤凰网",
+          "published": "2026-12-07T08:51:56+08:00",
+          "summary": "人民领袖｜那年冬天，总书记送了他一件棉大衣 凤凰网",
+          "summary_zh": ""
+        },
+        {
+          "title": "中国外交部：中国没有仇日教育 日方个别人挑动仇恨值得警惕",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCUVFzN2RIYzFkb19iZ2Y1eVlHSGZzWkNJemVXT2R0WGVyc0htcDU0cWxDdzltTFNoWnc4LUl6VUNHN3RDSDRiaHFsSXZnUFdlYTRUWDZHSzQ5VjVJVEI4aU5IdVRTLUtUVHpv?oc=5",
+          "source": "联合早报",
+          "published": "2026-12-07T16:59:59+08:00",
+          "summary": "中国外交部：中国没有仇日教育 日方个别人挑动仇恨值得警惕 联合早报 中国留学生推人致死后，人们重新认识那个19岁日本女孩 凤凰网 中国男子在东京推人坠轨致死，外交部：中国没有所谓“仇日教育” ThePaper.cn 东京月台命案激起日本民愤，专家：日中关系或已无改善可能 美国之音 同样是海外身亡，为何东京的愤怒没有流向纽约的沉默？|中国大使馆|美国大使馆|张雨轩_新浪新闻 新浪网",
+          "summary_zh": ""
+        },
+        {
+          "title": "上海市委主要负责同志职务调整",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCUkhUUklqdjBEQm5ZYjhjSWwwRm9uYTRhWHozdUVhUHRkUWN4d25OWWh0WFNXSncxZjRZWXo5cWF6Z3FpcURUT1RsMUtoV19CVjlvdkNLRk9BdThCOS1ZX21Kelh4NWg5MzVOY1Z5OA?oc=5",
+          "source": "人民网",
+          "published": "2026-12-07T18:06:00+08:00",
+          "summary": "上海市委主要负责同志职务调整 人民网 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "兰州理工大学党委书记赵立香接受纪律审查和监察调查",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDcHJtTXkwZEMtd3Q5UnBLWEV2anlLT2lOci1IOW0xTUtPTDA4RFFVSmF1clpGNWNmRnhjemVNdm80U2xNRUl2UzFrS010YzJoNVp0bkszaTRfNHVDQjFWMk5KbmZGTnZWd1hLb21WZUhJZDhUWU9ZSHZCU1hfVU0?oc=5",
+          "source": "新华网",
+          "published": "2026-12-07T17:04:19+08:00",
+          "summary": "兰州理工大学党委书记赵立香接受纪律审查和监察调查 新华网 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "女飞行员：有幸出生在中国 非常幸福",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHTWV6NTRJX09DOWxIdl9ndlVGd3hvOW1RSVlXNUU1T1dqeEVvclUyVkc1SnMxcHZrSWRMOF9ZTGxkOFZiOWp1UHB6Wnl2Sl9rZ2FuNXMwd1lfQjFjbnEyNWZ1cFhXWW1KUlNFVDNTbmU?oc=5",
           "source": "中华网",
-          "published": "2026-12-07T13:25:48+08:00",
-          "summary": "延时摄影看北京积雪有多厚 京城迎来首场明显降雪 中华网 风雪虽寒 站区有暖 北京市重点站区护航旅客雪天出行 北京市人民政府门户网站 北京公路养护方“一路一策”除雪保畅 人民网 北京迎来降雪天气 中国日报网 红墙金瓦披上素白银装，紫禁城从历史书卷里走了出来|人民日报|央视新闻|新华社|故宫|雪景|中式美学_新浪新闻 新浪网",
+          "published": "2026-12-07T11:49:01+08:00",
+          "summary": "女飞行员：有幸出生在中国 非常幸福 中华网 舰载机飞行员：有幸出生在中国 少年壮志向海天 中华网 中国海军舰载机女飞行员王梦迪：希望与航母一起去远海 中国新闻网 00后舰载机飞行员希望和航母去远海 少年壮志向海生 中华军事",
           "summary_zh": ""
         },
         {
-          "title": "世界第一跨钢拱桥——凤来大溪河特大桥主体完工",
+          "title": "米波中程警戒雷达亮相珠海航展",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrbjdtbXVWTzd6UEQ3c0tSVDAyYzBaUXBRTFZERkxqY2V6b3lwa1NSUlBxQVBMUWZqb2lPVGZ4VUFlVVlVSFE1eXJIZXFyaThzUkdVdHk1UENfaE9kaHZBZTFGWFdYc2pLaXV4OGNWWW90NXBHOERpbQ?oc=5",
-          "source": "央视网",
-          "published": "2026-12-07T14:15:33+08:00",
-          "summary": "世界第一跨钢拱桥——凤来大溪河特大桥主体完工 央视网 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
-          "title": "中国海警依法驱离日非法进入我钓鱼岛领海船只",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zcmdpTlk3Q2FvMlVDMjU1b2J3RWtqOHhFbXVrWHBYSlhhazROMWx3elNzZ0RCVG9yQ1B5c2R1NE5EZ3dCV2lmaHFqRTBnWkxBVTNLY3U5VndQN3dUbzRocmwyLWF1SWNrRThNdXppYlI0MjNQZ3c?oc=5",
-          "source": "习近平外交思想和新时代中国外交",
-          "published": "2026-12-07T09:37:20+08:00",
-          "summary": "中国海警依法驱离日非法进入我钓鱼岛领海船只 习近平外交思想和新时代中国外交 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
-          "title": "外交部：菲方应立即停止挑衅滋扰、恶意炒作",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pZWgwZTBqYnRqeDhzYWtpY2ZQOXBuaTlJTnF1ak9GRlBXZGhxZDQxMlNXcFcxTW1CU3BZZU5zeVkxZno0RFozUmk2eE9WTjFjWkg3clcxYkQtWk5tVjByUkNLS3NMcEVTZWtlN3NZd1FwcUdqUS11aFJRYjJDS2M?oc=5",
-          "source": "新华网",
-          "published": "2026-12-07T15:27:04+08:00",
-          "summary": "外交部：菲方应立即停止挑衅滋扰、恶意炒作 新华网 菲蓄意干扰我海洋调查作业，中国海警局公布现场视频 观察者网 菲中南中国海再起冲突 美驻菲大使谴责中国对菲船只的行为“不负责任和危险” 美国之音 中国驻菲使馆就美驻菲使馆涉南海错误言论表明立场 凤凰网 菲律宾就所谓中国海警船“胁迫行为”提出外交抗议，外交部回应 ThePaper.cn",
-          "summary_zh": ""
-        },
-        {
-          "title": "外交部：日方个别人以偏概全、挑动仇恨值得警惕",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtUW1FaHNEWkV1T3U4Z3RkN09INFFpYWRlS25DbGcxYnhvS1BGZG4waU5PT1JBZkFmbFVrMGQ1amlTcnBta0J0c2ZBUEdHa2tkZkJ4bm9CTEgxMV9pWGNkZk1hMHhOcDJWekswU3FSREsyb0w2eE5tRjczVEdpUQ?oc=5",
-          "source": "新华网",
-          "published": "2026-12-07T15:25:52+08:00",
-          "summary": "外交部：日方个别人以偏概全、挑动仇恨值得警惕 新华网 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
-          "title": "征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BdFpGdHRkbHNLaVM3MHZTQkZBTlpMRXBjVkQtVl9ySTdpWEphSElNNEJOVDN6ZjdMUTBmZy1vUHlPQWNvbXlHUjdGcXdNY0JxV1NwNkZGOUdqcUV6OEZJNzN3dmI3bmVkSlgwUGljMjVybW1qUld3?oc=5",
-          "source": "新华网",
-          "published": "2026-12-07T14:37:07+08:00",
-          "summary": "征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话 新华网",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1reFpFV2FSNDBXc2NBR0ZiMW1Qbmk5bHpuUjBNTExyUENxd09hS3lNYlFHUlA4Z3A2ekM2OWF3TkhLaTBEYTVxa3BQWnpIYS1ucTBOSGYxLVRPN1JQM0xwUlZVWXRlS0x5OGZSQzRRSl8?oc=5",
+          "source": "中华网",
+          "published": "2026-12-07T14:02:31+08:00",
+          "summary": "米波中程警戒雷达亮相珠海航展 中华网 来自南京的“黑科技”，即将亮相珠海航展 新华网江苏频道 “六边形战士”新一代预警雷达 YLC-34 亮相中国航展 Sohu 新型小型化SAR卫星亮相第十六届中国航展 中国新闻网 珠海航展／隐形机克星 国产“614预警雷达”可折叠 世界新闻网",
           "summary_zh": ""
         }
       ],
       "ai": [
+        {
+          "title": "How Italy is bringing artificial intelligence into parliamentary democracy",
+          "title_zh": "意大利如何将人工智能引入议会民主",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2FiUEFNbFNMajRkNExWY0szQWhyVFJULVBwaS05dGktWm5Kbl9hWFRodW9pZXF6VWxkUVBRWHVOc3VvT2t4akd3WVRBYlJqMlREZDVQSWVJQzJRY2FXazVrT1dHZWJmWURvSi1XejhCSjJzbkVocERIU1ZiekxmYmRDemF4UmR4QXRzcFphYWRMTElYTGRxSVNHVmNtWWhSSE5sNw?oc=5",
+          "source": "Decode39",
+          "published": "2026-12-07T16:27:11+08:00",
+          "summary": "How Italy is bringing artificial intelligence into parliamentary democracy Decode39",
+          "summary_zh": ""
+        },
         {
           "title": "Cody Miller: What Should We Allow Artificial Intelligence To Do?",
           "title_zh": "科迪·米勒：我们应该让人工智能做什么？",
@@ -198,12 +207,12 @@
           "summary_zh": ""
         },
         {
-          "title": "How Italy is bringing artificial intelligence into parliamentary democracy",
-          "title_zh": "意大利如何将人工智能引入议会民主",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2FiUEFNbFNMajRkNExWY0szQWhyVFJULVBwaS05dGktWm5Kbl9hWFRodW9pZXF6VWxkUVBRWHVOc3VvT2t4akd3WVRBYlJqMlREZDVQSWVJQzJRY2FXazVrT1dHZWJmWURvSi1XejhCSjJzbkVocERIU1ZiekxmYmRDemF4UmR4QXRzcFphYWRMTElYTGRxSVNHVmNtWWhSSE5sNw?oc=5",
-          "source": "Decode39",
-          "published": "2026-12-07T16:05:49+08:00",
-          "summary": "How Italy is bringing artificial intelligence into parliamentary democracy Decode39",
+          "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+          "title_zh": "加州立法者希望阻止人工智能被用来制定该州的法律",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DdE0xV1lRSkFvams2Wkd6cU9BMlZzczNCVDN1Xy1wWF9sQVpaX2U5OXV0VE9FQVRGSHBMWHlrclFsQmIySWJHc1VmaU5VUUF1R1FWQ3RudEdkY2tzMGtvQzZFSVhIckxuYVF5cFFQUndTbVFuYXlJa0NGYjcwNXc?oc=5",
+          "source": "NPR",
+          "published": "2026-12-07T18:00:00+08:00",
+          "summary": "A California lawmaker wants to stop AI from being used to write the state's laws NPR",
           "summary_zh": ""
         },
         {
@@ -225,21 +234,21 @@
           "summary_zh": ""
         },
         {
-          "title": "Attitudes toward artificial intelligence-assisted ophthalmic diagnosis",
-          "title_zh": "对人工智能辅助眼科诊断的态度",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaFlVVUU1WFlLemJRZ0F0ZWRxOGU3N056WmI3SzNHRXFLUkw0dG1Fb0xleVhxeDFBclN4cTdCVjMwZS1SR3J2RnhHTVJvUXlLUVpoVXU3Mm9haGgtbTd4SXJOUG5XRG1xMW5LWTJ4T0VyUW1Fbms3aU9HbWtPc3lGZ29RQ3pRb3FxWDRNWlY3dV9hMU11ckxqelFoRklvbWJoMlV3a19KeUlYQk9lRG9UbTBZN25YclZFbElVeWdMdGlLbTJwX3pHX2NVYmJxQ0NCamxoTF85aXJRei1GWDQtX25hWG95S19aM0NpaHlGd1NyU1JJZ3VZU2FqZ1R2MXdDS2g3ci1uN0c?oc=5",
-          "source": "Bioengineer.org",
-          "published": "2026-12-07T12:26:56+08:00",
-          "summary": "Attitudes toward artificial intelligence-assisted ophthalmic diagnosis Bioengineer.org",
-          "summary_zh": ""
-        },
-        {
           "title": "OpenAI and Anthropic bring forward post-quantum switch after their models found cryptography weaknesses",
           "title_zh": "OpenAI 和 Anthropic 在他们的模型发现密码学弱点后提出了后量子转换",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3dIMGY2Vl9yVE91SFJDYWRzRW5TZ0xjQXZ1dGVTZWhxUWtrckVzcTdvdzQxWVZvUUtvRWo4Ykc2RG4zYVBSSGFtZWJXSHhleUZWWEV0ZDAzcVNqRURTLTNndlU0TXJkVUJVRjZnUmxaWi16cHZtNGthVlMxQWYyOXVwRGNlV0lrNUlycUwzNWhNYV9zOWZ2azVXU0RWZw?oc=5",
           "source": "AI News",
           "published": "2026-12-07T16:12:40+08:00",
           "summary": "OpenAI and Anthropic bring forward post-quantum switch after their models found cryptography weaknesses AI News",
+          "summary_zh": ""
+        },
+        {
+          "title": "Attitudes toward artificial intelligence-assisted ophthalmic diagnosis",
+          "title_zh": "对人工智能辅助眼科诊断的态度",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaFlVVUU1WFlLemJRZ0F0ZWRxOGU3N056WmI3SzNHRXFLUkw0dG1Fb0xleVhxeDFBclN4cTdCVjMwZS1SR3J2RnhHTVJvUXlLUVpoVXU3Mm9haGgtbTd4SXJOUG5XRG1xMW5LWTJ4T0VyUW1Fbms3aU9HbWtPc3lGZ29RQ3pRb3FxWDRNWlY3dV9hMU11ckxqelFoRklvbWJoMlV3a19KeUlYQk9lRG9UbTBZN25YclZFbElVeWdMdGlLbTJwX3pHX2NVYmJxQ0NCamxoTF85aXJRei1GWDQtX25hWG95S19aM0NpaHlGd1NyU1JJZ3VZU2FqZ1R2MXdDS2g3ci1uN0c?oc=5",
+          "source": "Bioengineer.org",
+          "published": "2026-12-07T12:26:56+08:00",
+          "summary": "Attitudes toward artificial intelligence-assisted ophthalmic diagnosis Bioengineer.org",
           "summary_zh": ""
         },
         {
@@ -267,15 +276,6 @@
           "source": "The Transmitter: Neuroscience News and Perspectives",
           "published": "2026-12-07T13:00:05+08:00",
           "summary": "The universality of geometric computation in brains and machines The Transmitter: Neuroscience News and Perspectives",
-          "summary_zh": ""
-        },
-        {
-          "title": "Vatican Commission on Artificial Intelligence in Early Stages of AI Guidelines",
-          "title_zh": "梵蒂冈人工智能委员会早期阶段的人工智能指南",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJqUktpbDBBM3hSSkVkcFV5ZExOR09HYUM5TEV6N1ZwMUl1UkdzNWVaa1VDb0VrOXhDMGE1dWl3RndoYVFpNWpnM3FWb2IyQ1laenZnamhXNFY0eEswdEdHN05MV3liNDIzLVNhckVISHVPZkYxOGdfMy1tT1pUSWtKY0s0QlM3ZEkycE9RWC1QVjNMSy0xSF9OVW5yTGV5RGxpNzF0YlduaC16Y1RiaHNoVkdGNnZWcm9nQkZn?oc=5",
-          "source": "Rome Reports",
-          "published": "2026-12-07T01:00:00+08:00",
-          "summary": "Vatican Commission on Artificial Intelligence in Early Stages of AI Guidelines Rome Reports",
           "summary_zh": ""
         }
       ]
