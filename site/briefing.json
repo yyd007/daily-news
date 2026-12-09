@@ -281,5 +281,285 @@
       ]
     }
   },
-  "evening": null
+  "evening": {
+    "generated_at": "2026-12-09T20:36:05.405523+08:00",
+    "sections": {
+      "worldwide": [
+        {
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "title_zh": "伊朗因流感爆发和天然气短缺而关闭",
+          "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-09T20:34:33+08:00",
+          "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+          "summary_zh": ""
+        },
+        {
+          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "title_zh": "沙特官员称，胡塞武装的炮弹击中利雅得摩天大楼，造成至少13人受伤",
+          "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-09T18:33:42+08:00",
+          "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+          "summary_zh": ""
+        },
+        {
+          "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+          "title_zh": "旅游软件公司艾玛迪斯停电后日本全国航班取消",
+          "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-09T18:23:58+08:00",
+          "summary": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
+          "summary_zh": ""
+        },
+        {
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "title_zh": "Anthropic 试图阻止 Claude AI 被用来破解安全系统",
+          "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-09T17:49:37+08:00",
+          "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+          "summary_zh": ""
+        },
+        {
+          "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+          "title_zh": "护士、救援人员和图书管理员：追踪俄罗斯在乌克兰袭击中丧生的数十人",
+          "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-09T13:54:58+08:00",
+          "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+          "summary_zh": ""
+        },
+        {
+          "title": "Far right takes power in German state for first time since World War Two",
+          "title_zh": "极右翼自第二次世界大战以来首次在德国掌权",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-09T00:56:50+08:00",
+          "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+          "summary_zh": ""
+        },
+        {
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "title_zh": "与 Megaspeed 有关的高管被指控将价值数十亿美元的 Nvidia 芯片转移到中国",
+          "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-09T02:58:15+08:00",
+          "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+          "summary_zh": ""
+        },
+        {
+          "title": "TikTok first company to be fined under Australia's social media ban",
+          "title_zh": "TikTok 成为第一家因澳大利亚社交媒体禁令而被罚款的公司",
+          "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-09T19:01:36+08:00",
+          "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+          "summary_zh": ""
+        },
+        {
+          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+          "title_zh": "《蝙蝠侠》和《夜魔侠》漫画作者弗兰克·米勒去世，享年 69 岁",
+          "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-09T03:15:56+08:00",
+          "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+          "summary_zh": ""
+        },
+        {
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "title_zh": "微软警告说，世界在人工智能安全方面的时间已经不多了",
+          "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-09T01:47:05+08:00",
+          "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+          "summary_zh": ""
+        }
+      ],
+      "china": [
+        {
+          "title": "浙江宣传丨文艺工作者的六重叩问",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NcXVrcTJQUm9hZnFMYWphZFpSOWl5Qk1Xai1zX3NjM2NvQXVBWV9PRmU4VURoRmdrYy1VOW91eW91NklTeGZKTk1fUUhzbmU1SFlxVVhyZ24zeUFvaDh0cDBWa1ZMcjRPQU15LXhER20?oc=5",
+          "source": "浙江新闻",
+          "published": "2026-12-09T16:21:54+08:00",
+          "summary": "浙江宣传丨文艺工作者的六重叩问 浙江新闻 一见·从新时代文艺作品看总书记为何心系这项事业- 中国日报网 China Daily 张国勇：艺术不能成为市场的奴隶 Sohu 浙江宣传：文艺工作者的六重叩问 凤凰网 坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面 人民日报",
+          "summary_zh": ""
+        },
+        {
+          "title": "提案摘编丨助推建设交通强国",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Da3JWNGhRVThRelpUejNtREpBR3ZNLVZRRU1Xd2R0ZU95MzBwa0trN3BlRTUzYndUcjhCNC1OOXVmdHFsbjdNa2ZHZUpJM25HclIwbHQ4Q0JZaU5nT2YtMTZkUjVjSG40ZGQ1X3lyQQ?oc=5",
+          "source": "政协网",
+          "published": "2026-12-09T16:49:22+08:00",
+          "summary": "提案摘编丨助推建设交通强国 政协网 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "谷爱凌、刘亦菲、杨紫琼、王嘉尔、周杰伦、吴彦祖、林书豪等，为梁杰财发声",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rMlU4SldNSjRoV3RCNTl6S3lES2ZJc1FYUVJkSHdHZ1I4SURWcU15Tl9YV3BxSEJBejZLZXdyTVhfMXZ3Q2NOTVg2MkRndFFBaE14MVdIRzJZOEFrLVp6M3ZRU0RVTFMwWFRn?oc=5",
+          "source": "中国网新闻中心",
+          "published": "2026-12-09T15:29:00+08:00",
+          "summary": "谷爱凌、刘亦菲、杨紫琼、王嘉尔、周杰伦、吴彦祖、林书豪等，为梁杰财发声 中国网新闻中心 两个细节，看得人格外难受！一场超级风暴正席卷美国 凤凰网 “梁杰财案嫌犯出庭时玩手机”，热搜第一 ThePaper.cn 中国公民在美遇袭身亡案中两名嫌疑人被控谋杀罪 央视网 小新说丨华人厨师遇害案持续发酵，为什么大家都怒了？ 浙江新闻",
+          "summary_zh": ""
+        },
+        {
+          "title": "习近平内韦斯佛得角总统-国内频道",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaVkp2VVVUcHJWN28xSGppMjUtbnBFcVh2c2hEeXVwX1l0VGFXUnFZbV95UjlUTUxJbmRPa0ZIUGxrZk01YVN1dzhDdFBYYlV3LVNoZkZ4R0pqNzZoUnJjY05XT1E4Um9uYVlCMi1IWQ?oc=5",
+          "source": "内蒙古新闻网",
+          "published": "2026-12-09T19:20:00+08:00",
+          "summary": "习近平内韦斯佛得角总统-国内频道 内蒙古新闻网 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "我眼中的习主席｜伟大国家的伟大领导人",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IMFp2czFlc3NsU21vQzItTTNUVkEwOUJhb3l1LXhFbDROTm1jMFpSNm1EMEYzdE1iTUlPUllCbUczcVpSR3dCc1JTYnZ4bHBTeG11TUo3ZTNUU3ZVbWtVY0NTNUo?oc=5",
+          "source": "南京广播电视台",
+          "published": "2026-12-09T15:08:43+08:00",
+          "summary": "我眼中的习主席｜伟大国家的伟大领导人 南京广播电视台 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04N1E1V0dvbjVJT0N4akVFTWZSRXZyWWpSZjBremFUVFROeFp5dGVFb1NCTTBqb0hoRmxxMXFqcXZFeXRXejdkZGYzWWtPTTQ0aVpmdnRIMnpqbzZZNE9oczZab196UU40M2NZ?oc=5",
+          "source": "中国共产党新闻网",
+          "published": "2026-12-09T18:39:00+08:00",
+          "summary": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》 中国共产党新闻网",
+          "summary_zh": ""
+        },
+        {
+          "title": "2026两岸企业家峰会年会举行，国台办：携手壮大中华民族经济",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNbXBLdFVmQ0Z3aHNmeW1MZzZFVGdlWXlsR2Jta21uZ1g0T1VoZHRpSmNQYVBkUFBIT3gteGhGcjBkR3VlUXRtQ3gwRW5EZkdLWGlFcVZpM3VzLXd1ay16OEFn?oc=5",
+          "source": "手机网易网",
+          "published": "2026-12-09T10:24:30+08:00",
+          "summary": "2026两岸企业家峰会年会举行，国台办：携手壮大中华民族经济 手机网易网 两岸乡建乡创代表探讨AI赋能乡村 凤凰网 2026两岸企业家峰会年会召开 人民日报 800 位企业家厦门聚首，共商产业数智化与两岸新机遇|2026 两岸企业家峰会年会|国台办|朱凤莲_新浪新闻 新浪网 刘兆玄建言盘活台商在大陆投资存量、提高两岸贸易流量 Sohu",
+          "summary_zh": ""
+        },
+        {
+          "title": "涉案金额超22亿，南京经济技术开发区管委会原常务副主任杨有林被执行死刑",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ra25tem12WW1qbEVBWnVrdHVSYUp5WC1vSDRSWWFMQk5oczJocWxPckl2NklmT1hGbVZQdHpubHNjeEJZTDlPYnVuTXhKN3B3TENzb1dNZGxJTTJhQ00tdw?oc=5",
+          "source": "ThePaper.cn",
+          "published": "2026-12-09T17:00:57+08:00",
+          "summary": "涉案金额超22亿，南京经济技术开发区管委会原常务副主任杨有林被执行死刑 ThePaper.cn 南京“22亿巨贪”杨有林被执行死刑 凤凰网 马上评｜对巨贪适用死刑，击碎腐败侥幸 ThePaper.cn 涉案金额超22亿 南京经济技术开发区管委会原常务副主任杨有林被执行死刑 新浪网 小官巨贪杨有林被执行死刑 30年受贿22亿人民币破中国纪录 联合早报",
+          "summary_zh": ""
+        },
+        {
+          "title": "中国航展实现“空、天、海、陆”全域联动展示",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNkJVdldHUTdlN2N0c2kyZmtlYmdnU2FvYmt4bURrUlFCYkNtWXliWlMyM3VTeXczZmctRnB3SzF2MWlUM0VXbUl5NFYycHdHTjJsbVF3WXhtTkxWcDd1MmF3Qk9aSkl5d1VlTmpweWtrREE2ZGhiTzB2SlY0bEd3UlFhMHlFdw?oc=5",
+          "source": "新华网",
+          "published": "2026-12-09T20:06:53+08:00",
+          "summary": "中国航展实现“空、天、海、陆”全域联动展示 新华网 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "赣州市水西中学：系列主题活动让宪法知识扎根少年心间",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DTEZ4Q0pHeWZuYWF5MzByaXVCdVhkSDdGWWp4STdCVnpoN0I2NWRpcmRabVlKWE5jS3h5Ukw4NzFLeTBmWENDU3M5RTljVnh4NXhGUTFEZW5OeTI1Z0RKZ1Jzd3pIZw?oc=5",
+          "source": "中国网海丝频道",
+          "published": "2026-12-09T16:57:00+08:00",
+          "summary": "赣州市水西中学：系列主题活动让宪法知识扎根少年心间 中国网海丝频道 如东曹埠镇：让宪法走进群众日常生活 新华网江苏频道 各地各部门举办国家宪法日系列宣传教育活动 中华人民共和国最高人民法院 宪法精神领航国门 阿拉山口开展涉外法治专题直播 ThePaper.cn 黄河岸畔 好戏连台法声扬 人民网",
+          "summary_zh": ""
+        }
+      ],
+      "ai": [
+        {
+          "title": "CIA is sharing secret economic intelligence with top AI companies, officials say",
+          "title_zh": "官员称，中央情报局正在与顶级人工智能公司分享秘密经济情报",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBnc1lkRmtWYnlIXzFKRlh0UzVBOGdVeENXV3lhR180RFQ4d2Q0Y0JKYw?oc=5",
+          "source": "The Washington Post",
+          "published": "2026-12-09T15:58:49+08:00",
+          "summary": "CIA is sharing secret economic intelligence with top AI companies, officials say The Washington Post",
+          "summary_zh": ""
+        },
+        {
+          "title": "What a Year Experimenting with Artificial Intelligence Taught Us About the Art of Military Planning",
+          "title_zh": "一年的人工智能实验让我们了解了军事规划的艺术",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUWMxYzJfMzhwRzZNQXBuR2I3bG9iS0RLTUZ4Qzl4THpYYVAzU3duUWZoaG1nWjFGN05CNF9GdlR5bkU0endiSzVHckVnTHVHUHdoM0daZFVQQzdFMzNtOTJUeGtfTUtLbnpRdjlJcXNTdTBfMkY3aVpOb2pSX0Y1ajI1UThNaV9WbmRKN2J1YWE4MXRqWHFnUEZ6dlpjREdVY05TQnp1VDM1UGJqVlJmMEJvcjBheHNabXB2ek41cGFlTE1t?oc=5",
+          "source": "Modern War Institute",
+          "published": "2026-12-09T19:51:36+08:00",
+          "summary": "What a Year Experimenting with Artificial Intelligence Taught Us About the Art of Military Planning Modern War Institute -",
+          "summary_zh": ""
+        },
+        {
+          "title": "Can Artificial Intelligence Help Israelis and Palestinians Learn To Listen?",
+          "title_zh": "人工智能可以帮助以色列人和巴勒斯坦人学会倾听吗？",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2NBOExsZ0twQ1ZiVEQwckhBTVZoX1k3Z1ZGb0E1UWtOeS04YllzalFMX1JUUFo0R3ROZ29kNzZOYXNXRnpaSkhRaC12ZTM4X1EtYlpnb25GS0ppWXM2MGtwVVJEd3JMcW8yZVFGU1JSZGNCRG9IUUZfSi1UWk9IVmRDcHhYaWhaMDl3Szh5ZnhjUGh4V09EOER5TEdUd2YxcWcwRm52NU9vZ2cxVG8ySDBmdw?oc=5",
+          "source": "The Media Line",
+          "published": "2026-12-09T19:38:57+08:00",
+          "summary": "Can Artificial Intelligence Help Israelis and Palestinians Learn To Listen? The Media Line",
+          "summary_zh": ""
+        },
+        {
+          "title": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says.",
+          "title_zh": "12 月人工智能 (AI) 股会上涨还是崩盘？历史怎么说。",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUThDM29HV3RpdjZrZEhvUE12eTZNczJBdlZJdDBZbVF1bmlmQURlUjQ1Y1lZQjk0YWJuVHB1MEM0eGR1Rk1jRmhhOUJFUjBmMXRkVHJudmJVNkx0elZFWWoyTFdwek5PYWJXeFVtNW1GQzVzMVdZbzB2Nzh0a1kzVU1INUFXS0VoWDhvSGpDWDh2dDdNbTNPajhIaDlnaXZ2cEJqaEtYZGlCNFozQ3l0bXpn?oc=5",
+          "source": "Nasdaq",
+          "published": "2026-12-09T19:00:00+08:00",
+          "summary": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says. Nasdaq",
+          "summary_zh": ""
+        },
+        {
+          "title": "Agents of Change: The Current State of Artificial Intelligence Policy",
+          "title_zh": "变革的推动者：人工智能政策的现状",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkRGZjIwTms4QUFFRFFpWlhoc2tVTkFqRXNxMmg1X196czljaE9WVWpXamZuaktTZzRLVEdFYlFfRFJPcUxyNVhxa1pSaGtvWG42MjRid0YyUzJRT2I0am1qcW9YTUNYQ0VJVktFdW5LOW5wYWk5bTEtU2xOVHBDajI2X1Y5RzczRjhyczRSN2VCT2hkRXNqWDcxS09BY1NPemRJRjNrT2xzR2RXT014eXM4QjM?oc=5",
+          "source": "House Judiciary Committee Republicans | (.gov)",
+          "published": "2026-12-09T07:52:06+08:00",
+          "summary": "Agents of Change: The Current State of Artificial Intelligence Policy House Judiciary Committee Republicans | (.gov)",
+          "summary_zh": ""
+        },
+        {
+          "title": "Trading Away Our Humanity to Artificial Intelligence",
+          "title_zh": "将我们的人性换成人工智能",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXdVhDUWpaZjRMcmlzTUVmcnBiRVlwN21ZNGNsbzJWOXhoemJqN2RTbU9UejlTbmdsMWtZbWxZUXZpaWtsNlFIM2V6VlhuRXNPcUk5bDc2X2J5ZzMyUmhXdS16aEZZTGx3OGx5THJxVkdyR0FVZThiUA?oc=5",
+          "source": "The Intercept",
+          "published": "2026-12-09T19:04:00+08:00",
+          "summary": "Trading Away Our Humanity to Artificial Intelligence The Intercept",
+          "summary_zh": ""
+        },
+        {
+          "title": "Some parents disagree with Boulder Valley School District's roadmap on artificial intelligence",
+          "title_zh": "一些家长不同意博尔德谷学区的人工智能路线图",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQd3VSU3lnRGdTUTZuNXNtMGEzQ2V5NTJCR3JCN2JfZVBtWHVUbVBUWDRGMGFtMk9UcFl5M1BidDdWNk5GQ0xjUEF6b0FBMTV2amJOS0hid0dDWlJsLTZIYW9JOFVMR0ROTVNuYkdPdWI1VjJheGJxbnEyWkl0am1xS0tYY0EwLU1hV2VSckVtVi1sMmEtNHpwNHhQZUd1NUhvb2pCOGVBaWZOT3k5SGppcllZNDJHQ1VFNWp3WVVxeDVnemh5NThKLVVCcUZHNlRNb0xkZlhodEpxaUJSOXdvUzlB?oc=5",
+          "source": "9News",
+          "published": "2026-12-09T13:35:00+08:00",
+          "summary": "Some parents disagree with Boulder Valley School District's roadmap on artificial intelligence 9News",
+          "summary_zh": ""
+        },
+        {
+          "title": "When artificial intelligence learns to operate quantum computers",
+          "title_zh": "当人工智能学会操作量子计算机时",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNy16bFRKVlkwUUZwYU5rMWt6dU5ULUJsLVFVZDY2dDFWNXB6NG9rbjRISVhUbjRvNUR4ZnlyYkQwa3pLZl9WU1NKUVFDVGFOZ1JDNGNoNmpNVUxNUi01eG11a0ZlV2ZLS1VMdFdNbmVYZ1VzeURuQTl2SnVzczFGQ2toREJGWklQTHktVUtUcFNZVU9HMUZZLU1RYVB3OFZSRm94MmQzMnlMbUJZMXhOT3pHZ08yWnc0SU8wMEpR?oc=5",
+          "source": "Intelligent CIO",
+          "published": "2026-12-09T17:50:21+08:00",
+          "summary": "When artificial intelligence learns to operate quantum computers Intelligent CIO",
+          "summary_zh": ""
+        },
+        {
+          "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
+          "title_zh": "人工智能。可能威胁数字安全的重要工具，美国国家安全局恐惧",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
+          "source": "The New York Times",
+          "published": "2026-12-09T01:08:00+08:00",
+          "summary": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears The New York Times",
+          "summary_zh": ""
+        },
+        {
+          "title": "CIA Briefings for Artificial Intelligence Companies on China",
+          "title_zh": "中央情报局为人工智能公司举办的有关中国的简报",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMnNWbnRMQkNGalFQLUh5T1h1S0NaZW5zSjJ2MUhyTmFyWUktbWVlWUppcVJ6V1NDaXl0ZlU2Snp2ZXZYRFFHYmtjOHpXU01NaE5EM1VsOVBfUXl0Q3NFWFJOR3dfYjdtTGE4VUhteTFpeUF1RzVjcFJEczZzZWh0cDlxZVRFeEZjdF9tQ3o4LUhxRUpycWZIcDVGUzM3YnBvcU9IdEhQalBlOGZpbnhKVE92WnRCeHQy?oc=5",
+          "source": "Bitcoin Foundation",
+          "published": "2026-12-09T16:36:39+08:00",
+          "summary": "CIA Briefings for Artificial Intelligence Companies on China Bitcoin Foundation",
+          "summary_zh": ""
+        }
+      ]
+    }
+  }
 }
