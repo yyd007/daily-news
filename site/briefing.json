@@ -1,490 +1,236 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "morning": {
-    "generated_at": "2026-12-10T09:42:43.588309+08:00",
+    "generated_at": "2026-12-11T12:18:09.301009+08:00",
     "sections": {
       "worldwide": [
         {
-          "title": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process",
-          "title_zh": "最高法院法官似乎对特朗普的第三国驱逐程序持怀疑态度",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU0FxN0lVMjV3V0pTdGJqb1Q5WWtvelJkQTZsLUk3M0VYYjZwN3lJejdWekF2LWhGaFVSTlZrSEktdFNTU00ybm9PanktQnItRUExNlZIdHd5TXB6RDZNclpsSndsdlVoUWgzU3MybXV2eXl6QjJmd0RaeHBEWjhkbmZ5YmMzdThQd1RJUHFsdWplU0I4UGo0?oc=5",
+          "title": "Trump invites Eisenkot to White House, he tells Axios",
+          "title_zh": "特朗普邀请艾森科特到白宫，他告诉 Axios",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrVGR5Zmw0Q3dqXzBHdU4zWXl0THBwSVA0Wk5HTWljSEJ3T2hvaTZ1a3ZxZ29jMzdFcXBMT1h6RjNUdXRRVmwtY1BWTDU5RU1Vc29aSEtKSjQwb29iLWxWaXVUVDNCR3dUcmFVZFkzS2w2N09CZklOejN3?oc=5",
+          "source": "Axios",
+          "published": "2026-12-11T09:38:23+08:00",
+          "summary": "Trump invites Eisenkot to White House, he tells Axios Axios Opinion | Israel’s ‘Evil Government’ Is Gone The New York Times Netanyahu May Face October 7 Reckoning as Eisenkot Lines up State Probe U.S. News & World Report Israel's new leader offers Trump openings on Gaza, Iran...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+          "title_zh": "普京炫耀核力量，警告欧洲面临更广泛战争的风险",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGRDQ0JGcVJxb0N3Mmd5MmROaldOMlh3Vy16MndPTmFuTVpBb0dRa29PWVNqS3h2Njg5Snk1SXVsTVFHY29UYm9oak11TzUyemgxR3JwR25uTHhySTA4OGJvR2hSblo1UXVjcTVtUmxISjk3cFJqLUJiVm5Yc0pWbVFBUWVoN3JrWjZmUm9B?oc=5",
           "source": "The New York Times",
-          "published": "2026-12-10T05:00:08+08:00",
-          "summary": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process The New York Times Supreme Court grills Trump administration on ‘third country’ deportations The Washington Post SCOTUS weighs deporting people to ‘third countries’ and Fed is poised to hike...",
+          "published": "2026-12-11T04:40:48+08:00",
+          "summary": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War The New York Times Putin talks nukes, Ukraine and Melania Trump in epic annual end-of-year conference CNN Putin’s war in Ukraine and his economy is in trouble. So he spent four hours rambling about chicken and...",
           "summary_zh": ""
         },
         {
-          "title": "Marco Rubio leaves door open for White House bid",
-          "title_zh": "马可·卢比奥为入主白宫敞开大门",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcE1JZkJGNVpyLUJuQjcwYW12UWtGczBCeE9pS0JqRUg1WTRoMndxNlAtdHF3MWxIVFk2d2lZSmFQai1ZTkRwRDYxY3QxbkpZaUFCQ2NkaDFmR245dmg5eUk1dmVjbDhIenNoV0NrY3Y5clQ3NmQwa3VlS2VCQXNRV3pn?oc=5",
-          "source": "Politico",
-          "published": "2026-12-10T03:47:00+08:00",
-          "summary": "Marco Rubio leaves door open for White House bid Politico 5 takeaways from Rubio’s marathon press conference The Hill WATCH: Rubio holds year-end news conference as U.S. tackles ongoing global crises PBS Rubio dismisses 2028 rumors in year-end news conference NewsNation Marco...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Ginette Kolinka, France’s most prominent remaining survivor of Auschwitz, dies at 101",
-          "title_zh": "法国最著名的奥斯威辛幸存者吉内特·科林卡 (Ginette Kolinka) 去世，享年 101 岁",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUhnOUFSaThZZlhrMWU1SFRBMGl2X3o3WkR1bzI5VTNua0lEbkdCNW9lNXRZNmxBa1FHTnBJOVpQcTc2b1NfNnVNczIweE1mYUE1Z0c0VUl0NGtMUHNfZmZGOVNZNXNNSVc2aWxrNGdRa0ZOR1pLZEkyNmNXMG1RY1hxR09JVVlZSXVOTGJpWE03MUZuMkV2SktQbUZUNmxoQnBmWjMyWmdWSkdPUjNvZzk2c3ZicWhubVM3ZUNB0gHDAUFVX3lxTE5sTWJVZGxUREhaODdxLVVBQS1QVkVpRXFfSHFFQnRMUmZzbjlnbjZJMDhNNEpoc3VoUkZjWHdhSTZpUDBESXVuRUlmVHVXdlpOb3J3SUVPMTktdnd6SHlaU1JHUUgzbjk5YUo2amNUTU5NdXU5eEQ3Qnc4SjVha0Ryd1l1UklOY0N0OTQ4eGR2OEhSNWNIX2lXdWJfZ0M1OU95ZWVEVEtJRFh0SGl3MDIwYkZEdXltWDluel8zV0dPcmdZQQ?oc=5",
-          "source": "ABC News",
-          "published": "2026-12-10T07:14:56+08:00",
-          "summary": "Ginette Kolinka, France’s most prominent remaining survivor of Auschwitz, dies at 101 ABC News - Breaking News, Latest News and Videos See more headlines & perspectives on Google News",
-          "summary_zh": ""
-        },
-        {
-          "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party",
-          "title_zh": "以色列艾森科特与宗教政党达成协议后将驱逐内塔尼亚胡",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-10T03:35:04+08:00",
-          "summary": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party Reuters Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party BBC Israeli opposition leader Eisenkot faces Knesset vote on Thursday Al Jazeera A new start: on...",
-          "summary_zh": ""
-        },
-        {
-          "title": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power",
-          "title_zh": "胡塞武装袭击沙特权力象征 99层摩天大楼被击中",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEFDcW9uMzVseXJFall2Y1BIbXVrWlloV21aNlR2b0JvMjJXYVczUTdCTGFlTDQ3VlVSRDN0enlvalItYW14dHVUd3FvX2ZaaDNsZDNLR1o2Qk1XMzJoTUFTalIzMXZvTEFPVkljbWhnMkVGdkZaV1FJTzVUVG51YmR6d2dpSjJRQ2lZcDlNOEhxNHRMX1BTdmFmd0Z2YUlUMkE?oc=5",
-          "source": "The Washington Post",
-          "published": "2026-12-10T09:01:28+08:00",
-          "summary": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power The Washington Post Iran-backed Houthis strike iconic skyscraper in Saudi capital, injuring 13 NBC News Houthis strike central Riyadh with direct hit on Saudi landmark PBS Houthi Attack on Kingdom Tower...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Deadly Ukrainian air strike hits Russian port city of Taganrog, local governor says",
-          "title_zh": "当地州长称，乌克兰空袭袭击了俄罗斯港口城市塔甘罗格",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbE1QdUs0UTJNQTBmRGJ6b19GcWYzYnFUXzQyN0t1RGlOOVVWZVUzamw5R2l4cTlTSEpzZXpreXk0UTR0WTdOX19vQkdOZTZQTXJMUkwwaW9fcnllbGQ2NUVMQ044eUpmbDZKNm1QaDBaeDNOY29mMXlvOHlHenprbUpPbnBiRm9FTldfdk9iQV9FWElrekNza1V5VldLUjFGUVZXR0I1M0d5T0pzMVVLLTRFY3hBVDNILWtz?oc=5",
-          "source": "France 24",
-          "published": "2026-12-09T20:52:58+08:00",
-          "summary": "Deadly Ukrainian air strike hits Russian port city of Taganrog, local governor says France 24 Missile strike reported in Russia’s Taganrog: drone manufacturing plants likely targeted – video Українська правда Ukraine reportedly strikes drone factory in Russia's Taganrog, at...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Merz denies his conservatives helped elect far-right leader in Saxony-Anhalt",
-          "title_zh": "默茨否认他的保守派帮助选举了萨克森-安哈特州的极右翼领导人",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHRDT1RNV2VBcnR2X05GYkxKS0pONzhNMkJWUHYwVzZlcF9pWEtscGxjSXQtWDliYVRkaWdwNGJ5OGZodDh0Vy1CQ25wdmpQN180YVpSWU5WMEpxM2V5dVRxNTZNbWpGT2psbGtDeFFaSlllTHp0STVqdThKVTFBZWt0LTcxTFg3R0RtYVR2UGhaY3hwenNzLTJ3VnJwZTREUU5LOEo2OA?oc=5",
-          "source": "POLITICO.eu",
-          "published": "2026-12-09T23:52:00+08:00",
-          "summary": "Merz denies his conservatives helped elect far-right leader in Saxony-Anhalt POLITICO.eu When the Far Right Wins in Germany, It’s Different The New York Times The AfD is turning German politics upside-down The Economist German Far Right’s New Star Charms and Vows Mass...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech",
-          "title_zh": "加拿大以卡尼达沃斯演讲为基础推出新外交政策以减少对美国的依赖",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGF2RTZHSTBoT1JnRFZTc2dUNkY4RXBZMkV2SkdfS0JEVkFESWRRTWNmV3JfUzg3RlFWMWdlZEhHZXRuNzZaY1FzRklOalZuQ0RaTkFybTNES2xpMEw1bV9DMEVIdmcyVzVYckFodzJFcXVhUW5MLU5pYk5qT0diV1B2aUJWSV93ZzFDSlpHMVFkR19Yb05XOVBLX21DYXEyVHUyQXlHT2U3dw?oc=5",
+          "title": "Canada will create foreign spy service to gather intelligence on trade and diplomacy",
+          "title_zh": "加拿大将建立外国间谍机构以收集贸易和外交情报",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0dYUXk5cC1tWHhJSGpyLVBTM3lXSzhCWHJZQmEzMGNDUzZ2LUdRY3hSVmZ3WnczT2ptcDZ5Z2xFNDJNUmg3U05qaklMOFlPcFhpTGRvN0RuYlNWN1E4QmN1RzhHckdlOVR2MlF5RE01ZGc1dW9jOHZOaW5nWjR6Smx4MU1Ya3N5V3lxV1JJU0Q2RENBckhVcU5ENHp3NHQwS0E?oc=5",
           "source": "AP News",
-          "published": "2026-12-10T03:48:59+08:00",
-          "summary": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech AP News See more headlines & perspectives on Google News",
+          "published": "2026-12-11T00:19:36+08:00",
+          "summary": "Canada will create foreign spy service to gather intelligence on trade and diplomacy AP News See more headlines & perspectives on Google News",
           "summary_zh": ""
         },
         {
-          "title": "Hacks on water facilities more widespread than previously thought, new research finds",
-          "title_zh": "新研究发现，对供水设施的黑客攻击比之前想象的更为广泛",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGhzLXBQWWx1S285aWQzd3RPX2dueWNUaUpMb2ZkZzdwcFdIRFJUMEVwTXZyN2JsOEJBYVRhaEtWQmZ2blNnb0I1NHZLclB2aXpkaVRPZDJjX1JWMVJTMmV1T2w5amJlZ0tkY1ZFOEJ0eTlkWHhEZExMT3FZa2VpbFdVT1ZsMi1TeUE?oc=5",
+          "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
+          "title_zh": "来自内罗毕市场的问候，西方废弃的衣服在这里开始了第二次生命",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVpDaWVscG5HT3hXSDFmYmRJZWhGcGx3WkZ6YVdUYjRoWUtQYzRaeFQ5Y2QtaTV1ZXpFM25yMVV5eXJDRDVhM3JZOFFUeUdGNE4tNHE1YXJYMkxfakVCcjdUVl9iWjI2SFhRc1RyNmJYam9Pc3VUUWZuTEJmUGs2eUJDSnozS1prbVAwYnpuOGVRN1loQVE?oc=5",
           "source": "NPR",
-          "published": "2026-12-09T21:00:00+08:00",
-          "summary": "Hacks on water facilities more widespread than previously thought, new research finds NPR TURNTAG ICS Malware: What Dragos Recommends Asset Owners Look For and Do Dragos The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded WIRED Hackers...",
+          "published": "2026-12-10T22:58:59+08:00",
+          "summary": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life NPR See more headlines & perspectives on Google News",
           "summary_zh": ""
         },
         {
-          "title": "Syrians celebrate the anniversary of the fall of a dictator",
-          "title_zh": "叙利亚人庆祝独裁者倒台周年纪念日",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2JnRUtsdU5DcG02SlpQNm9kc2VhbEVrekxkMHNxbjVrV01VQVVKNWlnZkdZdU1kdnRnNkpqVTNaTllHYTNMZ3dhQ3ZQZFRVXzgzZm5DTWdqSDB6aEZaY29maDlkWC1Ja1JTUGpQeS0zZ3p2TWpnSldzVmMyZ1dGVFpXdw?oc=5",
-          "source": "NPR",
-          "published": "2026-12-09T18:00:00+08:00",
-          "summary": "Syrians celebrate the anniversary of the fall of a dictator NPR Syrians mark second anniversary of revolution, but huge challenges remain Al Jazeera Two Years On: Syria's Transition in Six Charts CSIS | Center for Strategic and International Studies Opinion | The West Is...",
+          "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions",
+          "title_zh": "诺贝尔和平奖获得者皮莱敦促欧洲为面临美国制裁的国际刑事法院提供切实支持",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQci1sZ3BYbU0zMmNTMlRfZUVvREJpeU1MblhwYjU4N2hhY0ZmaGU3UUhIR3VLa0VraDY0ZE1zekpHenNRTlozT09tSlZyQlhHVnVpQUdPSUFza1l2SEQ4LWJOR0pTdm9YODRFTzk1UHJybFV1UDNDSGF3bkNqMktQdjRfWWl0SElUeDZnVFFWbkJZSzJlZjVPcUprY2M4YVdSMndzTlFaaHFqY29iMEhFU3NEc1g2b2pMaTd3el9VTEo2SDdxMjg0dGVxa2o2QQ?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-11T02:32:02+08:00",
+          "summary": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions Reuters Opinion | She spread antisemitic myths. Now she’s receiving a Nobel Prize. The Washington Post Nobel Peace Prize winner Pillay condemns US and Russian attacks on the...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Brussels stunned as 'toxic Spanish politics' derails EU budget talks",
+          "title_zh": "布鲁塞尔震惊“有毒的西班牙政治”破坏欧盟预算谈判",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPam8xaGtCbWM3VjhHekpCdjJQdTNhNDVFRlhkbkc4UTlwNEYwa1diMXRrcTU1ZllFdmtmWHNPZ1FyeEg2eFVkVlVHWU1tODRqREg5dHdjQnBxLXkyTjhQd1N1eXpOYmVmZ3dXRTdadUlhazBfRXhRdndZYzhOODZpb09URlB2dEczbGlacHJWdlFuU1dPUkdwdkJZSjJNRUE2ekxr?oc=5",
+          "source": "Euronews.com",
+          "published": "2026-12-10T23:38:06+08:00",
+          "summary": "Brussels stunned as 'toxic Spanish politics' derails EU budget talks Euronews.com Italy's Meloni pours cold water on chances of December deal on EU budget Reuters The EU’s year of chaos arrives a month early POLITICO.eu E.U. abruptly delays decision on budget and Ukraine...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Major Sunni Hezbollah ally says Christians will pay as Lebanese riots intensify",
+          "title_zh": "逊尼派真主党主要盟友表示，随着黎巴嫩骚乱加剧，基督徒将付出代价",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNdTdnLUc4NUZzQUZQbzBmcVRwV1BCXzJVd0VRdXhjZldOclBVcE1DNHBlSWMwMWtNX19RdlUyRV9UaEJ5UEdULWFhR0JlTDkwa0k4aGhLOWdmN3d2?oc=5",
+          "source": "The Jerusalem Post",
+          "published": "2026-12-10T00:01:10+08:00",
+          "summary": "Major Sunni Hezbollah ally says Christians will pay as Lebanese riots intensify The Jerusalem Post Lebanon protest updates: Salam says gov’t won’t ‘retreat under pressure’ Al Jazeera Lebanon stands up to Hezbollah — and lifts Trump’s Middle East dream New York Post Hizbullah...",
+          "summary_zh": ""
+        },
+        {
+          "title": "‘More Bismarck, less Hitler’: How AfD plans to govern in Saxony-Anhalt",
+          "title_zh": "“更多俾斯麦，更少希特勒”：德国选择党计划如何在萨克森-安哈特州执政",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWJTdFNlYlZYcW95TmhyTTEzSHhXMUdZSWVFVk9lMlowdFhGZ0Q3QmdlSFVIN3F6U1FYLTVSZ1VCMUhBSGR4aE8xYmZfMU5JY0F1a2lJZ3BTb2F5Rm1FNl83RWRsSXhfSTdPZ0JCM0IyNTJZZG14RHE3dklFVEhPeUNnQjk?oc=5",
+          "source": "Financial Times",
+          "published": "2026-12-09T13:27:43+08:00",
+          "summary": "‘More Bismarck, less Hitler’: How AfD plans to govern in Saxony-Anhalt Financial Times Germany: AfD government in Saxony-Anhalt moves to cancel regional public broadcaster contract DW.com The Far Right AfD’s Win in Germany Rattles Europe The New York Times Politics The...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Vietnam defense expo showcases domestic weapons as Hanoi seeks to reduce reliance on Russia",
+          "title_zh": "越南防务博览会展示国产武器，河内寻求减少对俄罗斯的依赖",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcmpiRnMxc0tweHRkaDhxZVhfTlVjOVZSVGFEdWVWNEVPZzBMejlSNmVsRFB6a1RkZkgzN3RKX2ZPWWdyWFZuM01xbEh2eDF1OUNQanBrNGpQQ28zT0pYaFltc1RvRnRWSW4tWHJxbUI4dnpVc3Vfb3Y5VDhscEhxdTZleXl6STlaeUszbmRRUHhLenhlN0FTaDlhVUZ6UlRPMGJWS2p3bw?oc=5",
+          "source": "AP News",
+          "published": "2026-12-10T16:26:00+08:00",
+          "summary": "Vietnam defense expo showcases domestic weapons as Hanoi seeks to reduce reliance on Russia AP News See more headlines & perspectives on Google News",
+          "summary_zh": ""
+        },
+        {
+          "title": "China flexes military muscle at Zhuhai air show as US rivalry intensifies",
+          "title_zh": "随着美国竞争加剧，中国在珠海航展上展示军事实力",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOblp4ZDB0R0F2QTdtVklJVHg1U200cXNWUS1fbFVhbHQxQUhiMHR6cWRhTUdOQjdEMU54WXFrVUt6a011eER0SUFRZ3dNVjNLczZnakpyb1RYc1Y5WUpWSW03UHk4TVBqZTlad3o4TEc0X1NIWEQ5UzB0MnZSdWxkLW1KcndrOEtraTdvOUo3bElTMXYzalJjNkRfSUhtNkExMFJQRFZvZEtOR1ZQMXZfSDRpb0w5MG1ic1BWVWx2RFRXcHN6cEdGbmJ3?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-10T14:50:37+08:00",
+          "summary": "China flexes military muscle at Zhuhai air show as US rivalry intensifies Reuters China showcases swarm drones and networked warfare in challenge to US superiority in Asia CNN Robot Soldiers, Satellites Help China Push Boundaries of Military Tech WSJ Cloud Shadow: China’s jet...",
           "summary_zh": ""
         }
       ],
       "china": [
         {
-          "title": "习近平总书记重要讲话为我国文艺事业繁荣发展指明方向",
+          "title": "“十五五”开局之年，总书记引领中国经济破浪前行",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FTGhuSDU1aFlKdFdKRkxqWVZjVXV3anZ1VVhWbFJsZmdhbFVCbUpVZ1JkVE84eWhlM05SZXVxVHNiY0VNSm8xOER4NFItdHpMMFg1TzV5SzZtbVlVcnNTSVQ3NjY1WWgwMk5Yb0R0SEFhV0pVeHk4?oc=5",
-          "source": "新华网",
-          "published": "2026-12-09T23:14:14+08:00",
-          "summary": "习近平总书记重要讲话为我国文艺事业繁荣发展指明方向 新华网 联播+｜这场文艺盛会上，总书记点明一个新课题 光明网 “深入生活、精耕细作”（人民论坛） 人民日报 学习新语｜人民是创作的源头活水 新浪新闻_手机新浪网 习近平：在中国文联十二大、中国作协十一大开幕式上的讲话 北京市人民政府门户网站",
-          "summary_zh": ""
-        },
-        {
-          "title": "中国联通护航第十六届中国航展",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4eUw4eDlsQWdxc1VjNlRJTHdHdkVTWUw1LUowQ3ZtME1GVHZXYmtJaWFZTHZLUjE1NkZQR19DRlZqVm1OWDNlWGxScjI1M2xwbGJNQmxIa0NMck9XZWtIOHNtVjRIRDdUSXZyUlR6ZXNQWXEtU3hONTJYNFVuUQ?oc=5",
-          "source": "央广网",
-          "published": "2026-12-10T08:42:01+08:00",
-          "summary": "中国联通护航第十六届中国航展 央广网 两岸圆桌派｜中式军工美学崛起，我们的飞机越来越好看 观察者网 时代，真大不一样了 新浪新闻_手机新浪网 陆航新鹰振翅金湾 人民网军事 在场丨2026中国航展的这些“首次” 光明网",
-          "summary_zh": ""
-        },
-        {
-          "title": "【8点见】学生盛两碗米饭被批“重大违纪”？当地回应",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nMnNsRlRBNTJvYXYwQ0hmc2hEaERMYVlZTDhYSmI3OVJOTHJmeFFfTVJ1VEMwbE55SlF2Z1o0amFmcVd4ZmlFT1dnVUE0R1FrSFJ2VmVNZ0h0bnlvdXRVLUktS2hldUNPanRsQy02Y29ieDdJZk5HOQ?oc=5",
-          "source": "央视网",
-          "published": "2026-12-10T08:00:16+08:00",
-          "summary": "【8点见】学生盛两碗米饭被批“重大违纪”？当地回应 央视网 河南滑县通报“学生盛两碗饭被定性为重大违纪” 观察者网 学生盛2碗米饭被3名老师围堵批评，央视网：校园管理不能拿鸡毛当令箭 凤凰网 育人的校园，岂能容不下孩子多盛一碗米饭？ | 新京报快评 Sohu 学生多盛一碗米饭，何错之有？ ThePaper.cn",
-          "summary_zh": ""
-        },
-        {
-          "title": "习近平致电祝贺内韦斯当选连任佛得角总统",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4anhWXzFiR2VYZXRXbTlpTXBXNDZRdDlkQkRISVpJMlA5UjUwdG51Y1YwVE1KM0xLaGo4dmJrcUQ2TXI3VGEwalc5bUZMUDg4a01ZOUFBWlhtQ3hYUkVYNjNmU1RsRkVhUVJrTVc1bw?oc=5",
-          "source": "人民网",
-          "published": "2026-12-10T06:10:00+08:00",
-          "summary": "习近平致电祝贺内韦斯当选连任佛得角总统 人民网 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
-          "title": "以色列媒体：中间派亚沙尔党领袖艾森科特与正统派犹太教政党达成协议，出任总理的机会增大",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSUFrQlNwVUd4SW1Ga09QZnJkNTh1TEMwZDBKTFViYy1OR1R4VGVzVldORDQ3TlF0dUF4TG52TjE0clJoU1QwMktBUFNTWTBya3llR0lBZUNOSUNwU0F4NnJiUG5JYmNwSml4dldTMGNELVNWWHVJQW9XWk9TaVVFU0IyRXhqWWNibUxPRndfYzJleURtNkN3ekMyRzUySEFrdjRDSkJEd3VqN3dRQ1lrUGRCclNzcVJpVUo4SS1CUEFiU25PVUt5ZWZTZkg5MG1HVGN4V1EwdlV2Q3F2eVIyQ9IB4wFBVV95cUxPcXRoejhnZmFhdHIxdEtHSWkydEFPRGZZbnRLaU9OVDlWMW5sOGE3ZlF6dnZ1VEJfZUpuZmVOcjlKS0FNLUZRdkRBMlE0OEQ3Sy1ETEJBTHFrdkZEb2ZNaFpvbHJVcW0yekw1T0FxdHowZFZUZnpXcGdubzhNOFA3VzljMW01amtMQ2ZSZk13dTU1NWQ5ZkJnWml6ZHd6VEE2S3Z5dlAzOXA5elNTQ3JwNmhyREE4SWtpOE4yUzk1WHAzVUU3Mkg5U2JQRkpqRTktWXVtTGpYWWVvNDRtYlBkWnZOSQ?oc=5",
-          "source": "美国之音",
-          "published": "2026-12-10T08:12:17+08:00",
-          "summary": "以色列媒体：中间派亚沙尔党领袖艾森科特与正统派犹太教政党达成协议，出任总理的机会增大 美国之音 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
-          "title": "全面加强学校党建工作应把握哪些重点？",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mYmdQX1lYc1JJdEx4RGpxSDJQdlhkdFlIb3pSSHpQby1ReThFVjRBdjdmaHJ4RlZwbE1mMnNoeVdmMzBoMHZZVUNsSnpzdU1Ud1MwcmV3NzBEcHh0dnY5Snl5V0x4YWpKV09FYVFJbGVldjg4VTdLVkZkdXM?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TMjFuV0hZVm1Yd0Nzc1VSdmtvODN6LVV1b3g2OE1qNnJxMzFveDN1LVlnWmRqRC1ObE9PaXBEZjBGaTA1S2llc3hrWG9RM0hwWmJwVG50Qi1aanVqc2dtYWF4cHo1NmhxTmN1bzNVcTdPb0xOd2lkVEkxRGk?oc=5",
           "source": "求是",
-          "published": "2026-12-09T23:53:43+08:00",
-          "summary": "全面加强学校党建工作应把握哪些重点？ 求是 外交部党委书记齐玉学习时报撰文：持之以恒推进外交战线全面从严治党 ThePaper.cn 北京朝阳医院举行学习贯彻党的二十届五中全会精神宣讲报告会 北京市卫生健康委员会 吉安市委宣讲团深入各地各部门宣讲党的二十届五中全会精神 凤凰网江西 以“严”字贯穿开局，把全会精神落到戍边兴边第一线 新华网",
+          "published": "2026-12-11T09:59:25+08:00",
+          "summary": "“十五五”开局之年，总书记引领中国经济破浪前行 求是 在Google 新闻上查看更多头条新闻和观点",
           "summary_zh": ""
         },
         {
-          "title": "我国成功发射遥感五十六号22-27星",
+          "title": "珠海航展迎来高光时刻，俄乌军官进场，美军将领钻了运-20B货舱",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaHF4RGZQN29WSGQ1VzZ2ckgtSWZDME5oVy1RaFdaZnEzamFSU0NJVTQtb21LQUxUMmhGeDNLazJuSlNwSTBSNFlZeFF0SjJFS1oteDNqLXpMbHFLQnBtdzVvay1fX0lxclc3eGtWNW1jOS1YcEhyQ3lONVA2bnFOa2xKMA?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE82NVAyNmV4R2MtTkFURkFjUUw3d1BBNGV4c3lUWk1FaWFkU09PUFFsRU9lVnF6d3VMNkZzLU1jNXdkQlVZSFdac3JhYw?oc=5",
+          "source": "凤凰网",
+          "published": "2026-12-11T06:52:02+08:00",
+          "summary": "珠海航展迎来高光时刻，俄乌军官进场，美军将领钻了运-20B货舱 凤凰网 中国航展：蓝天下的和平宣言 军事频道 两岸圆桌派｜中式军工美学崛起，我们的飞机越来越好看 观察者网 保障中国航展的“幕后英雄” 光明网 6300小时护航蓝天盛会 斗门150名“红马甲”完成中国航展志愿服务 凤凰网",
+          "summary_zh": ""
+        },
+        {
+          "title": "为铸就中华文化新辉煌作出更大贡献",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YMDEtb1J2WjdOM0VNdk41Y2VkNUt2VDE5WFVoc2I2TTRqVHVuM01Vb1h3YzIwd2pmLXNjVV96UmVBQ3pkVE5hQl9qN1hyaGdKbXNnODUyaW91MHNmei1TelRNbDR3d05obzNzOHZ1UnhBY2lQU2hUaTctbmc?oc=5",
+          "source": "求是",
+          "published": "2026-12-11T09:59:39+08:00",
+          "summary": "为铸就中华文化新辉煌作出更大贡献 求是 更好担负职责使命，不断开创文艺事业繁荣发展新局面 人民日报 拾光纪·讲品位、讲格调、讲责任，总书记希望文艺工作者做这样的人- 中国日报网 China Daily 解放军报：奋力开创军事文艺事业繁荣发展新局面 ThePaper.cn 时政新闻眼丨寄语新时代文艺工作者，总书记的话饱含这些深意 新浪新闻_手机新浪网",
+          "summary_zh": ""
+        },
+        {
+          "title": "加入世贸组织25年来 中国经济总量增长11倍多",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM2djbzV2SVRVR2JlM0tLUE5PdktWS1JaVVlrX0hPSHNDc2ctd3JnXzlsMHh3MnlaUG9LTjN1VElMUnNVRFZ3ZWNoZmN3NnFXQkJPZEhMbGVEbFpnWlRqUXlMeGtnaHotMzE2a1prZnNYVHdDalZ2bWpnb0hQM2dQSg?oc=5",
+          "source": "经济参考报",
+          "published": "2026-12-11T08:53:24+08:00",
+          "summary": "加入世贸组织25年来 中国经济总量增长11倍多 经济参考报 中国入世25年 经济总量增长逾11倍 新浪财经_金融信息服务商 新华时评丨加入世贸组织25载，开放中国惠及世界 中国日报网 “这个问题一定会被提，我也一定得答”！李成钢回应中国贸易顺差 观察者网 从中国入世25年看全球经贸的“中国动能” 经济频道",
+          "summary_zh": ""
+        },
+        {
+          "title": "我国新增4个联合国旅游组织“最佳旅游乡村”",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JSWtVMkh3eVB2VUhTbVpUVWx2YUR5STJtVy1OcXdZdVRzWDVXUkY4alpXSHJQdzRuUVlBWUdfM0xkUzlwdk45bmREODAwQVBDQms5Skdxd0gtSzZ5Z0g5aEtvVlpjdWU0ekFlYXNVTnktVVpBRDRNYzZzcURmcjg?oc=5",
           "source": "新华网",
-          "published": "2026-12-10T08:08:43+08:00",
-          "summary": "我国成功发射遥感五十六号22-27星 新华网 在Google 新闻上查看更多头条新闻和观点",
+          "published": "2026-12-11T09:47:37+08:00",
+          "summary": "我国新增4个联合国旅游组织“最佳旅游乡村” 新华网 在Google 新闻上查看更多头条新闻和观点",
           "summary_zh": ""
         },
         {
-          "title": "早高峰注意！北京再迎降雪气温低迷 今晨至上午大部地区有小雪",
+          "title": "特朗普批梁杰财案嫌犯：若获释，还会杀人",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jYTF4M3ctX1B5UzBaZWJlNzNxdVpyTG5YX1pOeTBxWHAxandUMFZ5dWhIYW80NlpnSE5PZkJCOEZRWGNlWnZUZ1FqOXlqNmxWempIWjcxNks3UmdM?oc=5",
-          "source": "天气网",
-          "published": "2026-12-10T07:01:10+08:00",
-          "summary": "早高峰注意！北京再迎降雪气温低迷 今晨至上午大部地区有小雪 天气网 出行注意！北京明天将迎降雪，道路结冰风险高 北京市人民政府门户网站 北京，雪又要来了！明天早高峰注意安全 中国青年网 北京初雪：登上鼓楼，看灰瓦红墙安静得如同被按下静音键|北京|鼓楼|初雪_新浪新闻 新浪网 以雪为令，迅速行动！东花市街道全力做好扫雪铲冰工作 Sohu",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tdjVUTmtyU1FkZUZxXy1mZ0NLNVRfVXNhQlZMSHpzcDB1S1VPZWo2NDlNRUpUYW9uX1dRVjU3YXhGSy0yZS1leGFMM1lZY3BXYkl1WnJKSkphMWJMUnhPZkZENWxfNDRSbkppYzRBUlFkdkU?oc=5",
+          "source": "观察者网",
+          "published": "2026-12-11T09:47:00+08:00",
+          "summary": "特朗普批梁杰财案嫌犯：若获释，还会杀人 观察者网 特朗普签行政令，关注未成年人暴力犯罪 凤凰网 特朗普5天内多次为梁杰财案发声！“这些人就是禽兽，根本不会改” ThePaper.cn 特朗普再表态：我们必须允许对少年暴徒和恶劣之人判处终身监禁 Sohu 梁杰财遗体18日入殡；特朗普：约十四五名梁杰财亲属将赴美参加葬礼，怒斥犯罪者本性恶劣 每日经济新闻",
           "summary_zh": ""
         },
         {
-          "title": "各地法院深入学习贯彻习近平总书记重要指示精神、第二十三次全国法院工作会议精神",
+          "title": "我国成功发射高分七号02卫星",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91MXZwMjBDOVhNb2JONDdhWHVBdEQ4Mm5VWS1YSGQ0aUU5STZkQ1pJaDRRQll2LXFQam5BYkxqQVZ4cnVrMDh2VjVkT1lOZGJpYWVZaVU3ZkNTZ05TOE5fMWV3?oc=5",
-          "source": "中华人民共和国最高人民法院",
-          "published": "2026-12-10T08:33:48+08:00",
-          "summary": "各地法院深入学习贯彻习近平总书记重要指示精神、第二十三次全国法院工作会议精神 中华人民共和国最高人民法院 一朝法院人、一生司法情 最高人民法院知识产权法庭 江西高院召开党组务虚会 深入学习贯彻习近平总书记对人民法院工作的重要指示精神 中国长安网 市高院召开全市法院工作会议 天津日报 到审判一线，抓具体落实_中国_全球_新闻 华人头条",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ja08wZ3NNNmozSDVmd0FnUXplTm9ubmRRYllKWWJhcXktLWNwV0hrRzFsRGFFVHd4VnRTdXN6SHdqOGszNTNUUnJ5M0kxcTc4OF9xSGxRTm5tWTBhdENxTnIweUoyaUduakVSYXF2S3YtUQ?oc=5",
+          "source": "国家航天局",
+          "published": "2026-12-11T12:01:13+08:00",
+          "summary": "我国成功发射高分七号02卫星 国家航天局 在Google 新闻上查看更多头条新闻和观点",
           "summary_zh": ""
         },
         {
-          "title": "昨日短袖今棉衣，广西一夜入寒冬",
+          "title": "河南省新乡市政协副主席时常胜接受纪律审查和监察调查",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOWROallNVTE3cnVBQmVNR2ltVmQtY0ppMWE0RXlBTE1WNnBaaU8zR1NFVFVyVFcxcGpKalFIaE5IRG9QMTJwZmhYemNnTEp5THVsaEdtRHpPa2hVZno4VERIY0JHaTdVX2VIRm9LR1RGYjJTekhkNm9fRkNQdTMwRWlR?oc=5",
-          "source": "新华社广西分社",
-          "published": "2026-12-10T09:18:53+08:00",
-          "summary": "昨日短袖今棉衣，广西一夜入寒冬 新华社广西分社 广西气温“大跳水”桂西、桂南一日跌12~17℃！冷空气继续南下，降温阴雨大风三连击 新浪财经 柳州气温24小时骤降15.4℃，最冷时段即将出现！又一波冷空气补充，湿冷持续、体感更冷…… ThePaper.cn 大雪节气 广西南宁上演“冬日反差” Sohu 冷到0℃！可能出现冰冻！冷空气8日抵达，柳州又要速冻了！ 腾讯新闻",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMVm8yU05GTnlBYlNzTS1VMU9vTzdMcGhVdlhhd0RGM1VsLXp0akFWdHJCTTZ4SWRPY25GTWpLOGE4WDNLSU9qMFVyLVphTk1KOUM3c1R5YUJpT1lUUXMxOENsd0hFQUV6OWkxdTEwRzhVVGVXYzEw?oc=5",
+          "source": "新华网",
+          "published": "2026-12-11T10:02:31+08:00",
+          "summary": "河南省新乡市政协副主席时常胜接受纪律审查和监察调查 新华网 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "以系统观念持之以恒推进全面从严治党",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyeTV3YVhwcTZjNVJpVW1IWGdDUFkwaFdwenZYVGVhTENxYTJxZE4ta0ZoaUpoc0NqRDV6SVlpUmlHdEtLem1Pc3Rlb3FITy1hOXZ2VGhIcG9EQ3lleUVoRVV5LU0yMDFPSHo0aWx3?oc=5",
+          "source": "人民网-理论",
+          "published": "2026-12-11T08:40:00+08:00",
+          "summary": "以系统观念持之以恒推进全面从严治党 人民网-理论 正风肃纪反腐有担当 护航顺义发展有保障 北京市人民政府门户网站 湖北利川纪检监察系统 学用结合推动全会精神落地生根 中华网 以高质量党建引领教育事业高质量发展（权威访谈·学习贯彻党的二十届五中全会精神） 人民日报 双塔区民营经济人士学习贯彻党的二十届五中全会精神 Sohu",
+          "summary_zh": ""
+        },
+        {
+          "title": "北京日报社区小板报 | “中餐”申遗成功，北京11个项目入选！",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QSGpBRS1iTFhFSDRTTmE5MzlOYWphSndOWkFJZmNtR2R1RkNfSV9qQk1lYl8waVdXXzBVYW9yeVlmanZlcVAzRFVRemt4X2dVaXhLem9Ra1pDUHFRckE?oc=5",
+          "source": "京报网",
+          "published": "2026-12-11T07:51:30+08:00",
+          "summary": "北京日报社区小板报 | “中餐”申遗成功，北京11个项目入选！ 京报网 塞纳河畔，知味中餐--国际 人民网 借申遗东风拓产业新局 Sohu 文明共声：百味无界 食以互鉴 中国日报网 “我爱中餐” 新浪财经",
           "summary_zh": ""
         }
       ],
       "ai": [
+        {
+          "title": "Agents of Change: The Current State of Artificial Intelligence Policy",
+          "title_zh": "变革的推动者：人工智能政策的现状",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkRGZjIwTms4QUFFRFFpWlhoc2tVTkFqRXNxMmg1X196czljaE9WVWpXamZuaktTZzRLVEdFYlFfRFJPcUxyNVhxa1pSaGtvWG42MjRid0YyUzJRT2I0am1qcW9YTUNYQ0VJVktFdW5LOW5wYWk5bTEtU2xOVHBDajI2X1Y5RzczRjhyczRSN2VCT2hkRXNqWDcxS09BY1NPemRJRjNrT2xzR2RXT014eXM4QjM?oc=5",
+          "source": "House Judiciary Committee Republicans | (.gov)",
+          "published": "2026-12-10T23:00:00+08:00",
+          "summary": "Agents of Change: The Current State of Artificial Intelligence Policy House Judiciary Committee Republicans | (.gov)",
+          "summary_zh": ""
+        },
         {
           "title": "Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-based Attacks",
           "title_zh": "网络安全高管证实美国已做好应对人工智能攻击的准备",
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQklmT0dRWGtoTFpWYnFVTTlOTjRZekowTmNGR0pkdm0xM1NOUVdOZVc3NVMxR2pTOEdTcTZxQTdyMHRzbllfUnhQZWtrV2ZXSG0xdTl3cklFM0N2N1RIWHIwT3QtY0pqTG9FU250R3hESThaRTBJekotUTU3MVVRb1B6RlltQmJqeGdfanhrQndaSk5RMTZSTmVJSEZFcVdQa3UxOVRjMWQybEdyUXZvTXJwWnhZZVhVYld6cTFUWWhfYUtiYlBGemUzMVUzeTZVaFlTWXNRSzR4UQ?oc=5",
           "source": "C-SPAN",
-          "published": "2026-12-10T07:13:56+08:00",
+          "published": "2026-12-11T01:02:58+08:00",
           "summary": "Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-based Attacks C-SPAN",
           "summary_zh": ""
         },
-        {
-          "title": "As AI reshapes healthcare, nurses are learning when to trust it",
-          "title_zh": "随着人工智能重塑医疗保健，护士正在学习何时信任它",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcmFnaWl3cjFkZEU3RkVzUmNvdTZOQTlfbnBOM2FIOEo2MEVTNWRBcFZtN3ZRYkZrWjk0RzVUWWxsRzZQSkxqaGxQa25JUnZzd0RpeXl5X0ktbzlFSHhnV1dFWUN0LTAwSnVFM01aZHgxOGZ0UzFnSlpkemNRVVpuZlR5MDd4ZlMzRmY0R190VkdRMElpTlI5OG1yTnEzZENlN0gzZGR3SmhmSml6QnZhMmt3TGkwMmFnVFVF?oc=5",
-          "source": "MSU Denver RED",
-          "published": "2026-12-10T07:13:40+08:00",
-          "summary": "As AI reshapes healthcare, nurses are learning when to trust it MSU Denver RED",
-          "summary_zh": ""
-        },
-        {
-          "title": "Pasadena Police Draft Rules for Artificial Intelligence-Assisted Reports Go to Oversight Commission Thursday",
-          "title_zh": "帕萨迪纳警方起草人工智能辅助报告规则，周四提交给监督委员会",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMnMwZ2Yzdy1qOHJ3cEhOTXYxdU9DZlBCREhtT0F6LXdkeUM2S2FibGMxT19nTzk5M2NBQVZGYm5HUmQycHduNUNoaF91N0lmMFMwZHJKa1EtSVZtamJ5b181ZWJZbjh3T3RCSk05b3V1SlZFVXNkTk8tT1NfdlZFU0FRUjV3RlI3bjM2NHk0c0dBX0Yzay1KYzZzN0tfZFl6WmlUaTF1ZjRFUFZkem15Sk5YVmJ5bkJycEVxVjgxM2FBOV83WXc3ZnJxUF9vMzZzVGxZ?oc=5",
-          "source": "Pasadena Now",
-          "published": "2026-12-10T08:01:15+08:00",
-          "summary": "Pasadena Police Draft Rules for Artificial Intelligence-Assisted Reports Go to Oversight Commission Thursday Pasadena Now",
-          "summary_zh": ""
-        },
-        {
-          "title": "Artificial Intelligence In Fintech: Is The United Kingdom’s Regulatory Approach Fit For Purpose?",
-          "title_zh": "金融科技中的人工智能：英国的监管方法是否适合目的？",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZE1MYjRaM1NhRVdLQUM5elJlUkJ2TGRBXzdsLXJnMWdQVFhFXy12dHhvRkhjSnF2S3dhNzdVeXRRTk1OeE9TM2wzUU5vZXp1YU9zcU9zaEM0WERjVG1EN1p3VHgtd3llMU1tVjBVSnB6d3d4UDdwTG5EemZURy10QjJGeF9rYjg?oc=5",
-          "source": "JD Supra",
-          "published": "2026-12-10T03:25:08+08:00",
-          "summary": "Artificial Intelligence In Fintech: Is The United Kingdom’s Regulatory Approach Fit For Purpose? JD Supra",
-          "summary_zh": ""
-        },
-        {
-          "title": "Nicola Jennings on artificial intelligence – cartoon",
-          "title_zh": "尼古拉·詹宁斯谈人工智能——卡通",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMHhReUdGd09oV1FDM2E0dDUwS1l4WXhQZWgyQTVGVEJKY2UxUUl6Qmowa1o0MXJNcG1WZi05TTYxUk9aNTdfcGVqRGt2Q2tqMHhmTUg1LVhBZG80OWpEWVJITXpMM0pVRFREMHAzS0VEQzZSbjVRVkprYldJM1p1NVJLUTZOamd5RXpsclI1Nkp1dHZENXdjLVBZTGNLWG54NVd1TTZ6QVNqclBxcEE?oc=5",
-          "source": "The Guardian",
-          "published": "2026-12-10T01:34:00+08:00",
-          "summary": "Nicola Jennings on artificial intelligence – cartoon The Guardian",
-          "summary_zh": ""
-        },
-        {
-          "title": "Warsh says Fed ‘alert’ to risks of AI-linked attacks on financial system",
-          "title_zh": "沃什表示，美联储对与人工智能有关的金融系统攻击的风险“保持警惕”",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObFZzdk9WbkRYUjRERU5MX2laTkJHVXB3MVVlUlNROVAxTXM5bFZBVU1yUmtINXhKNEdNWHJuVi1ydzcyNmcwQWdPSWV2X2hjblM2clhFeTd1WjRyZnZwSTk5M01GTzVTRXJ1anJ4UEFLVHlKemxTc0xaRW9SWmU3eDFybGlpa19UblHSAY8BQVVfeXFMTUpKNklMdGtGcEZtbFR0WXhOWFl4RFM4azNneWNSZEtKbWRnMTVFeG9yZENIU2VBQVZHbjFuajJqUG96c3FQNG9lV2NCMURWMVJuSmpsbm9pS25OLUtnWEFCWDQxUVoyN3dqcnpJYy1BRWx2TVN4SHY4SkZONzI4amZNdWdWaWFlT1pSRUM5bUE?oc=5",
-          "source": "The Hill",
-          "published": "2026-12-10T06:39:00+08:00",
-          "summary": "Warsh says Fed ‘alert’ to risks of AI-linked attacks on financial system The Hill",
-          "summary_zh": ""
-        },
-        {
-          "title": "Artificial intelligence swarms attack company defences",
-          "title_zh": "人工智能群攻击公司防御",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWkxaTdYb0x5THRJYW1qemtvUFh5TmtILVc2VmJ0V0pqVnU5MzR2QVhLdjZOTGNISU53ck1jdERuVUZsQ2RCTkpreVIzd2JsTHhlS25VQ3BEdm9kQUJ6c1J1VTJHQUdUSjBrdU11X2dINTRteXFaOWNCaFM0TVdoS0E5RjRJaDJfc1NhbHVaS2Y2LWRWVk9ybmxR?oc=5",
-          "source": "Yahoo Finance Australia",
-          "published": "2026-12-10T00:30:00+08:00",
-          "summary": "Artificial intelligence swarms attack company defences Yahoo Finance Australia",
-          "summary_zh": ""
-        },
-        {
-          "title": "Assembly Committees Hold Hearing on Artificial Intelligence in Law Enforcement",
-          "title_zh": "议会委员会就执法中的人工智能举行听证会",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVl4Y0JaeFBIdC12Q1hMbUxHVEk3U1JHVHc1SnVkZzFrdms3bV8tLWhpX1d2WGJBaUZIdzAySEVyLTIzdURvQUdqTDV5T09EeHRyWmNyUndGZ29Lc2NsdFBqbzlVZm1sUTIyY1paOHllRTM4RlFyb2UwSmRFUkFXVFBXLWFWTDlWTHhIbjd0YkhaUG9OY25PakxVWXFwRVlkNllLM0lUUQ?oc=5",
-          "source": "Yonkers Times",
-          "published": "2026-12-10T06:13:11+08:00",
-          "summary": "Assembly Committees Hold Hearing on Artificial Intelligence in Law Enforcement Yonkers Times",
-          "summary_zh": ""
-        },
-        {
-          "title": "CIA is sharing secret economic intelligence with top AI companies, officials say",
-          "title_zh": "官员称，中央情报局正在与顶级人工智能公司分享秘密经济情报",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBnc1lkRmtWYnlIXzFKRlh0UzVBOGdVeENXV3lhR180RFQ4d2Q0Y0JKYw?oc=5",
-          "source": "The Washington Post",
-          "published": "2026-12-09T15:58:49+08:00",
-          "summary": "CIA is sharing secret economic intelligence with top AI companies, officials say The Washington Post",
-          "summary_zh": ""
-        },
-        {
-          "title": "Why Smaller Institutions Are Winning the Artificial Intelligence Race And Will Continue to Do So",
-          "title_zh": "为什么小型机构正在赢得人工智能竞赛并将继续这样做",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU0p3WjhtaHhleWVRTk0wbHlBSXFPS3BFdUMwZGpRV3lJSzFXSGFkdUplZktkT1N0b3poaFVjUG5yUXNTZlgwb1dXTUtvOTdWWDlXbzVyVDFmdlhPNFU0Q3lodEYtd0NZVkpkRmN3clhmSVUtMm1MYXA1MmpiNFZrZ29tLU0xRDczeTl4aTlqc3hqUDlpdjhyRlRGOUN1TFpXTkg1cENXdTBhT3RfYm9SUXlPNk5tYld1OHRfUkJoNEtQNlk4cjI4YjY4ci1Va1RBUHAzVFpxUXIxUGxMTkE?oc=5",
-          "source": "Crowdfund Insider",
-          "published": "2026-12-10T06:26:49+08:00",
-          "summary": "Why Smaller Institutions Are Winning the Artificial Intelligence Race And Will Continue to Do So Crowdfund Insider",
-          "summary_zh": ""
-        }
-      ]
-    }
-  },
-  "evening": {
-    "generated_at": "2026-12-10T23:57:00.827475+08:00",
-    "sections": {
-      "worldwide": [
-        {
-          "title": "Netanyahu on brink with parliament set for tight vote on new government",
-          "title_zh": "内塔尼亚胡即将与议会对新政府进行激烈投票",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-10T23:21:42+08:00",
-          "summary": "Netanyahu on brink with parliament set for tight vote on new government Reuters Israel will have a new prime minister if parliament backs Eisenkot’s government AP News Live: Israel’s Knesset to vote on Eisenkot government as Netanyahu on brink of losing power Reuters Israel’s...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
-          "title_zh": "普京在年度新闻发布会上夸耀核力量和乌克兰的进步",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc?oc=5",
-          "source": "NBC News",
-          "published": "2026-12-10T22:03:00+08:00",
-          "summary": "Putin boasts of nuclear might and Ukraine advances at annual news conference NBC News Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War The New York Times Putin talks nukes, Ukraine and Melania Trump in epic annual end-of-year conference CNN Five takeaways...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Navi Pillay, a judge vilified by Trump, receives her Nobel Peace Prize",
-          "title_zh": "被特朗普诽谤的法官纳维·皮莱获得诺贝尔和平奖",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV0Fsc2RfLUFGRTNSREVGU2JXSGw0ZXBaeDVtTUZaWkpTZERneERoMFFReGZ6MkVncFFRbkFXMGVJOWwtR3QyRmdpeXppQjhfUnRfajh1MjE3c3pqaDVGOWljT1FjbVlqN2Z5Tm5nSlA5N1VXeHFqWWkwb3VmeUpfOXhUR280YUxBTjFmTjFEcktMenpoT3A0?oc=5",
-          "source": "The Washington Post",
-          "published": "2026-12-10T22:32:21+08:00",
-          "summary": "Navi Pillay, a judge vilified by Trump, receives her Nobel Peace Prize The Washington Post Nobel Peace Laureate Condemns U.S. Sanctions on International Court The New York Times Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible...",
-          "summary_zh": ""
-        },
-        {
-          "title": "For the first time, the UK has banned citizens of an entire country from visiting",
-          "title_zh": "英国首次禁止整个国家的公民访问",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FeS1CNHFxWWlaYTN3cG9ER1NBSm5vLUVEeGxUNXZfb0RoQUF1TExpSDVMbzRVamRtTU9xTWx3c0lWdXVUaE10MnZYaXNHcTMyRWVkRzA2ZldQd3VuWE41b3F4dlJmYVVIUy0tNHRvVkRGTFp5YnNSS2p2Rzg?oc=5",
-          "source": "CNN",
-          "published": "2026-12-10T23:04:10+08:00",
-          "summary": "For the first time, the UK has banned citizens of an entire country from visiting CNN Eritrean nationals blocked from visiting UK after row over migrant returns BBC Home Office bans all Eritreans from visiting UK in unprecedented move The Guardian Britain hits Eritrea with a...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Iran grapples with wave of alcohol-related deaths and hospitalizations despite strict ban",
-          "title_zh": "尽管有严格禁令，伊朗仍在努力应对与酒精相关的死亡和住院浪潮",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU1JxZURmZ0tXOFVtenlBa0dmQU9xUlQ5VktHUXdnZmd5di1RN28wM0xiYjVSbFpyV1ZlQW9UV0k5bVp4TkdROWNFQ2FOdjNQeXFKNUlHVUZJMVNnZHA1bVY3LWRPMDA2ZHpzOHNOZnNpZHd2Q2M2b2d3dGVkVE1XbXE5Zm8?oc=5",
-          "source": "CBS News",
-          "published": "2026-12-10T22:12:54+08:00",
-          "summary": "Iran grapples with wave of alcohol-related deaths and hospitalizations despite strict ban CBS News Iran Reports 87 Alcohol Poisoning Deaths Amid Strict Ban SuaraGarut.ID Hormozgan Alcohol Poisoning Death Toll Climbs To 16 With 182 Treated IranWire",
-          "summary_zh": ""
-        },
-        {
-          "title": "Crocodiles used to disappear victims of powerful gang found in Ecuador \"torture center\"",
-          "title_zh": "厄瓜多尔“酷刑中心”发现强大团伙用鳄鱼让受害者失踪",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmhNbXFNM2M4M3MyTUx5eGxZbHFtakJkZEJGV1lpRzBkbklycXlMRTFVMkk0dVhHVmRlVXpYR1hPcXFZMFNXcVNvbUlnVGVuTTE4VHVZRkFSY1N0bmw2YmI5NTRVYWJfczV3N0plbGVrcVFHb250T29yVzJGeFZ4QUJNQVk2b0tXQURaSlEyZUZUcGFFSkE?oc=5",
-          "source": "CBS News",
-          "published": "2026-12-10T19:43:00+08:00",
-          "summary": "Crocodiles used to disappear victims of powerful gang found in Ecuador \"torture center\" CBS News Ecuador finds crocodiles allegedly used to 'dispose' of gang's victims BBC Crocodiles found at alleged gang property in Ecuador Reuters Ecuador raid uncovers 10 crocodiles at...",
-          "summary_zh": ""
-        },
-        {
-          "title": "On Israeli right, political vitriol intensifies as loss of power looms",
-          "title_zh": "随着权力丧失的临近，以色列右翼的政治尖酸刻薄加剧",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOTNTcFBPRmZsWDZKUmdsUWZQT1k1WkNMV1NaQTVtM013aG5VbzVxUEQ4WEdlZURQTC1hSVI2QkZHSjctSXdXM2oyUmU5UmFhdXFVVTZIVnZpdWNSd0M0YjZDMW94X3o1OHRHRngyVkFJanROQlotR0dpOHFYWFlnQkhLZjdOZFdCd2owa012eXg0MmZCQ25Vb2xrcFQ0TWpNWFlybEhHbWZRMDA5TEE?oc=5",
-          "source": "The Washington Post",
-          "published": "2026-12-09T20:54:42+08:00",
-          "summary": "On Israeli right, political vitriol intensifies as loss of power looms The Washington Post Incitement Unleashed: Inside the Right's Campaign Against Eisenkot and Arabs Haaretz Soldier reportedly detained for posting threat against Eisenkot The Times of Israel Israel Police...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Australia calls for global response to wave of AI-fuelled hacks",
-          "title_zh": "澳大利亚呼吁全球应对人工智能引发的黑客浪潮",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTDI0cXA2cVBhSXNFT3JIYzZhM1NJNnpra2piTDlaa2dVNEJDaEh6X25QLW5BTWxKM2NIY05ua2ZqZGtvZUt0aEtRV3ExRy03U2lpLXJFREJVVlI3SEtBUDBHcUFFSkxHUEVRb1BJTVJqREpsOEU4bV9SMGlhTUpEZEJEQXpqVGprQVRubmUyMXVVV1ZEV2VWQWdTeW9iN0VFNHl2OWRZUEtEUVk0?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-10T18:14:12+08:00",
-          "summary": "Australia calls for global response to wave of AI-fuelled hacks Reuters Your personal information has been stolen in a cyber-attack. Can you sue? The Guardian Cyberattack Takes Australia’s Biggest Supermarket Offline The New York Times Cyberattacks hit Australia’s top grocer...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad",
-          "title_zh": "弗拉基米尔·普京誓言扩大克里米亚走廊并加强加里宁格勒",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc3JMRGMwVE5HN1paWmM2c01tUEpmRUpwZVBPaXFKMkhuTnFVLTF2YTJ4WFZwNWw4SjljdXpRd3NSTDZ0a1VYWk43WnN5ek13NU9DRGlDaXNmMFVHR2NGbGhpdkczUUNTTU1pU20waTlXOHFhRkVwYW0wTGRSX2l0WWhja2c?oc=5",
-          "source": "Financial Times",
-          "published": "2026-12-10T19:31:49+08:00",
-          "summary": "Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad Financial Times See more headlines & perspectives on Google News",
-          "summary_zh": ""
-        },
-        {
-          "title": "Vietnam opens its biggest defence fair to seek bigger role in arms supply chains",
-          "title_zh": "越南举办最大的防务展览会，寻求在武器供应链中发挥更大作用",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLWtLZ0hNMnFCbnVTSzhiSEpnS3lHMEJWQ0dkSV9uVkx4b1oxNXNSc3p0NU5HSll2cXpkZGNsci1UNnc0UHIyalJPSTd6RFJtTkFBNURGY2ZjR2N4OFVsdno0bWhQS2NIa3FncnhSaE1LYVQ1MlhyTld6cTVaVDFXX0JqSVpJZDF1S0owZEJlQ2hKQVhPVHNRcGFqcXozdW5ycEdrSEtSWTRrdkJXeDllYXVfbWNTajNlbS1HWEJVaU9DUlVZX1E?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-10T12:10:51+08:00",
-          "summary": "Vietnam opens its biggest defence fair to seek bigger role in arms supply chains Reuters See more headlines & perspectives on Google News",
-          "summary_zh": ""
-        }
-      ],
-      "china": [
-        {
-          "title": "中共经济会议政治挂帅 分析：加剧官员怠政",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03aF8tQWVIRnp3cjZUV3lkakNtczhqZGVoVV81OHBVYkZaYkhHTW5hUXVGT2t3dHlXRF9VYXVnLURuZW56NHNYLTNBRTRlclVBS2lCand2ZHZUbkZJdWF6OWJ30gFnQVVfeXFMTjFBS0s2M2tObVhZN3lqLWp5aTlWank3MGx3aU1jbEZaRWE2WGVQLU8tSTU0YkhtdUthek1yNWRUWjVDTFBmYktFNngtMV9STXlwSWh1ZDBuWVlraUNvOXJqZkRnaE8tOA?oc=5",
-          "source": "大紀元",
-          "published": "2026-12-10T17:55:00+08:00",
-          "summary": "中共经济会议政治挂帅 分析：加剧官员怠政 大纪元 中央经济工作会议在北京举行 习近平发表重要讲话 新华网 视频丨坚定信心、攻坚克难，推动经济持续向新向优向好发展 ThePaper.cn 中央经济工作会议：当前，我国经济发展环境出现许多新变化 凤凰网 中央经济工作会议：提高劳动报酬和居民收入“两个比重”，适当提高退休人员基本养老金 新浪财经_金融信息服务商",
-          "summary_zh": ""
-        },
-        {
-          "title": "深化开放合作 共享发展机遇——国新办发布会聚焦中国加入世贸组织25周年",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZktOc2FHLXNpOFFCS3d0TFRTcVpibS0yV0Q5YzRfQ19obGhRaFNiTWhnMEJhUzhVVGJXUEhwQmRtM1dFa2RNb1NnVUozRXhOU3VfdG4yeUdrUEg5a2ZJX2RvcHNTUmRsanpQVk5lc0Z0OHhfd3pmYkdLSUVKRG13bFl0bEtVZzJZ?oc=5",
-          "source": "新华网",
-          "published": "2026-12-10T23:04:54+08:00",
-          "summary": "深化开放合作 共享发展机遇——国新办发布会聚焦中国加入世贸组织25周年 新华网 “这个问题一定会被提，我也一定得答”！李成钢回应中国贸易顺差 观察者网 李成钢：我们想买，他们不卖 新浪财经_金融信息服务商 从中国入世25年看全球经贸的“中国动能” 凤凰网 中国入世25年｜坚定维护多边体制 倡导普惠包容经济全球化 光明网",
-          "summary_zh": ""
-        },
-        {
-          "title": "本届中国航展陆军参展阵容历史性突破 陆空力量齐亮相",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sdjdBZk5ldi1Ib2YzTkZhb3ZVSU03Qnhjd2FmcnphN0Z3anZvODdHTkhRWXBLRnJNZURGVVlKWVBxVHFnNDZFeks3eF8tNkJNQ1hSZ01VbWZaWmVwbGxYd2NScUxtZk9yeG1vMWpfbFo?oc=5",
-          "source": "中华网",
-          "published": "2026-12-10T20:40:53+08:00",
-          "summary": "本届中国航展陆军参展阵容历史性突破 陆空力量齐亮相 中华网 两岸圆桌派｜中式军工美学崛起，我们的飞机越来越好看 观察者网 2026中国航展的这些“首次” China Daily 第十六届中国航展文创“星”推官杨润心蛋蛋受邀直播中国航展 蓝天记忆借直播间走进大众 凤凰网 国际人士：在中国到处都能感受到面向未来的创新思路 光明网",
-          "summary_zh": ""
-        },
-        {
-          "title": "内塔尼亚胡被要求腾出议会办公室！艾森科特新政府即将接受信任投票，以色列政坛或迎来变局",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LaHFqWFVfMDlaUXVhVEJQZUNBZU1JRkQweVFVU1NtOGJOdVpxTUppbUx6dV9iWHpUVk5ZUnhIQ1dZQndtLUtxSlNNSnVyUXkzYVNwdnhzN25sUFBXSVlHZmd4R2s5SWJO?oc=5",
-          "source": "中国新闻网",
-          "published": "2026-12-10T20:41:23+08:00",
-          "summary": "内塔尼亚胡被要求腾出议会办公室！艾森科特新政府即将接受信任投票，以色列政坛或迎来变局 中国新闻网 以色列议会召开特别全体会议，对新政府举行信任投票 凤凰网 埃森科特公布内阁名单 批评内塔尼亚胡加深以社会分裂 央视网 艾森科特面临上台表决内塔尼亚胡全力阻拦--国际 人民网 以色列正直党与犹太宗教政党签署联合执政协议 新浪网",
-          "summary_zh": ""
-        },
-        {
-          "title": "普丁：加强军事部署加里宁格勒 防范飞地遭并吞",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQcGZiQVhwbVpJc1gtcFlpd2U4cjJuNmR6SnRlUHA0b1hMM0FlTnpQUUxCaXRub0lFZkc1OEJUcUlqY2RaM0ZPalVmNFFMbzUxVGRfRUIySzhmZ3ItWU5JQi1OcGRYWUNOTjhsNDA4bFYxZzNQVE9ia1hSLVNnUk5ETGFhMi11VWdaNUN6QmhsMGF6SjlVUzREOF9QTVdDNjk2RjJnOFZTV2F3d3Zqc1k5OS1PTTNHYTBKcGRaTkJVNm9OaEppZzZkaV9EengwME14UG5IUTJiVk93elZMMGMycTRIZEhCOTExUHpJTm5NdUM5bWZZcDVlWG11bnRlODlHOGRVaEJIalBOQzVfSkZOYy1aME5RS0x4WGdSNjRnT2dqVVNFMDlTb3pBbjRncFdPNHJrcHdWRWloYW5nUzhJYjZ3aUUzSGFDcUdGdGZnUktnTWtGaGlaMU5NMVF4N0I4a2JaM1ZMdzAtQQ?oc=5",
-          "source": "RFI",
-          "published": "2026-12-10T21:33:51+08:00",
-          "summary": "普丁：加强军事部署加里宁格勒 防范飞地遭并吞 RFI 俄罗斯声称在乌克兰扎波罗热和顿涅茨克地区取得进展，并展开导弹和无人机袭击 美国之音 普京：俄军完全掌握着战略主动 进攻速度正在加快 央视网 普京说俄军完全掌握战略主动 新浪网 普京：俄罗斯将加强在加里宁格勒的军事部署 新华网",
-          "summary_zh": ""
-        },
-        {
-          "title": "世界最大直径高铁盾构机“领航号”贯通穿越长江隧道",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85M1BQNW1CR2pmd3dtalpzaG0tbGlWdi1Fc2NsS09hc3djb1otRTA5b1Jyc3ZIYWpTZHI4Q2dZZ2Q4azhXcjFIYzhRWHY5RUJ6QURBS2lLTVpZdDhLektHc0JTWFNhdUFyNm0xRHY1dw?oc=5",
-          "source": "人民网财经",
-          "published": "2026-12-10T15:06:00+08:00",
-          "summary": "世界最大直径高铁盾构机“领航号”贯通穿越长江隧道 人民网财经 “领航号”穿越长江成功“上岸” “硬核重器”挺起中国基建脊梁 央视网 2分钟下穿长江！成都⇋上海新高铁有重大进展！ ThePaper.cn 未来时速350公里高铁2分钟穿越长江不减速 中国网 沪渝蓉高铁崇太长江隧道全线贯通 中国日报网",
-          "summary_zh": ""
-        },
-        {
-          "title": "朱洁静：以有筋骨、有温度的作品走近观众、走向世界｜热议中国文联十二大",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LbGNiTE94c1habkhCQVNnNjdrTksxSFV6ZTdoa2R5WDJmdVVSNDhWOTlQREhLZzF1eDdEVTBiNHhOeFFxMXFYa2kzc2ZuYW5VcGc5VE9TUE1zZw?oc=5",
-          "source": "上观新闻",
-          "published": "2026-12-10T21:43:00+08:00",
-          "summary": "朱洁静：以有筋骨、有温度的作品走近观众、走向世界｜热议中国文联十二大 上观新闻 习近平总书记重要讲话为我国文艺事业繁荣发展指明方向- 中国日报网 China Daily 此行间·面对人工智能技术带来的新课题，总书记对文艺创作提出这些希望 光明网 吹响时代前进的号角，把艺术创造写在党和人民奋斗的壮阔征程上 凤凰网 人民日报评论员：适应新形势，更好担负职责和使命——论学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话 ThePaper.cn",
-          "summary_zh": ""
-        },
-        {
-          "title": "衢丽铁路全线唯一万吨转体连续梁成功转体",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CbkVZNGxuam4zcFlSTEdGdXBTdGFrYjQ2MlNMWVh6NTA4NW9SRVBhWDNlaDR0WVZnZ2IzUy1PTjdCQ3Q4YUxRbXlfbGthUm9JNFRpc3FHMlNMYVFpVlhyellQZXNzOXlhSlZDM241WXhXNzJtdnItdm5pN1RxTU0?oc=5",
-          "source": "新华网",
-          "published": "2026-12-10T16:35:49+08:00",
-          "summary": "衢丽铁路全线唯一万吨转体连续梁成功转体 新华网",
-          "summary_zh": ""
-        },
-        {
-          "title": "李鸿忠会见“2026中国中东欧政党对话”外方代表",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY29ocmdRQ3JCZk5MU3puenRiV1BXd2lYS0N5am5TN2t1dTgtRXN2SFA2SWRUM2Z6RFlKMVBxQy1qRUxwWHd6QmZoUXpDTnFyODljSzFwZ0JlYVVtMFdkeVRWN1FESUdSaVpjbUpnMlYyVEMtN29tWGdxSl9vUDlmMzFR?oc=5",
-          "source": "新华网",
-          "published": "2026-12-10T19:16:51+08:00",
-          "summary": "李鸿忠会见“2026中国中东欧政党对话”外方代表 新华网",
-          "summary_zh": ""
-        },
-        {
-          "title": "上海小洋山北作业区又一码头投产运营 每年新增通过能力150万标箱",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KOWJVZkVURTk1MHZjeVFPYjRTV2lWX0pHN3M0R0NvNm9EUDlJdkJGSFQzLVd4dmMzVk42RkxVSnBlb2QtTHdyV083WXJaVmc2RFVIWUxxdmYwVmdxX0ZzV3JLTXY1UndJ?oc=5",
-          "source": "中国新闻网",
-          "published": "2026-12-10T21:09:02+08:00",
-          "summary": "上海小洋山北作业区又一码头投产运营 每年新增通过能力150万标箱 中国新闻网 又一座智慧港口落地 小洋山北作业区西段-I码头正式投产运营 Sohu 罗泾港区集装箱码头二期投产 全港区年设计能力400万标准箱 观点网 “第三座自动化码头”启用，洋山港海事局用“安全前置”护航 上观新闻 上海港1700余米新集装箱岸线投产，含AI新技术试验田 上观新闻",
-          "summary_zh": ""
-        }
-      ],
-      "ai": [
         {
           "title": "New Graduate Class on Artificial Intelligence to Culminate in Students Offering Policy Recommendations to State Legislators",
           "title_zh": "新的人工智能研究生班最终将向州立法者提供政策建议",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMnpCLUVydGdBeFhabGktNGl2czJ2ZkFlTTl5eXpBQWZZbU51R2UxV2dPUl94Z2FRX2dxNm1aNFZxT0NucFJCVlNQQnFacFJkMVQ1VDdhS3hEYmZIaEhRT3dBY0JBcHE3OVNmRVhfMVBWWDN6WUJQZDFhbml5NUlpN053dGJvYUNBa0M3TFctb0RZRzZqZkhDUk5vV1hrdGt3Y2ltUGhFcjdmbEEzYklITEFtbmlIaVRHYXdpdS1pX1g3RWxmN05PT19mY28wX1VEWTBGcS1ScGVpV0hCQzhBd21ZM1ZsbVFxTFh2bQ?oc=5",
           "source": "UConn Today",
-          "published": "2026-12-10T21:41:15+08:00",
+          "published": "2026-12-10T21:51:54+08:00",
           "summary": "New Graduate Class on Artificial Intelligence to Culminate in Students Offering Policy Recommendations to State Legislators UConn Today",
           "summary_zh": ""
         },
         {
-          "title": "Study: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare",
-          "title_zh": "研究：人工智能可以将人们与急需的艾滋病毒医疗保健联系起来",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjZNT29CYnhURkdueEd2Z0hQc1UzeVI2WTZKR0cxNU1KU3ZtNUJ2bVFsbmlpSWJXUkZLd0NZVkszNXA1a1MxeGl2WHZjbVZnNjI3QVFRMmFYQlFCN284eTBOUlg0M0F5dXRGcm9jR0x1QjR3dXNycVJMbVJpcW9fUG80WDVDRm9KZ04tMzZOTHBFZ1lGT0dZUm9KTEdUeFVuMWMxU2dQTmc?oc=5",
-          "source": "Harvard University",
-          "published": "2026-12-10T21:59:01+08:00",
-          "summary": "Study: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare Harvard University",
+          "title": "FAU Launches AI+X Undergraduate Degrees, Bringing Artificial Intelligence Expertise to High-Demand Disciplines",
+          "title_zh": "FAU 推出 AI+X 本科学位，将人工智能专业知识引入高需求学科",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PXzRnY1NtUnhRS09ybDRKWFZuX0lNV2VCNmV3N1VpVlFyZnRVRzBsUFRZRVBJZ1ppY3Bnc1FlTW0zWnQzWEp5Q0JneEl1M3hXX0Nv?oc=5",
+          "source": "Florida Atlantic University",
+          "published": "2026-12-11T01:16:47+08:00",
+          "summary": "FAU Launches AI+X Undergraduate Degrees, Bringing Artificial Intelligence Expertise to High-Demand Disciplines Florida Atlantic University",
+          "summary_zh": ""
+        },
+        {
+          "title": "Artificial Intelligence In Fintech: US Legal And Regulatory Perspectives",
+          "title_zh": "金融科技中的人工智能：美国法律和监管视角",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVnYyb3paeDNlcjF2ZDkzdFRrZjV0clNrRU1ZelAyMm5EZ3RrUUp6amhhYTczZTRxMzhoMG1pMnlxYkFHNmw1VHAwLUZpc1JDWFlyT0R1Wk80Zmk2c3FSaTlUNlQ0YXVuUjRyNkhTTGdOeEN5WVhUbDNES2JUVkF2cnNJVURaSEk?oc=5",
+          "source": "JD Supra",
+          "published": "2026-12-11T05:08:47+08:00",
+          "summary": "Artificial Intelligence In Fintech: US Legal And Regulatory Perspectives JD Supra",
           "summary_zh": ""
         },
         {
@@ -497,69 +243,43 @@
           "summary_zh": ""
         },
         {
-          "title": "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy.",
-          "title_zh": "预测：美联储最新加息对人工智能（AI）股票的影响将是巨大的。这是我要买的。",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPY2ktbjRWMDFENWwwai1ORFBIWkZ6MzB0bmY3enh3bVJ3NlFSSUpFTW5naHZJV1R5S1hISkVielg4OHlrUEJZdWVtbGw3LUdVZ01sTnVBc1Q5eEtzWVU0RzBNN3c4SnhkM2JWcXJRcHlKNElpcG0yWHI2ck9vcHBPbXd0bGdKemJMTlR4X2dxRXFQUi1TVVhUTk1qVkNwMk42dkZ5bGRVYlg5TUpDT3NEWFFKenpNMTNjZmN1XzlKcEFiQVNUUXVlQ0M2d2FYUlRDNFJ6RU5mYzVJWEsxVU5LM3hXbTdhSHlKSmc?oc=5",
-          "source": "The Motley Fool",
-          "published": "2026-12-10T21:02:01+08:00",
-          "summary": "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy. The Motley Fool",
+          "title": "Ad Law Reading Room: \"The Constitution of Artificial Intelligence,\" by Ramakrishnan and West",
+          "title_zh": "广告法阅览室：《人工智能的宪法》，作者：Ramakrishnan 和 West",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQzFwTlF1V0F1WC1ySGVUbkZkMkRZYjN3Um1DeHlIbTRuYkUxQzJINTg3eWxPd292RlUySmhMbERNWkVNR3RjaWw2b2NhN0oyOVNaakxJOTQxM19URmRWZ1BxU0JSMmtDZ1MybmNXUkF4OW93Sl9STEJWZ1g2QW4zRkxmZC04bGwxdjd1X2I2X1p0UnZXTmNrRXJwZ21KU2x5QkpXaWNhRFJYRXQ1MWZXVElKRVZLZ3Rq?oc=5",
+          "source": "Yale Journal on Regulation",
+          "published": "2026-12-11T02:13:01+08:00",
+          "summary": "Ad Law Reading Room: \"The Constitution of Artificial Intelligence,\" by Ramakrishnan and West Yale Journal on Regulation",
           "summary_zh": ""
         },
         {
-          "title": "Rules for Artificial Intelligence-Assisted Police Reports Go Before Oversight Commission Thursday Pasadena police officers who use artificial intelligence to help write reports would have to label each such report as AI-assisted and sign it as their own statement under a draft department policy the Community Police Oversight Commission is scheduled to review Thursday, Dec. 10. ---> https://pasadenanow.com/main/pasadena-police-draft-rules-for-artificial-intelligence-assisted-reports-go-to-oversight-commission-thursday",
-          "title_zh": "人工智能辅助警察报告的规则周四提交监督委员会使用人工智能帮助撰写报告的帕萨迪纳警察必须将每份此类报告标记为人工智能辅助，并根据社区警察监督委员会定于 12 月 10 日星期四审查的部门政策草案将其签署为自己的声明。 ---> https://pasadenanow.com/main/pasadena-police-draft-rules-for-artificial-intelligence-assistance-reports-go-to-oversight-commission-thursday",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY1BlMExJMHdGMFpqckZ1enNxcW5ERS1GUEd2WTJpMEhpTm9uZ2RwWEIteW4yWFVmUG85dUo2LUliWndZdXZMRjZBRVhpYmtGdzBBRmVEVS00czZKYzg2aFRNQ2tZdUs1dTN3enNlZkdoQ0hKUERLQnhYZ1ZBdDNST3NjdWdHeC1oTFpYcXpjUkNPY3JFc05ZWmZXRC1QOGJmY29KeWlMTGpTak42RHJyZFhkem0zRU9UYkxwRlNMLVhuOFpqd2JkU09fTVFMTklPOTNEZUFhbkVEejA?oc=5",
-          "source": "Facebook",
-          "published": "2026-12-10T23:45:16+08:00",
-          "summary": "Rules for Artificial Intelligence-Assisted Police Reports Go Before Oversight Commission Thursday Pasadena police officers who use artificial intelligence to help write reports would have to label each such report as AI-assisted and sign it as their own statement under a...",
+          "title": "Spanberger, state lawmakers roll out artificial intelligence agenda",
+          "title_zh": "斯潘伯格与州立法者推出人工智能议程",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdG9rVTQ4TTJISHdOWm5VcEpKMXFXdVR5QlRvSFlYX1B0UHh6OE90X3l6NFlFcWNGS1pMbXV4QTJvc0h1ZkU2YWJnOWpuSVJHcmhCWURadXpBQzNXcnd3bUF6QkM2azlwR1dqSmhJWjNnejhzSUJhUTB2bTNGdUotWGZNSmw5UHl5N2JZYnkzdk9UOFBmVHJseEQ5WnZsMkdNZUdRSk9xY052NHVyaGJSZUtHQQ?oc=5",
+          "source": "WVTF",
+          "published": "2026-12-11T05:50:00+08:00",
+          "summary": "Spanberger, state lawmakers roll out artificial intelligence agenda WVTF",
           "summary_zh": ""
         },
         {
-          "title": "Using Artificial Intelligence in the Practice of Law",
-          "title_zh": "在法律实践中使用人工智能",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZmRJOGxUN0RJREF0dmRvMzJ6MDYzd0VLMmpoZVd6ZkF4aUxMcW1RN3ZJM2pweFlFOTE0YXFpVk1KSm5WRER5akpQbFpCV1Y3cjdONVJzZ2VnWGNoNWdBYm42VV92RVNnLVBUZFFIeVhITENUaWlXUnRHLWJrM3FkaTFjanMtV0FScjkyS1BOZmhxX3NGZ2diQ1pUZUlBcTBGNmpqdXNBRjlpQQ?oc=5",
-          "source": "Law.com",
-          "published": "2026-12-10T22:02:00+08:00",
-          "summary": "Using Artificial Intelligence in the Practice of Law Law.com",
+          "title": "Virginia Gov. Abigail Spanberger announces plan to regulate artificial intelligence",
+          "title_zh": "弗吉尼亚州州长阿比盖尔·斯潘伯格宣布监管人工智能的计划",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbFd1TGlEeGRNRHhhZ1VJN0hSMjlfUDl4emZzWm5qM2liZnh2TFdTM3k0ZS0yd1I5c0F6aTJBMk1YS1FOUjVFRUN2SUppb1Z3SlBSYm5nTDFhVVdjbmd3aEJWSXNQUU1hUEJ2STliYWFvaGJDdHZTUEdST2tydThCTHUzRlFfa0hnTndZNC0zTm11NHZGVzVBdWRZZHdXRE04ZXZpWDZiOUZ5eGtDNmRSa1NSNHVoU0xVUmd5UEFHQTBJZHN6akd5eEItdzkxTzBvZWg5SzJVUDhzc2xYQjlnV3pweGJnM0RGUVZSdXFiQ29hU1NMWkRJ?oc=5",
+          "source": "WUSA9",
+          "published": "2026-12-11T05:42:00+08:00",
+          "summary": "Virginia Gov. Abigail Spanberger announces plan to regulate artificial intelligence WUSA9",
           "summary_zh": ""
         },
         {
-          "title": "Five Key Points for Using Artificial Intelligence on Dairy Farms",
-          "title_zh": "奶牛场运用人工智能的五个要点",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcnFMOVFaa3lFeHUzMDFPYk1RUHM5S3kzR1NhUWFQa2FKakNRXzk1S3czUDg2YVFMM2RqT254YzR4eGRRQmFLajh0Tm81NnRkMDN0LW9Ec19NUE4yUmZLcklYb1ROTjRGNlNQbjFMeGw3bXZvWWxXOUI3YkpZWFoyQ3BRVGpnVUpsVkxMMXR2V1h5RHMtaVh1QTcxeF8?oc=5",
-          "source": "Morning Ag Clips",
-          "published": "2026-12-10T22:41:57+08:00",
-          "summary": "Five Key Points for Using Artificial Intelligence on Dairy Farms Morning Ag Clips",
-          "summary_zh": ""
-        },
-        {
-          "title": "AI-powered shopping could change how businesses win and keep customers",
-          "title_zh": "人工智能驱动的购物可以改变企业赢得和留住客户的方式",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLWpNM3NUUEpSNlY5NHJFT3FBSUtuTmpMbndKcHI2clZleDFRbmpDOTE3RmFsR1hLbUFLSHdsMkFxbVoxdUE2bG0ydnNxSC1wY01POGxpVmZ1b2dBVi16WHE1d0tLblktY0pqQkd0R2Z2OHAzT2xaMGFZTWYzWHhsbWhwZFpxSEZya1VzOGdJQXhrdjBtaHd2eDdqbkY0SWF4bF9zTGVZNHBqenN6MTN2Qzh3?oc=5",
-          "source": "Texas A&M Stories",
-          "published": "2026-12-10T23:44:54+08:00",
-          "summary": "AI-powered shopping could change how businesses win and keep customers Texas A&M Stories",
-          "summary_zh": ""
-        },
-        {
-          "title": "Tech Bytes: Artificial Intelligence Committee in the works in United States Legislature",
-          "title_zh": "技术字节：美国立法机构正在筹备人工智能委员会",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYlJZYklQTlZwWUJQV1o5T2NpVkVpT3owbkFOdVFqNlpWRmE1bmNLMnFKam4xTm50elV5TWFEQ1R4Q0plRGtNaW50alVvMlVZalRjRjNJVnd6a2NSTTJvbkd1Rk1tTkkwUUpVYlNPeW5uczNaY3c1bzJ1T1AySy0yTFdmTHRDYmRVZ3A1cUJRakhMbG10MW9reUhFcjl1ZHNEcVd6Ny1HMzEya2gtbnczNHZqNFh1bHd0dnUtejJ6RE5aeUlTNXRKU0Z1SQ?oc=5",
-          "source": "WDIO News",
-          "published": "2026-12-10T21:04:17+08:00",
-          "summary": "Tech Bytes: Artificial Intelligence Committee in the works in United States Legislature WDIO News",
-          "summary_zh": ""
-        },
-        {
-          "title": "Can Artificial Intelligence be Governed Globally?",
-          "title_zh": "人工智能可以在全球范围内进行治理吗？",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSTk5eUlQS2J6bHBVdDlDTXhJLXNzTjJFRGsybU5WQWtSTjBKNm1OVV9xenlzbjN0OXlwNUkwQkw4V2Z1eFVJM2lFZzJZUVdYREJPc0NaMzhpanB5aHJGbmluQU8yZlRUU2NiOEdGWVZpNE9Dbmg2M2I4MnVYSXFsNFhVaTd5NHJqNFVZX2JoWWE?oc=5",
-          "source": "Next Century Foundation",
-          "published": "2026-12-10T23:24:21+08:00",
-          "summary": "Can Artificial Intelligence be Governed Globally? Next Century Foundation",
+          "title": "Study: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare",
+          "title_zh": "研究：人工智能可以将人们与急需的艾滋病毒医疗保健联系起来",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjZNT29CYnhURkdueEd2Z0hQc1UzeVI2WTZKR0cxNU1KU3ZtNUJ2bVFsbmlpSWJXUkZLd0NZVkszNXA1a1MxeGl2WHZjbVZnNjI3QVFRMmFYQlFCN284eTBOUlg0M0F5dXRGcm9jR0x1QjR3dXNycVJMbVJpcW9fUG80WDVDRm9KZ04tMzZOTHBFZ1lGT0dZUm9KTEdUeFVuMWMxU2dQTmc?oc=5",
+          "source": "Harvard University",
+          "published": "2026-12-10T20:00:00+08:00",
+          "summary": "Study: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare Harvard University",
           "summary_zh": ""
         }
       ]
     }
-  }
+  },
+  "evening": null
 }
