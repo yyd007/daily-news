@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "morning": {
-    "generated_at": "2026-12-11T12:18:09.301009+08:00",
+    "generated_at": "2026-12-11T12:41:54.620915+08:00",
     "sections": {
       "worldwide": [
         {
@@ -10,7 +10,7 @@
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrVGR5Zmw0Q3dqXzBHdU4zWXl0THBwSVA0Wk5HTWljSEJ3T2hvaTZ1a3ZxZ29jMzdFcXBMT1h6RjNUdXRRVmwtY1BWTDU5RU1Vc29aSEtKSjQwb29iLWxWaXVUVDNCR3dUcmFVZFkzS2w2N09CZklOejN3?oc=5",
           "source": "Axios",
           "published": "2026-12-11T09:38:23+08:00",
-          "summary": "Trump invites Eisenkot to White House, he tells Axios Axios Opinion | Israel’s ‘Evil Government’ Is Gone The New York Times Netanyahu May Face October 7 Reckoning as Eisenkot Lines up State Probe U.S. News & World Report Israel's new leader offers Trump openings on Gaza, Iran...",
+          "summary": "Trump invites Eisenkot to White House, he tells Axios Axios Opinion | Israel’s ‘Evil Government’ Is Gone The New York Times Who Is Gadi Eisenkot? Meet the Man Who Unseated Israel’s Longest-Serving Leader WSJ Analysis • Don't underestimate Gadi Eisenkot – or the price he's...",
           "summary_zh": ""
         },
         {
@@ -27,17 +27,8 @@
           "title_zh": "加拿大将建立外国间谍机构以收集贸易和外交情报",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0dYUXk5cC1tWHhJSGpyLVBTM3lXSzhCWHJZQmEzMGNDUzZ2LUdRY3hSVmZ3WnczT2ptcDZ5Z2xFNDJNUmg3U05qaklMOFlPcFhpTGRvN0RuYlNWN1E4QmN1RzhHckdlOVR2MlF5RE01ZGc1dW9jOHZOaW5nWjR6Smx4MU1Ya3N5V3lxV1JJU0Q2RENBckhVcU5ENHp3NHQwS0E?oc=5",
           "source": "AP News",
-          "published": "2026-12-11T00:19:36+08:00",
+          "published": "2026-12-11T03:28:00+08:00",
           "summary": "Canada will create foreign spy service to gather intelligence on trade and diplomacy AP News See more headlines & perspectives on Google News",
-          "summary_zh": ""
-        },
-        {
-          "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
-          "title_zh": "来自内罗毕市场的问候，西方废弃的衣服在这里开始了第二次生命",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVpDaWVscG5HT3hXSDFmYmRJZWhGcGx3WkZ6YVdUYjRoWUtQYzRaeFQ5Y2QtaTV1ZXpFM25yMVV5eXJDRDVhM3JZOFFUeUdGNE4tNHE1YXJYMkxfakVCcjdUVl9iWjI2SFhRc1RyNmJYam9Pc3VUUWZuTEJmUGs2eUJDSnozS1prbVAwYnpuOGVRN1loQVE?oc=5",
-          "source": "NPR",
-          "published": "2026-12-10T22:58:59+08:00",
-          "summary": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life NPR See more headlines & perspectives on Google News",
           "summary_zh": ""
         },
         {
@@ -46,7 +37,16 @@
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQci1sZ3BYbU0zMmNTMlRfZUVvREJpeU1MblhwYjU4N2hhY0ZmaGU3UUhIR3VLa0VraDY0ZE1zekpHenNRTlozT09tSlZyQlhHVnVpQUdPSUFza1l2SEQ4LWJOR0pTdm9YODRFTzk1UHJybFV1UDNDSGF3bkNqMktQdjRfWWl0SElUeDZnVFFWbkJZSzJlZjVPcUprY2M4YVdSMndzTlFaaHFqY29iMEhFU3NEc1g2b2pMaTd3el9VTEo2SDdxMjg0dGVxa2o2QQ?oc=5",
           "source": "Reuters",
           "published": "2026-12-11T02:32:02+08:00",
-          "summary": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions Reuters Opinion | She spread antisemitic myths. Now she’s receiving a Nobel Prize. The Washington Post Nobel Peace Prize winner Pillay condemns US and Russian attacks on the...",
+          "summary": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions Reuters Opinion | She spread antisemitic myths. Now she’s receiving a Nobel Prize. The Washington Post Nobel Peace Prize winner Navi Pillay condemns U.S. and Russian attacks on...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
+          "title_zh": "来自内罗毕市场的问候，西方人不想要的衣服在这里开始了第二次生命",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVpDaWVscG5HT3hXSDFmYmRJZWhGcGx3WkZ6YVdUYjRoWUtQYzRaeFQ5Y2QtaTV1ZXpFM25yMVV5eXJDRDVhM3JZOFFUeUdGNE4tNHE1YXJYMkxfakVCcjdUVl9iWjI2SFhRc1RyNmJYam9Pc3VUUWZuTEJmUGs2eUJDSnozS1prbVAwYnpuOGVRN1loQVE?oc=5",
+          "source": "NPR",
+          "published": "2026-12-10T22:58:59+08:00",
+          "summary": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life NPR See more headlines & perspectives on Google News",
           "summary_zh": ""
         },
         {
@@ -55,7 +55,7 @@
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPam8xaGtCbWM3VjhHekpCdjJQdTNhNDVFRlhkbkc4UTlwNEYwa1diMXRrcTU1ZllFdmtmWHNPZ1FyeEg2eFVkVlVHWU1tODRqREg5dHdjQnBxLXkyTjhQd1N1eXpOYmVmZ3dXRTdadUlhazBfRXhRdndZYzhOODZpb09URlB2dEczbGlacHJWdlFuU1dPUkdwdkJZSjJNRUE2ekxr?oc=5",
           "source": "Euronews.com",
           "published": "2026-12-10T23:38:06+08:00",
-          "summary": "Brussels stunned as 'toxic Spanish politics' derails EU budget talks Euronews.com Italy's Meloni pours cold water on chances of December deal on EU budget Reuters The EU’s year of chaos arrives a month early POLITICO.eu E.U. abruptly delays decision on budget and Ukraine...",
+          "summary": "Brussels stunned as 'toxic Spanish politics' derails EU budget talks Euronews.com Italy's Meloni pours cold water on chances of December deal on EU budget Reuters E.U. abruptly delays decision on budget and Ukraine funding The Washington Post The EU’s year of chaos arrives a...",
           "summary_zh": ""
         },
         {
@@ -64,16 +64,16 @@
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNdTdnLUc4NUZzQUZQbzBmcVRwV1BCXzJVd0VRdXhjZldOclBVcE1DNHBlSWMwMWtNX19RdlUyRV9UaEJ5UEdULWFhR0JlTDkwa0k4aGhLOWdmN3d2?oc=5",
           "source": "The Jerusalem Post",
           "published": "2026-12-10T00:01:10+08:00",
-          "summary": "Major Sunni Hezbollah ally says Christians will pay as Lebanese riots intensify The Jerusalem Post Lebanon protest updates: Salam says gov’t won’t ‘retreat under pressure’ Al Jazeera Lebanon stands up to Hezbollah — and lifts Trump’s Middle East dream New York Post Hizbullah...",
+          "summary": "Major Sunni Hezbollah ally says Christians will pay as Lebanese riots intensify The Jerusalem Post Lebanon protest updates: Salam says gov’t won’t ‘retreat under pressure’ Al Jazeera Hizbullah is refusing to give up its arms The Economist Protests in Lebanon Block Roads as...",
           "summary_zh": ""
         },
         {
-          "title": "‘More Bismarck, less Hitler’: How AfD plans to govern in Saxony-Anhalt",
-          "title_zh": "“更多俾斯麦，更少希特勒”：德国选择党计划如何在萨克森-安哈特州执政",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWJTdFNlYlZYcW95TmhyTTEzSHhXMUdZSWVFVk9lMlowdFhGZ0Q3QmdlSFVIN3F6U1FYLTVSZ1VCMUhBSGR4aE8xYmZfMU5JY0F1a2lJZ3BTb2F5Rm1FNl83RWRsSXhfSTdPZ0JCM0IyNTJZZG14RHE3dklFVEhPeUNnQjk?oc=5",
-          "source": "Financial Times",
-          "published": "2026-12-09T13:27:43+08:00",
-          "summary": "‘More Bismarck, less Hitler’: How AfD plans to govern in Saxony-Anhalt Financial Times Germany: AfD government in Saxony-Anhalt moves to cancel regional public broadcaster contract DW.com The Far Right AfD’s Win in Germany Rattles Europe The New York Times Politics The...",
+          "title": "Germany’s Political Crisis Is Becoming a Problem for Ukraine",
+          "title_zh": "德国的政治危机正在成为乌克兰的问题",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5US1RhVENYQ2U4bzFlVW43WF9WSXhWNnJqeWlHMXFuZjVFOFNDb0JPcFlLOV9PUnFGMVUta0x4TTlaRVNqWTdoZzliRQ?oc=5",
+          "source": "Kyiv Post",
+          "published": "2026-12-10T00:36:36+08:00",
+          "summary": "Germany’s Political Crisis Is Becoming a Problem for Ukraine Kyiv Post Germany: AfD government in Saxony-Anhalt moves to cancel regional public broadcaster contract DW.com The Far Right AfD’s Win in Germany Rattles Europe The New York Times Politics The Economist Downbeat...",
           "summary_zh": ""
         },
         {
@@ -106,12 +106,12 @@
           "summary_zh": ""
         },
         {
-          "title": "珠海航展迎来高光时刻，俄乌军官进场，美军将领钻了运-20B货舱",
+          "title": "数十家企业“组团出征”中国航展 江苏无锡进击空天产业赛道",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE82NVAyNmV4R2MtTkFURkFjUUw3d1BBNGV4c3lUWk1FaWFkU09PUFFsRU9lVnF6d3VMNkZzLU1jNXdkQlVZSFdac3JhYw?oc=5",
-          "source": "凤凰网",
-          "published": "2026-12-11T06:52:02+08:00",
-          "summary": "珠海航展迎来高光时刻，俄乌军官进场，美军将领钻了运-20B货舱 凤凰网 中国航展：蓝天下的和平宣言 军事频道 两岸圆桌派｜中式军工美学崛起，我们的飞机越来越好看 观察者网 保障中国航展的“幕后英雄” 光明网 6300小时护航蓝天盛会 斗门150名“红马甲”完成中国航展志愿服务 凤凰网",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YakNvQkFpMTRYbFZfV2E1ZU9QUTVPNTZ1bnBjV09FZG0xV3hvX21wdVNkTWRlcEdmLXQ2dHhkd0RoMTZKczFJNThnQnhlLXpfZ0RoOS12d2NxOVFNQW5OSFdEMnowdw?oc=5",
+          "source": "东方财富网",
+          "published": "2026-12-11T11:09:07+08:00",
+          "summary": "数十家企业“组团出征”中国航展 江苏无锡进击空天产业赛道 东方财富网 中国航展：蓝天下的和平宣言 军事频道 视频丨空军军乐团航展演奏刷屏网络，指挥：没想到这么多老百姓跟我们高唱 ThePaper.cn 两岸圆桌派｜中式军工美学崛起，我们的飞机越来越好看 观察者网 保障中国航展的“幕后英雄” 光明网",
           "summary_zh": ""
         },
         {
@@ -120,16 +120,25 @@
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YMDEtb1J2WjdOM0VNdk41Y2VkNUt2VDE5WFVoc2I2TTRqVHVuM01Vb1h3YzIwd2pmLXNjVV96UmVBQ3pkVE5hQl9qN1hyaGdKbXNnODUyaW91MHNmei1TelRNbDR3d05obzNzOHZ1UnhBY2lQU2hUaTctbmc?oc=5",
           "source": "求是",
           "published": "2026-12-11T09:59:39+08:00",
-          "summary": "为铸就中华文化新辉煌作出更大贡献 求是 更好担负职责使命，不断开创文艺事业繁荣发展新局面 人民日报 拾光纪·讲品位、讲格调、讲责任，总书记希望文艺工作者做这样的人- 中国日报网 China Daily 解放军报：奋力开创军事文艺事业繁荣发展新局面 ThePaper.cn 时政新闻眼丨寄语新时代文艺工作者，总书记的话饱含这些深意 新浪新闻_手机新浪网",
+          "summary": "为铸就中华文化新辉煌作出更大贡献 求是 解放军报：奋力开创军事文艺事业繁荣发展新局面 ThePaper.cn 拾光纪·讲品位、讲格调、讲责任，总书记希望文艺工作者做这样的人 新浪新闻_手机新浪网 更好担负职责使命，不断开创文艺事业繁荣发展新局面 人民日报 时政新闻眼丨寄语新时代文艺工作者，总书记的话饱含这些深意 光明网",
           "summary_zh": ""
         },
         {
-          "title": "加入世贸组织25年来 中国经济总量增长11倍多",
+          "title": "世界最大直径高铁盾构机“领航号”贯通穿越长江隧道",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM2djbzV2SVRVR2JlM0tLUE5PdktWS1JaVVlrX0hPSHNDc2ctd3JnXzlsMHh3MnlaUG9LTjN1VElMUnNVRFZ3ZWNoZmN3NnFXQkJPZEhMbGVEbFpnWlRqUXlMeGtnaHotMzE2a1prZnNYVHdDalZ2bWpnb0hQM2dQSg?oc=5",
-          "source": "经济参考报",
-          "published": "2026-12-11T08:53:24+08:00",
-          "summary": "加入世贸组织25年来 中国经济总量增长11倍多 经济参考报 中国入世25年 经济总量增长逾11倍 新浪财经_金融信息服务商 新华时评丨加入世贸组织25载，开放中国惠及世界 中国日报网 “这个问题一定会被提，我也一定得答”！李成钢回应中国贸易顺差 观察者网 从中国入世25年看全球经贸的“中国动能” 经济频道",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2aVlOVG5MbDZicTlIbEw4QzlzN0F2QlNWbWxXbEtzV0lrQTFiVmNPTkRXZDZHdVZsb1VLbndxd0dnV3lpYm9PWGJpYUV2SlJSTV9GS3ZYUThaR3NxR3VtbVhDeFJQckh5RFF6V2JaMi1ISm1L?oc=5",
+          "source": "中国经济网",
+          "published": "2026-12-11T07:14:00+08:00",
+          "summary": "世界最大直径高铁盾构机“领航号”贯通穿越长江隧道 中国经济网 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "特朗普批梁杰财案嫌犯：若获释，还会杀人",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tdjVUTmtyU1FkZUZxXy1mZ0NLNVRfVXNhQlZMSHpzcDB1S1VPZWo2NDlNRUpUYW9uX1dRVjU3YXhGSy0yZS1leGFMM1lZY3BXYkl1WnJKSkphMWJMUnhPZkZENWxfNDRSbkppYzRBUlFkdkU?oc=5",
+          "source": "观察者网",
+          "published": "2026-12-11T09:47:00+08:00",
+          "summary": "特朗普批梁杰财案嫌犯：若获释，还会杀人 观察者网 特朗普签行政令，关注未成年人暴力犯罪 凤凰网 特朗普5天内多次为梁杰财案发声！“这些人就是禽兽，根本不会改” ThePaper.cn 未成年人犯重罪应按成年人起诉，特朗普下令建立打击暴力犯罪国家协议 Jiemian.com 特朗普再表态：我们必须允许对少年暴徒和恶劣之人判处终身监禁 Sohu",
           "summary_zh": ""
         },
         {
@@ -139,15 +148,6 @@
           "source": "新华网",
           "published": "2026-12-11T09:47:37+08:00",
           "summary": "我国新增4个联合国旅游组织“最佳旅游乡村” 新华网 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
-          "title": "特朗普批梁杰财案嫌犯：若获释，还会杀人",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tdjVUTmtyU1FkZUZxXy1mZ0NLNVRfVXNhQlZMSHpzcDB1S1VPZWo2NDlNRUpUYW9uX1dRVjU3YXhGSy0yZS1leGFMM1lZY3BXYkl1WnJKSkphMWJMUnhPZkZENWxfNDRSbkppYzRBUlFkdkU?oc=5",
-          "source": "观察者网",
-          "published": "2026-12-11T09:47:00+08:00",
-          "summary": "特朗普批梁杰财案嫌犯：若获释，还会杀人 观察者网 特朗普签行政令，关注未成年人暴力犯罪 凤凰网 特朗普5天内多次为梁杰财案发声！“这些人就是禽兽，根本不会改” ThePaper.cn 特朗普再表态：我们必须允许对少年暴徒和恶劣之人判处终身监禁 Sohu 梁杰财遗体18日入殡；特朗普：约十四五名梁杰财亲属将赴美参加葬礼，怒斥犯罪者本性恶劣 每日经济新闻",
           "summary_zh": ""
         },
         {
@@ -169,21 +169,21 @@
           "summary_zh": ""
         },
         {
+          "title": "新华时评丨加入世贸组织25载，开放中国惠及世界",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9DNzktTXBpZ0FXV1gzSlVjNFpVby10N3pPU3F5UXNpQ3ZxTThsYmpCdkVvQWt2WGJnRUVhczJGM0xVMG1xaEprM080Wkc?oc=5",
+          "source": "凤凰网",
+          "published": "2026-12-11T09:59:11+08:00",
+          "summary": "新华时评丨加入世贸组织25载，开放中国惠及世界 凤凰网 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
           "title": "以系统观念持之以恒推进全面从严治党",
           "title_zh": "",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyeTV3YVhwcTZjNVJpVW1IWGdDUFkwaFdwenZYVGVhTENxYTJxZE4ta0ZoaUpoc0NqRDV6SVlpUmlHdEtLem1Pc3Rlb3FITy1hOXZ2VGhIcG9EQ3lleUVoRVV5LU0yMDFPSHo0aWx3?oc=5",
           "source": "人民网-理论",
           "published": "2026-12-11T08:40:00+08:00",
           "summary": "以系统观念持之以恒推进全面从严治党 人民网-理论 正风肃纪反腐有担当 护航顺义发展有保障 北京市人民政府门户网站 湖北利川纪检监察系统 学用结合推动全会精神落地生根 中华网 以高质量党建引领教育事业高质量发展（权威访谈·学习贯彻党的二十届五中全会精神） 人民日报 双塔区民营经济人士学习贯彻党的二十届五中全会精神 Sohu",
-          "summary_zh": ""
-        },
-        {
-          "title": "北京日报社区小板报 | “中餐”申遗成功，北京11个项目入选！",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QSGpBRS1iTFhFSDRTTmE5MzlOYWphSndOWkFJZmNtR2R1RkNfSV9qQk1lYl8waVdXXzBVYW9yeVlmanZlcVAzRFVRemt4X2dVaXhLem9Ra1pDUHFRckE?oc=5",
-          "source": "京报网",
-          "published": "2026-12-11T07:51:30+08:00",
-          "summary": "北京日报社区小板报 | “中餐”申遗成功，北京11个项目入选！ 京报网 塞纳河畔，知味中餐--国际 人民网 借申遗东风拓产业新局 Sohu 文明共声：百味无界 食以互鉴 中国日报网 “我爱中餐” 新浪财经",
           "summary_zh": ""
         }
       ],
@@ -216,6 +216,15 @@
           "summary_zh": ""
         },
         {
+          "title": "Artificial Intelligence In Fintech: US Legal And Regulatory Perspectives",
+          "title_zh": "金融科技中的人工智能：美国法律和监管视角",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVnYyb3paeDNlcjF2ZDkzdFRrZjV0clNrRU1ZelAyMm5EZ3RrUUp6amhhYTczZTRxMzhoMG1pMnlxYkFHNmw1VHAwLUZpc1JDWFlyT0R1Wk80Zmk2c3FSaTlUNlQ0YXVuUjRyNkhTTGdOeEN5WVhUbDNES2JUVkF2cnNJVURaSEk?oc=5",
+          "source": "JD Supra",
+          "published": "2026-12-11T05:08:47+08:00",
+          "summary": "Artificial Intelligence In Fintech: US Legal And Regulatory Perspectives JD Supra",
+          "summary_zh": ""
+        },
+        {
           "title": "FAU Launches AI+X Undergraduate Degrees, Bringing Artificial Intelligence Expertise to High-Demand Disciplines",
           "title_zh": "FAU 推出 AI+X 本科学位，将人工智能专业知识引入高需求学科",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PXzRnY1NtUnhRS09ybDRKWFZuX0lNV2VCNmV3N1VpVlFyZnRVRzBsUFRZRVBJZ1ppY3Bnc1FlTW0zWnQzWEp5Q0JneEl1M3hXX0Nv?oc=5",
@@ -225,12 +234,12 @@
           "summary_zh": ""
         },
         {
-          "title": "Artificial Intelligence In Fintech: US Legal And Regulatory Perspectives",
-          "title_zh": "金融科技中的人工智能：美国法律和监管视角",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVnYyb3paeDNlcjF2ZDkzdFRrZjV0clNrRU1ZelAyMm5EZ3RrUUp6amhhYTczZTRxMzhoMG1pMnlxYkFHNmw1VHAwLUZpc1JDWFlyT0R1Wk80Zmk2c3FSaTlUNlQ0YXVuUjRyNkhTTGdOeEN5WVhUbDNES2JUVkF2cnNJVURaSEk?oc=5",
-          "source": "JD Supra",
-          "published": "2026-12-11T05:08:47+08:00",
-          "summary": "Artificial Intelligence In Fintech: US Legal And Regulatory Perspectives JD Supra",
+          "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+          "title_zh": "Anthropic 表示，自上次评估以来，“灾难性”人工智能风险已经增加",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5",
+          "source": "Al Jazeera",
+          "published": "2026-12-11T12:19:19+08:00",
+          "summary": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment Al Jazeera",
           "summary_zh": ""
         },
         {
@@ -243,30 +252,21 @@
           "summary_zh": ""
         },
         {
-          "title": "Ad Law Reading Room: \"The Constitution of Artificial Intelligence,\" by Ramakrishnan and West",
-          "title_zh": "广告法阅览室：《人工智能的宪法》，作者：Ramakrishnan 和 West",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQzFwTlF1V0F1WC1ySGVUbkZkMkRZYjN3Um1DeHlIbTRuYkUxQzJINTg3eWxPd292RlUySmhMbERNWkVNR3RjaWw2b2NhN0oyOVNaakxJOTQxM19URmRWZ1BxU0JSMmtDZ1MybmNXUkF4OW93Sl9STEJWZ1g2QW4zRkxmZC04bGwxdjd1X2I2X1p0UnZXTmNrRXJwZ21KU2x5QkpXaWNhRFJYRXQ1MWZXVElKRVZLZ3Rq?oc=5",
-          "source": "Yale Journal on Regulation",
-          "published": "2026-12-11T02:13:01+08:00",
-          "summary": "Ad Law Reading Room: \"The Constitution of Artificial Intelligence,\" by Ramakrishnan and West Yale Journal on Regulation",
-          "summary_zh": ""
-        },
-        {
           "title": "Spanberger, state lawmakers roll out artificial intelligence agenda",
           "title_zh": "斯潘伯格与州立法者推出人工智能议程",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdG9rVTQ4TTJISHdOWm5VcEpKMXFXdVR5QlRvSFlYX1B0UHh6OE90X3l6NFlFcWNGS1pMbXV4QTJvc0h1ZkU2YWJnOWpuSVJHcmhCWURadXpBQzNXcnd3bUF6QkM2azlwR1dqSmhJWjNnejhzSUJhUTB2bTNGdUotWGZNSmw5UHl5N2JZYnkzdk9UOFBmVHJseEQ5WnZsMkdNZUdRSk9xY052NHVyaGJSZUtHQQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM1BOX1JfdWdzLUo5US1iTWtocFZuU1VXeVRlQmx6N09FWnBNWmpmM3N3c1Y1cmo0R3ljaEVGUkRVUEN6WWpmMFIxVG9sU0ZUVm9vaVlNcEhJRE1XS1daN2lCaHNzbGtJMW11WWlORTEwa0lzLXVaX3hHWjRrUTFaMVVXdHhIZi1WQjQzYmY2b3R1ODdjNUMyRDJfbWVta1EwWEM4b05n?oc=5",
           "source": "WVTF",
           "published": "2026-12-11T05:50:00+08:00",
           "summary": "Spanberger, state lawmakers roll out artificial intelligence agenda WVTF",
           "summary_zh": ""
         },
         {
-          "title": "Virginia Gov. Abigail Spanberger announces plan to regulate artificial intelligence",
-          "title_zh": "弗吉尼亚州州长阿比盖尔·斯潘伯格宣布监管人工智能的计划",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbFd1TGlEeGRNRHhhZ1VJN0hSMjlfUDl4emZzWm5qM2liZnh2TFdTM3k0ZS0yd1I5c0F6aTJBMk1YS1FOUjVFRUN2SUppb1Z3SlBSYm5nTDFhVVdjbmd3aEJWSXNQUU1hUEJ2STliYWFvaGJDdHZTUEdST2tydThCTHUzRlFfa0hnTndZNC0zTm11NHZGVzVBdWRZZHdXRE04ZXZpWDZiOUZ5eGtDNmRSa1NSNHVoU0xVUmd5UEFHQTBJZHN6akd5eEItdzkxTzBvZWg5SzJVUDhzc2xYQjlnV3pweGJnM0RGUVZSdXFiQ29hU1NMWkRJ?oc=5",
-          "source": "WUSA9",
-          "published": "2026-12-11T05:42:00+08:00",
-          "summary": "Virginia Gov. Abigail Spanberger announces plan to regulate artificial intelligence WUSA9",
+          "title": "Ad Law Reading Room: \"The Constitution of Artificial Intelligence,\" by Ramakrishnan and West",
+          "title_zh": "广告法阅览室：《人工智能的宪法》，作者：Ramakrishnan 和 West",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQzFwTlF1V0F1WC1ySGVUbkZkMkRZYjN3Um1DeHlIbTRuYkUxQzJINTg3eWxPd292RlUySmhMbERNWkVNR3RjaWw2b2NhN0oyOVNaakxJOTQxM19URmRWZ1BxU0JSMmtDZ1MybmNXUkF4OW93Sl9STEJWZ1g2QW4zRkxmZC04bGwxdjd1X2I2X1p0UnZXTmNrRXJwZ21KU2x5QkpXaWNhRFJYRXQ1MWZXVElKRVZLZ3Rq?oc=5",
+          "source": "Yale Journal on Regulation",
+          "published": "2026-12-11T02:13:01+08:00",
+          "summary": "Ad Law Reading Room: \"The Constitution of Artificial Intelligence,\" by Ramakrishnan and West Yale Journal on Regulation",
           "summary_zh": ""
         },
         {
