@@ -1,70 +1,52 @@
 {
   "date": "2026-12-16",
   "morning": {
-    "generated_at": "2026-12-16T04:50:58.207597+08:00",
+    "generated_at": "2026-12-16T12:59:21.070541+08:00",
     "sections": {
       "worldwide": [
         {
-          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-          "title_zh": "普京在G20视频讲话中表示，俄罗斯对与乌克兰实现和平持开放态度",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LUUd2dEY5Y2VTR3lLN0FZMW84LUl0SzVDY1VYVE1kZF9YZEFoQUdkVHdabWhEUmtIR2JCYzVPZGwzaFNDaUFiVC1ub0RCejZwZ1dKR3JCcjVmNVZBUGZqTkYyNVRjSHlHbVBjYmxEMA?oc=5",
-          "source": "NPR",
-          "published": "2026-12-15T18:16:20+08:00",
-          "summary": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine NPR G20 Summit Live Updates: Trump to Host Xi for Dinner; Russia Defends War Against Ukraine The New York Times Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20? Al Jazeera World...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Kushner and Witkoff repeatedly decline to say whether Russia illegally invaded Ukraine",
-          "title_zh": "库什纳和维特科夫一再拒绝透露俄罗斯是否非法入侵乌克兰",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNDNpNzk1WlZCS1V4WjVLS1M3LXZTaXpsSTNBMThWUW13QUNqaXNrVWZCRnRLQUlmMUk0NjZkLXA5YmhMUndjMkZpWlFpM0JvM2FndFdfcHNOSVl1Smx5S3dFejR0cUNwejR2LURELTZSLWh0QUZmMmtzYXM0aVZqR0ZuMA?oc=5",
-          "source": "CBS News",
-          "published": "2026-12-16T03:54:44+08:00",
-          "summary": "Kushner and Witkoff repeatedly decline to say whether Russia illegally invaded Ukraine CBS News Exclusive: Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine CNN Witkoff, Kushner demur when asked whether Russia illegally invaded Ukraine The Washington...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
-          "title_zh": "印度地雷爆炸后，救援人员竞相救援数十名被困地下的人",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFNNVlRJeS0td2lCd1UtLTZoSUQ1b3l1dTQzVEsyWmZOcXV5WVdWR1QtLUpicUFtR2pQOXlkaVZOMGh6bUVfZEppYXJadEpTVFJzN3F2bWl1OTlUcWhTeWtKZjZVNkFOeUZXa2VqRFNHSnRzMVZ6WFZpTlE2THpSdnZ0b3RZRE5qWk5JUEdjZGdicV95Qk9nSmRGRE5DZDdkUjNLZHlUQjJOVkE1RjZaNzFGN3MyU01Zbnc?oc=5",
-          "source": "NPR",
-          "published": "2026-12-15T21:58:16+08:00",
-          "summary": "Rescuers in India race to reach dozens trapped underground after mine blast NPR Bodies of four miners found from at least 50 trapped in Indian coal mine Reuters Teams race to rescue at least 50 trapped miners after India coalmine blast The Guardian Toxic gases and...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Ukraine and Russia swap 500 POWs each in first day of major exchange",
-          "title_zh": "乌克兰和俄罗斯在主要交换的第一天各交换了 500 名战俘",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-16T03:58:41+08:00",
-          "summary": "Ukraine and Russia swap 500 POWs each in first day of major exchange Reuters Russia and Ukraine begin the biggest prisoner swap of the war CNN Russia and Ukraine exchange more than 3,400 prisoners of war DW.com Russia and Ukraine to exchange record 3,400 prisoners over two...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
-          "title_zh": "内塔尼亚胡动员支持者反对以色列艾森科特新政府",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ0xNWERLYmwtYVNXbzdnWGlpX01mWUdJRE0wSjVINkQtYWhHRUU4VTdFZEU1NkRRX3ZXSk9sRFU4X1dSV0JTQVNxbWY0NXFKMldFSjk4UW1RVDZHQWVYQ25sSDk0S0VjMzc2eTlEVXpXbk5hbFRSazlBaXRJbnEzYnlidV9HbmFveS1iVGN2b0MzUEVTUUhTZU5RZ0otM05mT0Nn0gGoAUFVX3lxTE9saHlSdzdQS21kcVRWZmtYNVU4SF9kcXpJanpTSTJ3dlFyektKNk9SWVF5VWlFZWtDRGZmM094dmVSRFNxN01lS3F1T1ZzOGg3YXh5M19uODJXajE3ZWl1UWZXR1B0cy1xeExxYURxNV9xX2dVU2V5WFR0TGM5b1pMVW43cWpHeWNHdG9ZUmNHbUd0TElERjZSa1NLRTJCSnY2ZW12N2I4Sw?oc=5",
+          "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+          "title_zh": "普京上台，泽连斯基下台：俄罗斯的孤立状态会在 G20 上结束吗？",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVnU4Y2J6QlgyTGtULVBOMjFZUHZHNlJkanhUeHJrNWV1YjFfeE1ReTBzVFJlZU1GVVlDZU1GT3RvWkttMmdGYk40QlBCYTdTSWg0YUFNT1E5cjNISVgwaElTTlBQNXoxZFNzbkpCU0pkX3VkS3dad0p4ZF9tbUp4SW5hTWVGYW1kTGZQZmNJZEQ1Si1KVDZ0VGx3S0had3Nzd01Fbl9R0gGrAUFVX3lxTE1mV2ZJU2g3cmxfRUtWX2prcm1TcDZXdUJaXzJnNFRJZE8tQWVXNUVVaGtDakxHczVwZDBheDJfVUNJMk54djJwU2pMRkpYRUNFMDJHbFlZMUIxdTdlX2taWkhQWE9Sa1ZHQ2RtTnlWaXpJQ0pNekRHbEZDY0VmbjhRYXVLdTg0NDR0d2RhZ1BMOUFqaFZSRnpzOGdRYkFqNGlNcnJsSHBiMFZpMA?oc=5",
           "source": "Al Jazeera",
-          "published": "2026-12-15T19:06:34+08:00",
-          "summary": "Netanyahu mobilises supporters against Israel’s new Eisenkot government Al Jazeera How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister The New York Times Protest turns to riot in Tel Aviv and Netanyahu warns, 'We’re just getting started’ KOMO...",
+          "published": "2026-12-16T04:08:14+08:00",
+          "summary": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20? Al Jazeera Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post World in Brief:...",
           "summary_zh": ""
         },
         {
-          "title": "Spies Across Europe See Russia Wanting Chaos Without Wider War",
-          "title_zh": "欧洲各地的间谍发现俄罗斯希望在不发生更广泛战争的情况下制造混乱",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUxnV1lCeGFFbnZSV3JYd1h0OFlZY003X1RDelJkR0ROZ1FlbC03SnZNSmxsUnZGQncyRllQQUtNMWR5cnJCdVBhMklKT3haYTRiOGRLcjdDcjF4dnpHX2NWNHZ3RC1KVkx5YUh5ZDh1YkdlMzNtZ0YzeG1zN3l2Z0xaMkpxcE01d0dNZVFxcERZTTNnOUxKTU5ZYldjQ2R1b2c4eG1JbF9xT3gxOUlqdFVORQ?oc=5",
-          "source": "Bloomberg.com",
-          "published": "2026-12-15T15:15:00+08:00",
-          "summary": "Spies Across Europe See Russia Wanting Chaos Without Wider War Bloomberg.com Some UK defence capabilities will soon be at lowest point, military chief warns BBC UK prepares new war plan in event of Russian attack The Guardian ‘Highly likely’ Russia will intensify pressure on...",
+          "title": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
+          "title_zh": "加拿大、巴西、墨西哥在G20会谈后深化贸易关系",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-16T09:17:47+08:00",
+          "summary": "Canada, Brazil, Mexico to deepen trade ties after G20 talks Reuters Brazil, Canada, Mexico to Form Group to Counter Trump Influence Yahoo Finance Brazil, Canada and Mexico agree to deepen trade ties and fight organized crime AP News Greer says Brazil-Canada-Mexico pact will...",
           "summary_zh": ""
         },
         {
-          "title": "Brazil, Canada, Mexico to Form Group to Counter Trump Influence",
-          "title_zh": "巴西、加拿大、墨西哥将组成小组对抗特朗普影响力",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWXdSYkQyb19EZHFkSV9TU3VMNUkyN3FGX2JKMDRfZXRqMmVEMVpMcE9QVXZDR2RtTW1qczVpXzZFdmc1V2JOOGZpV0ZzaTNfeV9LWTNxeXhDM21tSWxXWXBaNEUzNDdQc3gwR200ZzhBTlkzcjcxMGE2SDRtRVhYYnlNeDdFaklFSjMwWEpyNkVCeTRGNllVeE9IMVc?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-15T21:14:27+08:00",
-          "summary": "Brazil, Canada, Mexico to Form Group to Counter Trump Influence Yahoo Finance World in Brief: Middle powers forge partnership at G20; Oracle’s cloud-computing push The Economist Carney joins Brazil and Mexico to take on Trump's trade aggression CBC Why is Lula meeting Xi,...",
+          "title": "Russia and Ukraine exchange more than 3,400 prisoners of war",
+          "title_zh": "俄罗斯和乌克兰交换3400多名战俘",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSzlzOVdrcmcyMExzNllpLWludlpvUXh5MUo3Szlkby1ncExFNmhaQUQ3VElpMFpqYk1ZY01GbnplVEVtSWJnY3QyUEhtSkhCZ3VDNjZ1ak01YW1lODMyVHFyZW1pYVhvdlJWYnpZdDkzM24zMkVYLVdpbFdiVHRRMjRUblJobEhwV1JYNW8zaw?oc=5",
+          "source": "DW.com",
+          "published": "2026-12-16T05:58:07+08:00",
+          "summary": "Russia and Ukraine exchange more than 3,400 prisoners of war DW.com Russia and Ukraine begin the biggest prisoner swap of the war CNN Russia and Ukraine begin largest prisoner exchange of the war BBC Russia and Ukraine to exchange record 3,400 prisoners over two days The...",
+          "summary_zh": ""
+        },
+        {
+          "title": "New Israeli foreign minister promises to crack down on settler violence",
+          "title_zh": "以色列新外长承诺打击定居者暴力",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMnFkZVJncVg3Z3U1QzVMMl9GWlZJS1Boa0FSUUQ0dDgtRkY3cXgyUUNBU1MwVjg5YkM5c1J6NXp2Qkd3djc3YUh0bERoUU8tWlQyLVk5RWpBbG9ELVFBbm9jNWFySVVWMkJQSkNwdmh6WDJweF9yQ0tRYW9VWTRMUXdZcl9YQi1mM1lqQ3VxMUpfc2FoTWZvX3l4Q2lHWFlqOW5qX0xDLS03RDA?oc=5",
+          "source": "The Guardian",
+          "published": "2026-12-15T20:59:00+08:00",
+          "summary": "New Israeli foreign minister promises to crack down on settler violence The Guardian Dec. 15: Visiting Ramallah, EU top diplomat warns delay in Palestinian election will impact future aid The Times of Israel Israel looks to reset EU relations, vows crackdown on settler...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion",
+          "title_zh": "印度煤矿爆炸后救援人员竞相救援被困井下的数十名工人",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWk1sZmpuLWdMV1BYZk5mTEhWX0Fla2Y1Rk5ySTF1TGdfaEtXQ2h0MmVqZmNoLURZcm9mQzllWmFEX1B5c3MxRnVpazUzU2VHSXc0QWktbERJVURTdDVIZ25KdGk5VHVaMFVPaXVUbnpnVnVHbFQ3QnRwSFFkWkx2dDh3S3U5bS1lbGQzT28yMDRyZTlzb1VyVDg2ZFA4NUJhTElZMWZn?oc=5",
+          "source": "AP News",
+          "published": "2026-12-15T20:08:00+08:00",
+          "summary": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion AP News Bodies of four miners found from at least 50 trapped in Indian coal mine Reuters Rescuers in India race to reach dozens trapped underground after mine blast NPR India’s...",
           "summary_zh": ""
         },
         {
@@ -73,117 +55,135 @@
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZjFlazNnS29FUkZFZ2dIMXI5SmNOOHBubkRvd3VSTlJZRXBHem1KUEdvQkkzdnNQeTBtSDNRcXNkWkZMN1dWaEJ6WEFYdjFMYlo3eGNzV0lCMDFfTXBGRlN2VDgyMnBydFJtN3RwQVN3MFhSU0gxVE1LSUVUZDA0ZVJUb1Foc3dmalBhYmdoZThxYUtGdGJQQ2hjYlpKSUMwNkdYMk1BWUJWVkhqWlRrRg?oc=5",
           "source": "The Guardian",
           "published": "2026-12-15T22:28:00+08:00",
-          "summary": "Nearly 300 killed in security operation against Haitian gangs in Carrefour The Guardian Opinion | In Haiti, the Gangs Are Finally on the Run The New York Times UN decries Haiti raids that killed nearly 300 people BBC UN rights chief decries death toll of nearly 300 in Haiti...",
+          "summary": "Nearly 300 killed in security operation against Haitian gangs in Carrefour The Guardian Opinion | In Haiti, the Gangs Are Finally on the Run The New York Times UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee AP News UN decries Haiti...",
           "summary_zh": ""
         },
         {
-          "title": "Sabotage or no, the explosion in Serbia is all about Russia",
-          "title_zh": "无论是否蓄意破坏，塞尔维亚爆炸事件都与俄罗斯有关",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbUYxalMwSHBZT1JXWm4xMU5TY0JZYWlhNXRkWl9fNVhOM0NLaHVvWURkeTZZYzktMURIMWMtMGhqWExwbVNkRUdPQ2E4T21vSHNtRnNqQ0d5Y0tZRU9Id3U4MWN1SXA2aXZoVEpGR3V4SG53QUo5Nkl5ZUxXWEpxSkZxWExPZjJPdUdpWEZkZi02WTVWSTFBXzJZUVlIbUo1LW4xbA?oc=5",
-          "source": "The Economist",
-          "published": "2026-12-15T07:00:36+08:00",
-          "summary": "Sabotage or no, the explosion in Serbia is all about Russia The Economist Deadly Serbian Factory Explosion Follows Storage of 480 Tons of Explosives Above Legal Limit UNITED24 Media Serbia Tightens Security at Arms Plants After Deadly Explosions WSJ Deliberate or accidental?...",
+          "title": "Far-right premier plans to deport migrants out of German state",
+          "title_zh": "极右翼总理计划将移民驱逐出德国各州",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ1U4alZ3T2dwblJkT1NqVXVzeVgtQmxCNWcyWWM0RDhjS1ZpNEU5b081Y3JiZFVUVnRlOFEyYTdRSWE4U3JrdnlSMGVad2xPblR1YzFka09idFdYTDh2TEpyNjF0NlhuRkN6RTd0OFF3eUdESlZZTVNpQ0ZCenB1RjBEVTE2SzBWUmlV?oc=5",
+          "source": "POLITICO.eu",
+          "published": "2026-12-16T00:22:11+08:00",
+          "summary": "Far-right premier plans to deport migrants out of German state POLITICO.eu New German far-right state premier unveils plans for 'remigration' office Reuters AfD premier plans office to organise 'remigration' from eastern German state BBC Germany's first far-right premier...",
           "summary_zh": ""
         },
         {
-          "title": "Saxony-Anhalt: AfD premier to establish 'remigration office'",
-          "title_zh": "萨克森-安哈特州：德国选择党总理将设立“移民办公室”",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeklHX3g1ejNyVDNIdWVJQVdnZTlvYzhDblk0Z1NsTXc4eDVMQ0ppUUVfWHZtekVEQXptRFkwT0RFWEllbm1HNVpfY0ZwaGJTd2FoYlQ1cGl3TDEwWFFaQTJZcDRsNVFvZ3c3enAzREtaQ3pKeENNU1hsa3pDTUFpX1lVUVRuYkVfdUs3bmRaVUhoc1RZbEdOZQ?oc=5",
-          "source": "DW.com",
-          "published": "2026-12-16T02:01:05+08:00",
-          "summary": "Saxony-Anhalt: AfD premier to establish 'remigration office' DW.com German far-right state leader vows to open office to oversee mass deportations The Guardian AfD premier plans office to organise 'remigration' from eastern German state BBC New German far-right leader pledges...",
+          "title": "Satellite images reveal scale of Serbia blast damage",
+          "title_zh": "卫星图像揭示了塞尔维亚爆炸损失的规模",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16MENERE82b2VoTGE2M1JMaDQyanlqRkVqUks1aFVQMWFfZm9MaXd1eUp5QW9VMFIxdng3cm85WUc5Q1Bnd3BCalRFTk0xU05JZFd1M3pLajA?oc=5",
+          "source": "BBC",
+          "published": "2026-12-15T02:07:22+08:00",
+          "summary": "Satellite images reveal scale of Serbia blast damage BBC Sabotage or no, the explosion in Serbia is all about Russia The Economist Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up The New York Times Serbian factory held explosives above permitted limit...",
+          "summary_zh": ""
+        },
+        {
+          "title": "EU Parliament agrees to water down combustion engine ban",
+          "title_zh": "欧盟议会同意淡化内燃机禁令",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV210YUpkbUVVMFdyWV9Qb3h0ZXJNWmFyYzU4QnlOLWpFSEVSOF95VEUzWHZ3czJLbGVzbVVJQWp5ZEVnVUhLQXhOeGl4aW5WTFgtYUhTNzdIV0RmN2plRUQ5cVVILVlFc2FmZGdkaWJWOVA2YlI5QzdhVFlxRnd3a0pCMElYM3BPSXdVNXAxSTBSQWc?oc=5",
+          "source": "POLITICO.eu",
+          "published": "2026-12-15T21:15:00+08:00",
+          "summary": "EU Parliament agrees to water down combustion engine ban POLITICO.eu European Parliament votes to weaken 2035 CO2 emissions target for cars, vans Automotive News MEPs vote to scrap EU's 2035 combustion-engine ban Euronews.com European Parliament backs weaker car CO2 rules,...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Japan’s defense chief opens probe into army officer’s death after suspected hazing",
+          "title_zh": "日本防卫厅长官对涉嫌欺凌的军官死亡展开调查",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS2JXbjVyNS1jeG5QakE0Qnd6R1Jwem1vc3RRVFdDZ2dJSGFZS0xWVEVaMXMwOW1fcWNxUnBjcWd6SEVwSzBHRmY5MzdVU0ZrTmt4UU42cG8zXzlTSFhBLUtsNHdWVlVTdlRWVkN5U0JKMkt2OTNXSF9uenN1V2NhbmFTTXI0enVRczktLWtLeThKWGJ0YmhVcmU1ZjhEN2dPY2syVFRneFMwVXgza2w4?oc=5",
+          "source": "AP News",
+          "published": "2026-12-15T01:34:00+08:00",
+          "summary": "Japan’s defense chief opens probe into army officer’s death after suspected hazing AP News Japan's defense chief opens probe into army officer's death after suspected hazing Yahoo Amid probe into GSDF officer’s death, communication ‘issues’ found, Koizumi says The Japan Times...",
           "summary_zh": ""
         }
       ],
       "china": [
         {
-          "title": "G20峰会结束首日议程：聚焦贸易、战争与和平、超级智能",
+          "title": "习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNlBNYUxrODNFQ19iMnM0VmUtR1ZrSHhpT3BjbW1EX3p3bE8wMjY3QXE5dkFyN0s2ZmlMNW9ZRU83MmVOUHQ1ai1rWDFtTzFxZEFYY3dmYl93eGNZRFNiV3A0Z2JXU2t2ckMwdnJpQ1I4WGotR1hnNG55XzltVmlOWnNHY9IBhgFBVV95cUxPVUpxZ3lyNnFCb21YTFdXTmFoUWdqeUJBLVdCWHpNNVdzbzZEZ0RSSmVrcjE1SE5TWG1uTmtyX3B4TFFRNGY2OUR6VklZV0FjX051eHYzd3dPczl3SmU3UTFVSUtLdTMyUldOdUc3dUpDWUNVRXpUU0hmTTVIX2dwOHBDaVBqQQ?oc=5",
-          "source": "美国之音",
-          "published": "2026-12-15T22:20:28+08:00",
-          "summary": "G20峰会结束首日议程：聚焦贸易、战争与和平、超级智能 美国之音 凝聚合作共识 推动互利共赢——习近平主席重要讲话为二十国集团促进全球增长指引方向 新华网 学习手记｜“各国共同发展才是真发展” 新浪新闻_手机新浪网 【学习小组】从深圳到迈阿密 光明网 全球媒体聚焦丨全球治理倡议为G20建立公平秩序提供基础框架- 中国日报网 China Daily",
-          "summary_zh": ""
-        },
-        {
-          "title": "俄乌在白俄罗斯启动迄今规模最大的换俘行动",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0aUdSZ2t5Q2VWYXRTWFZZVGNmLW5saE9jckJqbnB1eUdWZV9SNVRsMWhNclg1TkFoRkMzb3kzQXJTdWtyODZ3T3JBOEV4dnFzU20xNEU1bGkzbXNjNDQyNVJCOGVITWRQeFFOa1huUVlTMldxa1NEaVpqQldZaTQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13QlpTVGwzVzZCQ3d2Sm5YX05XSXBzNTNBSTRUT1Rpc1R1dWtTMVJ1RGVwNGh0OHUzZXFpNU9tNWJ0YnIyQjJiSnBSNXdRYklwanZ3Y3lSMEtfWDhJdDU5c0cxYWFEMVhMWVBjTjFqaHhpWFItd0JIVmxybWx0d2c?oc=5",
           "source": "新华网",
-          "published": "2026-12-16T00:00:55+08:00",
-          "summary": "俄乌在白俄罗斯启动迄今规模最大的换俘行动 新华网 俄罗斯与乌克兰将交换3404名战俘，为战争以来规模最大的一次交换 美国之音 白俄罗斯称俄乌计划15日至16日进行大规模战俘交换 央视网 俄乌启动冲突以来最大规模战俘交换，泽连斯基发文 凤凰网 新年前，一份来自家乡的温暖正送往俄乌战俘手中|亚娜·兰特拉托娃|俄罗斯|乌克兰|战俘|新年包裹_新浪新闻 手机新浪网",
+          "published": "2026-12-16T06:05:58+08:00",
+          "summary": "习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文） 新华网 习近平继续出席二十国集团领导人第二十一次峰会 北京市人民政府外事办公室 以创新赋能增长 以合作促进发展 人民日报 习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文） 财联社 金句海报丨习近平主席论述如何让创新造福全人类 新华网",
           "summary_zh": ""
         },
         {
-          "title": "北京今明两天小雪来“串门”，冷是真冷！气温持续偏低",
+          "title": "习近平出席美国总统特朗普举行的晚宴",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjVmNCSmlGdTFDQmsxSzhhOXMxMFBzaDQyVzlEN3Iyc1czNjd0TTNwZFJ6SVd0VjgxdVpuQ2xmYk5oRE0yOC1HWWVZaVNLekpKbGdlaS1IeUwwZ2FhTE5BUUxFbWU2NV94cXFWQ0pVX1E?oc=5",
-          "source": "中华网",
-          "published": "2026-12-16T00:15:24+08:00",
-          "summary": "北京今明两天小雪来“串门”，冷是真冷！气温持续偏低 中华网 今夜起北京迎新一轮弱降雪过程，后天大风来袭风寒明显 北京市人民政府门户网站 早安，-1℃的清晨，这位警察在风里等你平安上车|限行尾号|弱降雪|焦虑症_新浪新闻 手机新浪网 今夜至明天北京有弱降雪，近期气温较常年持续偏低 新京报 今晚到明天北京再迎降雪！河流湖泊未完全冰冻，市民切勿在冰面游玩 Sohu",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcUxYNFRDT0d5NHJmVnVQWFBub3FxN0VzbDMtMjVPRWNTT21UeE9makxZZUlGNXl4R2pCeVZobVkzTWMxQ2lDZHY0RWdidVV0TWpGX2diVHVhVnNHOGRKd0Fua1QxSTRIQ0xNdHhJZDk4LXFqYlBockRlMGhkeG0xV2wzcmdHV0lKRkdOZ25R?oc=5",
+          "source": "新华网",
+          "published": "2026-12-16T12:35:28+08:00",
+          "summary": "习近平出席美国总统特朗普举行的晚宴 新华网 特朗普与习近平今年第四度会晤，哪些关键议题攸关双方利益？ BBC 迈阿密特习会前瞻：美中或就涉台红线各自表态 美国之音 特朗普为习近平设私人晚宴 持续两个半小时后结束 联合早报 特朗普：不支持台湾地区领导人的想法和举动 Sohu",
           "summary_zh": ""
         },
         {
-          "title": "国家电投集团全力做好甘肃白银市会宁县5.8级地震抗震救灾电力保供工作",
+          "title": "甘肃省委书记实地察看灾情：确保受灾群众吃得热乎、住得温暖",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zZWRtcVpfT0RRSFRhU0c5TXhYYXlQRzJLbW5BdlJPWDZwMDNZOWRlcUJjR2pnTHI1NmxIajh0NHFwME1MWlNTNXhYSWRKTzBWR3hlVG9nVUVrVHBkOG9GY0tmTms2WGJwWjZpMEg3Qy0?oc=5",
-          "source": "中国能源新闻网",
-          "published": "2026-12-16T01:11:59+08:00",
-          "summary": "国家电投集团全力做好甘肃白银市会宁县5.8级地震抗震救灾电力保供工作 中国能源新闻网 暖心！首都高校为地震受灾学子开放帮扶通道 北京市人民政府门户网站 抢通冰雪中的生命线 新华网 视频丨甘肃会宁震区仍可能发生余震 冬季地震避险应对指南请收好 光明网 天天学习｜千万里，牵挂如一 央视网",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4NEYyY3ZhRVh5dWo1VkcwdFNxZkhROU5SZUtaTkVlbTJMNHZqd2tZZkUwbEktd3NOclBMa1JBN1BYbUtnNGJVbFdJdFM?oc=5",
+          "source": "凤凰网",
+          "published": "2026-12-15T19:18:04+08:00",
+          "summary": "甘肃省委书记实地察看灾情：确保受灾群众吃得热乎、住得温暖 凤凰网 抢通冰雪中的生命线 新华网 视频丨村民皮卡车成“摆渡车” 连夜配送救援物资 光明网 气象服务直达抗震救灾一线 中国日报网 “住到安置点，心里踏实多了”（在现场） 人民日报",
           "summary_zh": ""
         },
         {
-          "title": "湖南省岳阳市发布暴雪蓝色预警",
+          "title": "新规征求意见：3C认证的旧充电宝还能上飞机吗？教你自查",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OTVJsLTh4STBCb1EtelFFR3A5cWtWbkcxR0lIdUNLZ1VwYWpRNGxScDEwdXZ4a1VfVGd5TmtMQ2FES0pLTU52enV6NGtTc0NialVGRjE3VWZfUXpld1ptai04aHp1enRMelMxUkdLb0VNT1pacmxVR1JR?oc=5",
-          "source": "国家应急广播",
-          "published": "2026-12-16T00:31:00+08:00",
-          "summary": "湖南省岳阳市发布暴雪蓝色预警 国家应急广播 湖南多地有有大到暴雪，部分高速对所有车辆管制 ThePaper.cn 开福区公布21处“暗冰”风险点 冰冻天出行请盯紧这张避险清单 凤凰网 湖南省气象局将气象灾害（低温雨雪冰冻）四级应急响应提升为三级 手机新浪网 湖南低温雨雪冰冻最强时段来了！冻雨覆盖湖南大部，湘北有暴雪到大暴雪 Sohu",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0N1VPUkF2RElfc3QyMnhScGQyZVdFb1NGVng4OVUzTDEwcTIwRHhBUnJPZU9zb1NFaEZWSXF4eUR5UWRfb3EzOVdLQW9Qbm1LZjlHNHI1VEk?oc=5",
+          "source": "驱动之家",
+          "published": "2026-12-16T07:48:00+08:00",
+          "summary": "新规征求意见：3C认证的旧充电宝还能上飞机吗？教你自查 驱动之家 记者实探：新国标充电宝一家更比一家贵|中国民航|封面新闻|成本|价格|方浩 新浪财经 注意！坐飞机带充电宝将有新变化 ThePaper.cn 充电宝乘机新规征求意见 3C认证的旧充电宝还能上飞机吗？ 中国日报网 调查 | 一年半推出三项新规，记者探访机场、回收门店——被“拦下来”的充电宝去哪了 Sohu",
           "summary_zh": ""
         },
         {
-          "title": "日本民间人士到731部队罪证陈列馆献花悼念",
+          "title": "消费税改革影响多大？券商火速推出路演、电话会议，最新解读来了",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKUXcydk1zaWtCNVFUekxvcUpGenpPQzc5TlQ0Z0E4cjNiTWctZHpBeW51a1dkQ2tMaUQ5Sm4zUC1xVlFGbWpYMThIaTNkNWdmXzVFbGpRUE5hRFlWT2c?oc=5",
-          "source": "京报网",
-          "published": "2026-12-15T22:47:31+08:00",
-          "summary": "日本民间人士到731部队罪证陈列馆献花悼念 京报网 走进731部队旧址，日本老人泪洒展厅 新华网 视频丨日本民众集会 呼吁反省侵略历史 新浪财经 铭记历史，珍爱和平 中国日报网 韩国人为何在济州岛悼念南京大屠杀遇难者？或许要从一座机场说起…… 观察者网",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zR1lIN29QMXhEV0ZqTmpqdWVaTHA4Xy1hQ29UQ0M1U0pqQWFyWk1uREVhQ2ZuUUpLWFBURVhQZGJiWFZBX0tHaTE3YlIzVWR4V1JqSS1zWjhNTkkxWWFEX25rUjlsMGRJdldwM3lmU0lpYTVSYWhqdG8xSzA?oc=5",
+          "source": "央视网",
+          "published": "2026-12-16T10:54:00+08:00",
+          "summary": "消费税改革影响多大？券商火速推出路演、电话会议，最新解读来了 央视网 “重生产”→“促消费” 消费税改革到底改了啥？ 央视网 汽车和摩托车要涨价了吗？ 汽车之家 消费税征收环节调整释放消费潜能 中国网新闻中心 事关买车、买首饰 消费税新政落地带来哪些变化？ 中国日报网",
           "summary_zh": ""
         },
         {
-          "title": "双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”",
+          "title": "习近平会见巴西总统卢拉",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5azFBQkItY2ttMFhDdUZ2T2xWcmRTdmxQU0ViYm9JenZiYjU2UGZZWmJOVGVWMGpkRTFpWTR5cUV3WmxJbEQ3SkctSFAyVVJDSmhJQnc1UTRkMkFwbG5uVEt5Qlk1Zi1idzVV?oc=5",
-          "source": "联合早报",
-          "published": "2026-12-15T22:42:00+08:00",
-          "summary": "双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲” 联合早报 “双城论坛”：蒋万安连任后首次在台北举行 有哪些看点？ BBC 上海市副市长率团抵台参加双城论坛台湾统独两派人马叫阵– 普通话主页 Radio Free Asia 台北市政府欢迎晚宴上，上海与台北互相赠送了什么礼？ Sohu 2026双城论坛启幕前，从上海搬到台北的小熊猫迎来“娘家人” ThePaper.cn",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HN0EwOWtlT2JLNmhvZnJoS2dxSGpldkREalg2OHFsTGFXNzJBN1hySGxQblBVS2g2S1RQU0xsaFpNbnI2YzhwRVliQ05taGJfSU5aeG1wRGNnaHBpaVhZZlBYNU4wV1NfUFE?oc=5",
+          "source": "中国共产党新闻网",
+          "published": "2026-12-16T08:48:00+08:00",
+          "summary": "习近平会见巴西总统卢拉 中国共产党新闻网 在Google 新闻上查看更多头条新闻和观点",
           "summary_zh": ""
         },
         {
-          "title": "江苏今夜局部暴雪 雪势加码需防滑保暖",
+          "title": "赖清德叫嚣强化防务力量 国台办回应",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVYnZkNkhTMGVLMXFyUmgzWl9HQ2hzWEp2SmxhcVRWbWJveno4MGlRNFdIcnlaNkVKTlp6ckJ2dl8xSEJXdnhhOFNZNUpMRXBoX3Q5QjdtUzJmMFFnUDJ4YmxnamdmbzBuemRTS0VBZks?oc=5",
-          "source": "中华网",
-          "published": "2026-12-15T22:42:37+08:00",
-          "summary": "江苏今夜局部暴雪 雪势加码需防滑保暖 中华网 暴雪警报！南京多校通知提前放学|南京市|天气预告|气温|天气|降雪 新浪新闻_手机新浪网 此刻，雪中的他们辛苦啦！ 新华网江苏频道 江苏省教育厅：各地各校应结合天气变化等实际情况合理调整到校时间 ThePaper.cn 风雪里，“应急蓝”在一线 凤凰网",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IS3hxVmk3b2JXTFEwOWRwUlhHWU9QYTNxWU93Y2Z4OTJ2TGhiTnMtZTI5SzJCQXhMdzNiWTBSaFhIQkxNNTRCbDdlbjNrVGVrYTYtYjFCTGxDNDBlUnd6T0l0Z3VPM3RxR0xHTk5Bc3Z3UnBhUTFKbWxkRQ?oc=5",
+          "source": "新华网",
+          "published": "2026-12-16T10:26:10+08:00",
+          "summary": "赖清德叫嚣强化防务力量 国台办回应 新华网 国台办回应台陆委会涉两岸关系言论：有关说法偷换概念、混淆是非、自欺欺人 凤凰网 国台办：坚持一个中国原则和“九二共识”，是两岸开展对话协商的政治基础 ThePaper.cn 国台办：民进党当局妄图强行抹去台湾同胞的中华文化印记注定徒劳_7x24快讯_新浪财经 手机新浪网 国台办发言人陈斌华主持例行新闻发布会 人民网",
           "summary_zh": ""
         },
         {
-          "title": "中央气象台暴雪、冰冻、低温三预警齐发：湖北、湖南部分地区有大暴雪，局地新增积雪深度可超15厘米",
+          "title": "学习贯彻党的二十届五中全会精神中央宣讲团在香港宣讲",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMUIzOEFhaHVwekhhRVFtZy1vTm4xdFRtM0pUZHN5dVRjUGNTVlZTRE1JU2h2Tk50dzk5XzdUM3VXMGwtdVNHWFQ5UzhtdWh0dnhrY2RqVHZMdXg5WnZ4UkpCZExMMkk4OXpEV3hFMEk2dkZacWl1WldwTUVOWE1tOG80Q2JIRTFJVEIyNQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HcHdoQzlrNlZpSXVUSE42VUZPMTJuR2Y0OUV3U2ZVREh2V1Y5VWR3aC1Rb2FHX0lOMVE2QW8zQldlZ0NpTnZDLVB1alhNbExZYlNuWGpraGh6ZDcwMC1iQzhyVnF4NHI4dGNtTnVHdw?oc=5",
+          "source": "中国经济网",
+          "published": "2026-12-16T11:13:00+08:00",
+          "summary": "学习贯彻党的二十届五中全会精神中央宣讲团在香港宣讲 中国经济网 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "中央经济工作会议举行引发台湾各界高度关注，国台办回应",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wZkNGT2JJTC16M29MX00tTENjeE9uTnJuR3ZMbFF3SVF2cVdEN21icWlTa3NiNTdoN1JpOFBmR01BTklEckxPMzVLVkhpdHdKbnh5QTZWekhJcjlnY2NPNQ?oc=5",
+          "source": "ThePaper.cn",
+          "published": "2026-12-16T10:24:05+08:00",
+          "summary": "中央经济工作会议举行引发台湾各界高度关注，国台办回应 ThePaper.cn 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "白雪皑皑VS湿冷缠绵！全国多地实现堆雪人自由，广东局地或有暴雨",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTFNKUVBwZ2psbnlZQ1VHeUZrdEw5blczZ3IzaXY3U0U1RXFDZHVYWHpuZTVEQ29USFB2aGFLcDh4UzgwYUFfcXNrSlc1TGttRjJGa1VOQnh1Znd6WEVDeXBYQ0ZKUVc2R3VjbXZrOTZUemtja0xpM2dwX0xqbGM4LWVEU1VQRXNlRS1zYg?oc=5",
           "source": "21财经",
-          "published": "2026-12-15T21:06:00+08:00",
-          "summary": "中央气象台暴雪、冰冻、低温三预警齐发：湖北、湖南部分地区有大暴雪，局地新增积雪深度可超15厘米 21财经 预警齐发！暴雪、大暴雪！最强时段来了 新浪财经_金融信息服务商 大雪中，跨江桥、高架桥、社区、商超、地铁……武汉人今天走过的每一步，都有人凌晨先走了一遍 央视网 清桥坡、守路口、巡村湾！直击长江新区公安的风雪值守 凤凰网 武汉：广大党员要冲锋在前，积极投身防范应对雨雪冰冻天气最前沿 ThePaper.cn",
-          "summary_zh": ""
-        },
-        {
-          "title": "长春大冬会火炬传递、开幕式亮点抢先看！",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Dc3VyeTEwRTAweF9oTDJWQ29EdUJjLTExNjNobkxuYzlmTkV1S3ZzRk50OHVmbmJ2aEdSaUl3MjFFeXR6d3ZVVklTUUJLSjVxVUwxRk1nU3hTZzl5SEE?oc=5",
-          "source": "京报网",
-          "published": "2026-12-15T23:54:59+08:00",
-          "summary": "长春大冬会火炬传递、开幕式亮点抢先看！ 京报网 在Google 新闻上查看更多头条新闻和观点",
+          "published": "2026-12-16T08:20:00+08:00",
+          "summary": "白雪皑皑VS湿冷缠绵！全国多地实现堆雪人自由，广东局地或有暴雨 21财经 今天江南等地雨势增强气温继续下降 明起大范围雨雪降温再度来袭 新华网 黄河以南大范围雨雪冰冻来袭，文化和旅游部紧急提示|局地暴雨|安徽省|湖北省|湖南省|重庆市 新浪财经 清桥坡、守路口、巡村湾！直击长江新区公安的风雪值守 凤凰网 刷新历史！武汉这场雪为65年来同期最大 ThePaper.cn",
           "summary_zh": ""
         }
       ],
@@ -193,8 +193,71 @@
           "title_zh": "人工智能进行同行评审",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IRmM2VS1BWXdFOVlUQldYNFExejczMEhzX2JBUWpNdHZHQUozaUl4WV9GaDBuWE5LckdjSGVZRWdOLUdXbDI1eEh0NXhHWF8zZUNrYWZLSTNNbUM2M0NR?oc=5",
           "source": "Nature",
-          "published": "2026-12-16T00:10:04+08:00",
+          "published": "2026-12-16T01:51:39+08:00",
           "summary": "Artificial intelligence for peer review Nature",
+          "summary_zh": ""
+        },
+        {
+          "title": "Artificial intelligence shifts college computer science options",
+          "title_zh": "人工智能改变了大学计算机科学的选择",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzN0Um1jWTBZU01DMzRndFI4aEJjdUVLc1Q3X29EV1FneFp1dlNJQ1N0ZFNCNzRnREVhUFdGdlBhSlBId05lTTk5cU5BWmpzaUFOdHlWR3JjUHMwZHZjX2U3aW5oS0ZaRFVVMzVNMk5XN3hwMzJTQXlOT0k2UGgweVhBVGdNV0ZTNnlhWGJlTFRqMDZQLWlUR2ZCWlY?oc=5",
+          "source": "VTDigger",
+          "published": "2026-12-16T07:00:27+08:00",
+          "summary": "Artificial intelligence shifts college computer science options VTDigger",
+          "summary_zh": ""
+        },
+        {
+          "title": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic",
+          "title_zh": "与 Anthropic 一起持有的 3 只最佳人工智能 (AI) 股票",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGUtNHBYSUZyel9OOVJ3TVowanFJR3dURXZzVVdlRWR4eUpvbjZFdW9CRkFNRzcyMklUdkUxbWJKZjB4MFZrOXBiWlJockw1LWwtZXM1VlFnSVBGdWFpMkJBSHg4aUI0ZVF1NEs2TloyWDlKellEQmFmXzRDaUtEdXRiZmpuYlV1dEI5dlFHWmVSLU9heHZCWTQwcFZXem1xdXNzMnNxT0lsTTBjNlJVS1FKVks?oc=5",
+          "source": "The Motley Fool",
+          "published": "2026-12-16T05:32:01+08:00",
+          "summary": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic The Motley Fool",
+          "summary_zh": ""
+        },
+        {
+          "title": "RELEASE: Breakthrough Institute Calls for Bipartisan, Bicameral Select Committee on Artificial Intelligence",
+          "title_zh": "发布：突破性研究所呼吁成立两党、两院人工智能特别委员会",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbE13U3RTYjQzbGJKd004cHBCMDZxcDMyWlRHcFpmSEdGZjBaUVRPYUZSQ25NNzBha093Yjl4QXB1QXRrc3VGZ3labjVXTnlyVzFyUFN5VVdITDRZWW9GS3RBNXZZeXlWcmQ0TVQ0c0NXeHA2WmFkY1ZPcFljbWJ5X3BWODYzOS01b3FjUkM0aXlMWXpFR1dscnNERElFdUQ2bnNmM0R3bTM3ZHM0QWt0cUpqMWdEYVRsWVpPVlZIX1pOV2NqamxMdTgwV2RTQXhQak9IaUc2bHI5VXhBNFBGYw?oc=5",
+          "source": "The Breakthrough Institute",
+          "published": "2026-12-16T06:30:00+08:00",
+          "summary": "RELEASE: Breakthrough Institute Calls for Bipartisan, Bicameral Select Committee on Artificial Intelligence The Breakthrough Institute",
+          "summary_zh": ""
+        },
+        {
+          "title": "OpenAI gives major warning about a new threat from artificial intelligence",
+          "title_zh": "OpenAI 对人工智能的新威胁发出重大警告",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2lsY1hFa29uZFdxdlBnMnVJM183T0s0SjBnRUx1endMTWcwRjBtWE10YVdrOGZacW5DQ0Z3RzZQSC1Jbl9QdkNjSDJCSWl6ckpXdlpVeEhJUmw2LV9YXzJEMXNUYnhkOF80VllhNzdsOGJLcXdjOThUREVHS3cyV2FjVXluY0ZEdXhya1NLeWc0NjJrb1ZhUWZuOURyck0?oc=5",
+          "source": "The Independent",
+          "published": "2026-12-16T00:31:00+08:00",
+          "summary": "OpenAI gives major warning about a new threat from artificial intelligence The Independent",
+          "summary_zh": ""
+        },
+        {
+          "title": "Democrats Fight Internal War Over Regulating Artificial Intelligence",
+          "title_zh": "民主党人因监管人工智能而打内战",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOElvbjhjMXNuR2c0LVJPeWRpcW9Rc2cxQjZxbmVGd3AwVno2TWI1TmVoa0dta2JHOTlkNW1rVmJOck9NcWpNV1dQaHAyT292cVFGWWNJQ2RnR3dpaXRTcmhjbzBBU19JOUlPSDhxTkFISXdTVElkWUZuVzExd3VzakhHVGhPUTIxaF9UVFpQU1RQZm5jeDZSTjlCVGZ5MWNIZHBUS1JrbDlpbGF3?oc=5",
+          "source": "NOTUS",
+          "published": "2026-12-16T06:58:49+08:00",
+          "summary": "Democrats Fight Internal War Over Regulating Artificial Intelligence NOTUS",
+          "summary_zh": ""
+        },
+        {
+          "title": "Douglasville forum weighs artificial intelligence rules",
+          "title_zh": "道格拉斯维尔论坛权衡人工智能规则",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZVmN2cXAxYk9OcUZQbTh6ZFNrQU9rRnpzLUNGd0ZUT3BLdTg5X2gyTHRYdTM5WEk4TldDaEdvbWNOOUZVT2lSeDdEOUYyZndrbS1wdGRWS3ZNQTJpOTVVdnp1eUTSAWpBVV95cUxORWJhTTh1NGRqTklfTUFCbHRMS0taV1k4WGNoZzlSR09PYmhka2RIalNvTnFPNDVvUmM2MmtubHUwdWx5ZDJjMUJKdkF5Q293YjFBLXZFYVFHWTRYLU81SDFfZlk2VXFidnB3?oc=5",
+          "source": "FOX 5 Atlanta",
+          "published": "2026-12-16T07:20:12+08:00",
+          "summary": "Douglasville forum weighs artificial intelligence rules FOX 5 Atlanta",
+          "summary_zh": ""
+        },
+        {
+          "title": "State lawmakers look at ways artificial intelligence is impacting entertainment industry",
+          "title_zh": "州立法者研究人工智能影响娱乐业的方式",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaWZqU2tMM1Y4NjJTUno0eGk4RXA0NThDbHlkLVY5T09ZbVJrb3lMX1dNOHFDTGUta1BYWmpWckJPandTTEtyYkpPVjZWQXRFV1FLZHptaTFwUmdWV3RXZXJmSTZoMzNNcWszWGQ2OHBjMDgteEFFcERHTzVkblF4cllxUkp4UnFMUU54dFFrUFFBcThDWlExSk54RjlxQmpyUXdwNjdDc1RsUElfX25fNWFnYnZ1RlZYcFZkcURVUGdQWHIzYnlRQUpRT19UUGZJQVg3U291SlR2TVUzT0pMMm9OY1puQ3M5Y3cwSWdBRlB6dw?oc=5",
+          "source": "11Alive.com",
+          "published": "2026-12-16T06:46:00+08:00",
+          "summary": "State lawmakers look at ways artificial intelligence is impacting entertainment industry 11Alive.com",
           "summary_zh": ""
         },
         {
@@ -202,80 +265,17 @@
           "title_zh": "体现人工智能是人工智能的下一个重大演进",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
           "source": "Robotics Tomorrow",
-          "published": "2026-12-16T01:27:22+08:00",
+          "published": "2026-12-16T04:35:48+08:00",
           "summary": "Embodied AI as the Next Major Evolution of Artificial Intelligence Robotics Tomorrow",
           "summary_zh": ""
         },
         {
-          "title": "Washington Study Finds Artificial Intelligence Could Affect One in Four Jobs",
-          "title_zh": "华盛顿研究发现人工智能可能影响四分之一的工作",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTzNRY2ZrbkVfazBET1ZjUFc5cnhqTWlSTUcxNFNQNmZtS2RPSkhMZXNseVhOVGRxbG15UHFhRGM2d1h0OHk5eDh0bFM4OHRaVkYzR3Vad3VZbDhQQ014dTVUQjlSbU9LYmpyQnlHNllZZFZ1MHVRSUlNcUZOdkt0RHZNekFTeHByTnNNam4tYW9ZZVFYMERiZFpRMlFTUmw2NUZsTjljT1NfM2tRNkRIcFkyRQ?oc=5",
-          "source": "Dailyfly News",
-          "published": "2026-12-16T04:26:15+08:00",
-          "summary": "Washington Study Finds Artificial Intelligence Could Affect One in Four Jobs Dailyfly News",
-          "summary_zh": ""
-        },
-        {
-          "title": "4 Artificial Intelligence (AI) Stocks Billionaires Are Buying Heading Into 2027",
-          "title_zh": "亿万富翁在 2027 年买入的 4 只人工智能 (AI) 股票",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnU5TkNmdmlMQWtMeTlaY29sYjBhM0RtRDhzMnd1UWhYNDlrSXJWZlB0cnRCc1otWnIzejljR2F1cDZsR25wV1UzT0V2cFNpTUhPdFpzd3Q0SGYxMU4yRWFZenAtbzMwaFhWX21pZUs0eVA2NmRXY0ZReUdJc3d6MTVUV09Qa3M3WElaWEYybFBaT0s4aDZqM0tYaWRJVXFSMnhZ?oc=5",
-          "source": "The Motley Fool",
-          "published": "2026-12-15T21:30:03+08:00",
-          "summary": "4 Artificial Intelligence (AI) Stocks Billionaires Are Buying Heading Into 2027 The Motley Fool",
-          "summary_zh": ""
-        },
-        {
-          "title": "Can Artificial Intelligence Make Education More Human?",
-          "title_zh": "人工智能能否让教育更加人性化？",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdTVsbk05QzMwRVF4LUtUX2FJcUpsb2dIMkJJSjI5S2otUjI3eWQ1LWN3VUNJR2ZfTEhZTUhDNGVqRG5nNUNram5ucHNwX2hjLUNMWWZLMldzNnVIeU84VTZCRF84VzhGVzhNZktwWUk2YWVWOGN4ZWJYUDc2Z2xBS09ucVFGakphUmRvSjRKWVNMRThlN3g2N1NmVVFZNU5zUFhZVEpCS1JmV1NJ?oc=5",
-          "source": "Forbes",
-          "published": "2026-12-15T22:15:00+08:00",
-          "summary": "Can Artificial Intelligence Make Education More Human? Forbes",
-          "summary_zh": ""
-        },
-        {
-          "title": "On Record: Artificial Intelligence in Scientific Presentations",
-          "title_zh": "记录在案：科学演示中的人工智能",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSC05Yi1oY2FZUGtuZ3NXczkwYVBiZ2lISlJOa1BMcEhnWEpBRGtjeVRnd0NqVC0xb0l4R3NVSDdOdEx0RjV6SDJhWk1jSC1UdDRWQWJ3Q25YeTV5NjJocW9yQmI2WnR3WXNYaE9CT3U0NjVqVWZncHBhOXBYb1VsbWhsWTNpSzJhRUZVdno3QVZJMnotTkRHWGwyX0tkQnZQRGtHQ3V4WQ?oc=5",
-          "source": "TCTMD.com",
-          "published": "2026-12-15T22:43:52+08:00",
-          "summary": "On Record: Artificial Intelligence in Scientific Presentations TCTMD.com",
-          "summary_zh": ""
-        },
-        {
-          "title": "OpenAI calls for new US federal agency to regulate advanced artificial intelligence",
-          "title_zh": "OpenAI 呼吁成立新的美国联邦机构来监管先进人工智能",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeEFiY2xUdkVFWnZGYXM0eUd1YnlpdEtZWkp3UmhfS29UUkt2QkRlOTJyNHFKUUdaN0FTeXUwRy04eW5qOHFfQTl1VzZCTGRzM0NMcFNtV0NZNjJMNHlsV0lydm1pbHhoay1XSDRoREF3SlJVLTRiTGhyeDZnVkl0VlpCRjZnZTNiWTBQdm5IUmlsNkRYTmNsemJpS3lUUDRRaUVMc3JVY1lkelFSMFFlcmk4dnRQbWRlRXc?oc=5",
-          "source": "Anadolu Ajansı",
-          "published": "2026-12-16T00:18:44+08:00",
-          "summary": "OpenAI calls for new US federal agency to regulate advanced artificial intelligence Anadolu Ajansı",
-          "summary_zh": ""
-        },
-        {
-          "title": "Galin Jones appointed vice provost for artificial intelligence",
-          "title_zh": "加林·琼斯被任命为人工智能副教务长",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQklSaXhIRGh5UVJCQXpITkx1Q1QyZTZLWTlRZld1RmRKZUlQMUliWjM0RGdNWWtBaUZ5Q3VHQ1lvNmlJclY1eEVSQ042XzJkN3ZxWHMyX2xNYWlLZkZMTS02czJjMDVybTlSV3ZwRWdiRDNETXoyYlJidF9aUTVZUXN4d2tjaG92TnB2UUpyQTZ6R0llZkpnb3Z6Q2pXS1JD?oc=5",
-          "source": "UMN News",
-          "published": "2026-12-15T20:00:00+08:00",
-          "summary": "Galin Jones appointed vice provost for artificial intelligence UMN News",
-          "summary_zh": ""
-        },
-        {
-          "title": "Why AI Still Struggles in the OR",
-          "title_zh": "为什么人工智能在手术室仍然举步维艰",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWF3aTN1dlVzc0s1X1RaM1dWZkRqaG1DUmloWmlZVGNUYzNMM20xZTBJam5sTmp1YW5Va3BZMGxJcHQwZGdFUlBVSDZ6YnUxckNhTmNBZUxVVGF5ald4TUNWLVJaT1ZuQjRia3RUMzJTTkZxSjIyRDIyWVBkMWtENA?oc=5",
-          "source": "The University of Chicago Booth School of Business",
-          "published": "2026-12-16T01:19:23+08:00",
-          "summary": "Why AI Still Struggles in the OR The University of Chicago Booth School of Business",
-          "summary_zh": ""
-        },
-        {
-          "title": "Artificial Intelligence entering worker compensation claims",
-          "title_zh": "人工智能介入工人赔偿索赔",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbFZPcTZPREJXLU51al9xUzM2d2hCVVBJTWhWTWphUWFBSk8yQ0hyXzVJUFVncGJoY3RTMWNrUjE1RXVfbGZYWDFnRFFZQ3ppQkt4cmNKdk1OSmFyMGNmSTkwQkdLSW03cl9BVy12YVhaMjU3REh4QmZsQlJ3UjVENGxCUTF1djVQVWhDcTRsMEFub1djVFB2THVzQ0JraWRSXzA2YlBxaHVQWnExLUFVdjF4VVltdDZxTHl2Y051RzE?oc=5",
-          "source": "constructconnect.com",
-          "published": "2026-12-15T20:36:57+08:00",
-          "summary": "Artificial Intelligence entering worker compensation claims constructconnect.com",
+          "title": "The DOJ speaks on artificial intelligence: A new chapter in corporate compliance",
+          "title_zh": "美国司法部谈论人工智能：企业合规的新篇章",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeElvb05RNXBPY0RMMjA0MXhZNjUtcGt1UGhpLUpfbW5kUzlvY1ZaZ2pSVGRfZnJjaEhCOVhXTjdRY1oxVHhfYmpzYkZISGl0QzJqQUlGZDQxZGU1MHY2TWctN2lPbklQZ2lFWnZEUEtCbTR0ajdSSk56bS1fVUh1Q0JsRjdGVTBLME5BR29USXQ1WXpwS1lnSWFaOTlpM0J0cUtiM1lsN2NTMzJQSU53bVpCYXdrYzZyTnM1QUlMTkxoMmVKQmVDME0xdUg1ck1Z?oc=5",
+          "source": "Compliance Week",
+          "published": "2026-12-16T12:41:19+08:00",
+          "summary": "The DOJ speaks on artificial intelligence: A new chapter in corporate compliance Compliance Week",
           "summary_zh": ""
         }
       ]
