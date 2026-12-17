@@ -1,21 +1,21 @@
 {
   "date": "2026-12-18",
   "morning": {
-    "generated_at": "2026-12-18T01:10:27.986597+08:00",
+    "generated_at": "2026-12-18T01:19:24.122114+08:00",
     "sections": {
       "worldwide": [
         {
           "title": "U.K. leader Andy Burnham announces plan to abolish House of Lords",
-          "title_zh": "",
+          "title_zh": "英国领导人安迪·伯纳姆宣布计划废除上议院",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHJ2V0RlOXhIU0h1S3hGTmgwaERBN2dTUGd5NEVhTGlySERhdlRWNnpOLTN5OWVQbHhWbW5leGhuRHFSbEdZekw0YWVRRk1kdUE0WDhKRWdZTVFFWVR5b2tQeXBaWmR3T3VkQ2VLMWI1a3hWUFU4Vi1KLVhHa0ZadUVKODI0bTE1aEo5X09sMDVZYmpqcDdvM2k4RDJkSHM?oc=5",
           "source": "CBS News",
           "published": "2026-12-17T21:02:00+08:00",
-          "summary": "U.K. leader Andy Burnham announces plan to abolish House of Lords CBS News Britain’s leader lays out plan to abolish the House of Lords, sparking rare intervention by King Charles NBC News Does Andy Burnham’s 10-year plan live up to the hype? Our panel responds The Guardian...",
+          "summary": "U.K. leader Andy Burnham announces plan to abolish House of Lords CBS News Burnham Vows to Scrap U.K. House of Lords and Replace It With an Elected Senate The New York Times Burnham’s plea for time and tax rises Financial Times At a glance: What's in Andy Burnham's 10-year...",
           "summary_zh": ""
         },
         {
           "title": "Philippine conviction crushes Sara Duterte's hopes of being president",
-          "title_zh": "",
+          "title_zh": "菲律宾定罪使萨拉·杜特尔特 (Sara Duterte) 当选总统的希望破灭",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNk9WbGdNNWIxMVZLNlA1bjVBTG1wdENCdVlDZ01JZE9aQ1dBSm1BaElsZnl3NGxJcEVsSHdrblFubkVLSkNOd2FfbnlRMGhPNTRCQnlVbjBuOFAwTWh0ZGRHYnFKRUotcWNtLVE1dUo5aVRrRkRhNVVLVkdlazZCOElndExzMzhQSmRlUnhjblEtMHpLZU9Ld1NBeEtzeUJNOF9ucFBORVM1d2o5ZE5MYUpacEo5dE95QlJBdWZoMA?oc=5",
           "source": "Reuters",
           "published": "2026-12-17T22:24:57+08:00",
@@ -24,7 +24,7 @@
         },
         {
           "title": "Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms",
-          "title_zh": "",
+          "title_zh": "埃博拉向大城市逼近，噩梦迫在眉睫",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYV9YeEJaeVdEUHpuaHpXMmVoZzg0QllmMXpVU205RGxqMmZ5X1NiWDJ3dFhnTktoY3BadVk5VUNpWHpSWkxHN3d1d1B6bFN2azNKdW9Oc0J6SXVIRWxJOGlRRkZjNmpuckhlaWI1WTFreUxYWW45NmNjS0xaMXhhWmRfUUtxVGhUeFh1a18tbTVlWHZ1T1B0NEkwSWNUbzFyYTdwQURoOWluRmV4Vms5Y0pGR2E?oc=5",
           "source": "The New York Times",
           "published": "2026-12-17T18:03:49+08:00",
@@ -33,7 +33,7 @@
         },
         {
           "title": "Iran Widens Geographic Reach of Attacks on Oil Tankers",
-          "title_zh": "",
+          "title_zh": "伊朗扩大油轮袭击的地理范围",
           "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUDNOSTVwV0JDMktOT3V1M2hpQmd3djk4TWkyaVJTVFgyVTV1N2tHcHhfaW8xanJrUDVrbzVGSjhGYkd3T3N5YW4tMDJJUGFBQng0U25MLVppOXB6RlcwRUxSVTBocUp3M3hSNmppOHZYWGpaWXg5MXc0SGN6V2hUTVBmNkpUUFAyM1hKOVhpVTJkcDA3UVFHdXc3d2d2SlROTTRpRjF2WVVYTFBTajVSQ2RfU1A5SHVuVUM4anpoblV5YkdzdEdKdGVFYkVmZmd4TURxdVBCakV1Q2s4VmU1X2FCMHI5N29hRndoUzAxNHFObFE?oc=5",
           "source": "WSJ",
           "published": "2026-12-17T18:04:00+08:00",
@@ -41,8 +41,17 @@
           "summary_zh": ""
         },
         {
+          "title": "Death toll rises to 33 in India coal mine explosion",
+          "title_zh": "印度煤矿爆炸死亡人数升至33人",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeWhSWHNWMTJSQnNPM3haSGxZYWlYRV9wZnIwWFdKX2paNG45ZDhwNDJxVzR2LVItRnJHUTFNRkJJV2xIb2s1dHZ1YWF1N3BGbWJucEVUNWtibkJJbnYxaTJiXzVQSjdfU25nLUI3SkFwZ3F2Mmg2ZDl1VWlnLWkyajBTT0lCYlg1eXd0WGJ1UGFFTUZDVFdrQtIBngFBVV95cUxOTmtrUTAxM0l0c3A1amYyQ1VBMXh5T0RMa0J5VjNnSVVMaVF6R04xaFBVelVUNHJLODBCU2d0Z001NXR6R1lDQ1RIOVoxMnlnWEVMcFNDdC1zSGIydndyQld0VklIdWFoLXhLMkdBSzB2bkR0OUl5S01XZGxIMEd4aGpNT3NraU9zX2EyX2xXcWdtTzZmZ3h3S0oxakhfUQ?oc=5",
+          "source": "Al Jazeera",
+          "published": "2026-12-17T15:37:48+08:00",
+          "summary": "Death toll rises to 33 in India coal mine explosion Al Jazeera India coal mine blast toll rises to 18, hopes of survivors fade Reuters 18 dead, dozens missing in Indian coal mine explosion after toxic gas warnings NBC News Dangerous Gases Impede Scramble to Save Trapped...",
+          "summary_zh": ""
+        },
+        {
           "title": "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration",
-          "title_zh": "",
+          "title_zh": "奥马尔·克雷姆列夫：欧盟制裁为小特朗普婚礼提供资金的俄罗斯商人",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlpFcWg1ck9hSnhLRldUaUUwYU8zeFNoeXA2NmkzaERkMGs0eVJDVUFYX2Jlek9jdGpsaHdONFcwVXpuUmJBQl9SYXExT1J6NENrMkNWZlNhQVY1TUpoUWxPemw0TkUzREhEbkpubUtjYUJrblNxRV9DUHY5UjRJZjBMS3h2YmRmdDBkWElTMVNXSHJtVGlZ?oc=5",
           "source": "CNN",
           "published": "2026-12-17T23:07:35+08:00",
@@ -51,34 +60,25 @@
         },
         {
           "title": "PM Modi, Zelensky Discuss India's 3-Part Russia-Ukraine Peace Proposal: Sources",
-          "title_zh": "",
+          "title_zh": "莫迪总理与泽伦斯基讨论印度三部分俄罗斯-乌克兰和平提案：消息来源",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTZtZnowaE9NTE52c2ZTTWFHSnhKdUJEWlJ4YXJZODJMcDJQZFl3SHdSYVZXQ21LX0h2eXFDZnNVQ1FCb0VSTnZNRkNFNU5FeVR0dklzWXdEWFlWOWI0Y1QwLUQxT1pUZDY2azVBRVVCd3FmeFV2ZEhhazY0SE1zZWl5RHZha2ZGWXRJWm85WUZ0OGFJNGRsQjhoQVE3dHNSZU9yTVA5X2djR3JlM0ZObHM1Tno?oc=5",
           "source": "NDTV",
           "published": "2026-12-17T18:46:00+08:00",
-          "summary": "PM Modi, Zelensky Discuss India's 3-Part Russia-Ukraine Peace Proposal: Sources NDTV India PM Modi meets Ukraine's Zelenskiy in Brussels Reuters PM Modi holds talks with Zelenskyy, focusses on ending Ukraine war The Hindu Zelenskyy calls out Russia over stalled Black Sea food...",
+          "summary": "PM Modi, Zelensky Discuss India's 3-Part Russia-Ukraine Peace Proposal: Sources NDTV India PM Modi meets Ukraine's Zelenskiy in Brussels Reuters Zelenskyy calls out Russia over stalled Black Sea food exports after talks with Modi Yahoo PM Modi holds talks with Zelenskyy,...",
           "summary_zh": ""
         },
         {
           "title": "Iran Is Using Billions in Gold to Elude Trump’s ‘Stranglehold’",
-          "title_zh": "",
+          "title_zh": "伊朗正在动用数十亿黄金来摆脱特朗普的“束缚”",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
           "source": "The New York Times",
           "published": "2026-12-17T18:00:35+08:00",
-          "summary": "Iran Is Using Billions in Gold to Elude Trump’s ‘Stranglehold’ The New York Times Iran is Seeking New Ways to Evade U.S. Sanctions. It Has Reportedly Been Resorting to Gold. Yahoo Iran turns to gold to evade US sanctions - NYT Iran International Iran Uses 5.8 Billion Dollars...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Death toll rises to 33 in India coal mine explosion",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeWhSWHNWMTJSQnNPM3haSGxZYWlYRV9wZnIwWFdKX2paNG45ZDhwNDJxVzR2LVItRnJHUTFNRkJJV2xIb2s1dHZ1YWF1N3BGbWJucEVUNWtibkJJbnYxaTJiXzVQSjdfU25nLUI3SkFwZ3F2Mmg2ZDl1VWlnLWkyajBTT0lCYlg1eXd0WGJ1UGFFTUZDVFdrQtIBngFBVV95cUxOTmtrUTAxM0l0c3A1amYyQ1VBMXh5T0RMa0J5VjNnSVVMaVF6R04xaFBVelVUNHJLODBCU2d0Z001NXR6R1lDQ1RIOVoxMnlnWEVMcFNDdC1zSGIydndyQld0VklIdWFoLXhLMkdBSzB2bkR0OUl5S01XZGxIMEd4aGpNT3NraU9zX2EyX2xXcWdtTzZmZ3h3S0oxakhfUQ?oc=5",
-          "source": "Al Jazeera",
-          "published": "2026-12-17T15:37:48+08:00",
-          "summary": "Death toll rises to 33 in India coal mine explosion Al Jazeera LIVE! Parliament bars demonstrations, posters in precincts Rediff.com India coal mine explosion kills at least 33 as rescuers hunt for missing workers Yahoo Section 163 applies to everyone, including CM: Suvendu...",
+          "summary": "Iran Is Using Billions in Gold to Elude Trump’s ‘Stranglehold’ The New York Times To Dodge US Sanctions, Iran Turns to Billions in Gold Newser Iran turns to gold to evade US sanctions - NYT Iran International A way around sanctions found: Iran’s gold plan TodayPress.tv Iran...",
           "summary_zh": ""
         },
         {
           "title": "EU Leaders Commit to ‘Substantially Reduce’ Russian Visas",
-          "title_zh": "",
+          "title_zh": "欧盟领导人承诺“大幅减少”俄罗斯签证",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQWhWZEFLTk0wcFcxNWRDZ2Zja1JTV3ZXZ1RMdFNfdjF3Z3NDNDZCNW1HT3JWa09XTzNPa2J0dS1ZTDYxSFpOUUJRMktKS3hPcTVIOHJvSEwyZFk5RmFVTld4ajMyYTB4aFBDeWp4SDVlMjJYdUNzNW9HcFV5ckZDVWQ2TnJic1hDUjdHLV9tS3FXcGlZQkszRnBVUi1fU0FseVBOZWxWVXlGeVdodjJBOA?oc=5",
           "source": "Bloomberg.com",
           "published": "2026-12-17T07:17:55+08:00",
@@ -87,10 +87,10 @@
         },
         {
           "title": "Deadly Israeli strike on UN peacekeepers in Syria prompts mounting calls for probe",
-          "title_zh": "",
+          "title_zh": "以色列对驻叙利亚联合国维和人员的致命袭击引发越来越多的要求调查的呼声",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZmZYZm5FOVlCNkxCMnMxcnZfWHF3bEpJTnYtWm0tbkN3bFRyUkUtTXZIb0pnRFdEM2pzbklsRlNaYWFkZUl6b243MnpGTmlzeV9QODhuVENLTm5KdWcydHhRZkhIMUlYZFZsVHA5eWJtX1I2VUdVa3hwbWJHOHpSMndQa0dUTllXOFIwQ1dkU193Qk03bUlkZzQ3c0NGQWdjbEQwVWpFemgxYl90U1VCUnpEeUR6WW9hcWpLYjZ6d2Zydw?oc=5",
           "source": "Reuters",
-          "published": "2026-12-17T20:36:44+08:00",
+          "published": "2026-12-18T01:00:21+08:00",
           "summary": "Deadly Israeli strike on UN peacekeepers in Syria prompts mounting calls for probe Reuters Israel Debates Its Position in Syria After Errant Strike Kills U.N. Troops WSJ At least 4 dead, 11 injured in Israeli strike on UN facility, Nepali army says ABC News - Breaking News,...",
           "summary_zh": ""
         }
@@ -138,7 +138,7 @@
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhY3JiU0M0Z0xCT3prLUxtVUdjN1hVdnlQMjM5aFdlVTBWSDAwaHoyOC1VaFVGVDc5cmduel84dzBJdW81NXA5bzFrQkg2Q185NGJHVlVLcnNMZUM0NlMxVkd2V1kzY0pORU9aQ3hNT1ladw?oc=5",
           "source": "纽约时报中文网",
           "published": "2026-12-17T09:49:26+08:00",
-          "summary": "北京对“习特会”高度评价，但现实情况更为复杂 纽约时报中文网 战略引领，2026年中美元首互动的重要时刻 新华网 中美双方在G20期间商定推进的芯片合作将涉及哪些芯片，是否已签署或起草协议，外交部回应 凤凰网 一见·2026中美元首外交的四城印记 新浪新闻 时政新闻眼丨G20峰会闭幕，中美元首年内第四次会晤- 中国日报网 China Daily",
+          "summary": "北京对“习特会”高度评价，但现实情况更为复杂 纽约时报中文网 战略引领，2026年中美元首互动的重要时刻 新华网 一见·2026中美元首外交的四城印记 新浪新闻 中美双方在G20期间商定推进的芯片合作将涉及哪些芯片，是否已签署或起草协议，外交部回应 凤凰网 时政新闻眼丨G20峰会闭幕，中美元首年内第四次会晤- 中国日报网 China Daily",
           "summary_zh": ""
         },
         {
@@ -162,19 +162,19 @@
         {
           "title": "第十三届“大江论坛”聚焦“推动两岸交流 共图民族复兴”",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wcjJNSGhDUXNlSWdTdUM2SUNFeWlzcGt6TXhTV05YaGM0UVcxUFpjU0JORy0zeGd5VndZUS1hUTd3UzRTRGVIemM0cXk4THNaSC1WaXVzcDZqUm9mSnV1Nm1Xa0tTRm9ReDNvRnRQdVJjMWp1WjFN?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwOEU4VjB3MkdhY1JqNkwwNDIwSFlfdXpNcm15ZzhlRFI2ams1QVkxUmlYRnY1STJTSE1TN2tUbmFpUk80Nlc2Ymo2aVg5eFROMnhXRVdpOS0wU0owTDFKd1BTQXVLQkdkd2hUYU5uSW15dGtoTlZ3R0V1dw?oc=5",
           "source": "新华网",
-          "published": "2026-12-17T22:41:26+08:00",
+          "published": "2026-12-17T22:41:28+08:00",
           "summary": "第十三届“大江论坛”聚焦“推动两岸交流 共图民族复兴” 新华网 第十三届大江论坛吁推动两岸交流、共图民族复兴 中国新闻网 在历史发展大势中持续推进两岸融合发展与民族复兴 https://www.hkong.cn/",
           "summary_zh": ""
         },
         {
-          "title": "近50国代表中国行：看到了中国保障经社文权利的具体实践",
+          "title": "第三期经济、社会及文化权利人才研修班外方学员在浙江杭州参观",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zd2JydjBVSl9KMndoRk5uekMxQzZIaVdfWF94NkdjVXZTYkNoNzFmVXlaRE0wRXZyekt3bFFTVE1oNS1NRWh6RWxFcnVDUDVNcG1GTjZCZ080ZDZaWnpodWxuTnNsaVIyWnVtSm5GMV83ZGoyeUVNS24xU25NVDQ?oc=5",
-          "source": "新华网",
-          "published": "2026-12-17T22:06:51+08:00",
-          "summary": "近50国代表中国行：看到了中国保障经社文权利的具体实践 新华网 在Google 新闻上查看更多头条新闻和观点",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QcWlCUC1IaHcwTkZ0QUN4c1ZrRk1VVEsxMlo1VWx4N1lyY3FhVDFCbWRTcm5CWHdGcGM5cElwbFByeWJadE5GanpFQnNLRkMycWh0dVlkSVlmRVo5OE1EanhQTjBrMGstMjg4dQ?oc=5",
+          "source": "中安在线",
+          "published": "2026-12-17T21:51:00+08:00",
+          "summary": "第三期经济、社会及文化权利人才研修班外方学员在浙江杭州参观 中安在线 在Google 新闻上查看更多头条新闻和观点",
           "summary_zh": ""
         },
         {
@@ -190,7 +190,7 @@
       "ai": [
         {
           "title": "18 Top Artificial Intelligence Companies in Washington, D.C.",
-          "title_zh": "",
+          "title_zh": "华盛顿特区 18 家顶级人工智能公司",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82Nm1wSW1zakN5S1l6VDZ0M0x3el9rbmI3ODBLcHRyTlg0ZXYweE1GTENQUm1kTnprcHhEUG00RzJTVTRzcWcxUHF3TWQ3SkpnLUx3Um1kOThkSUVNdW9OUHk3bUtYUQ?oc=5",
           "source": "Built In",
           "published": "2026-12-17T23:46:53+08:00",
@@ -198,8 +198,17 @@
           "summary_zh": ""
         },
         {
+          "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+          "title_zh": "谷歌同意支付 10 亿美元，让学生无需人工智能即可在线搜索",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5",
+          "source": "The New York Times",
+          "published": "2026-12-18T00:08:00+08:00",
+          "summary": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. The New York Times",
+          "summary_zh": ""
+        },
+        {
           "title": "PSJA ISD Elementary Students Dive Into Artificial Intelligence",
-          "title_zh": "",
+          "title_zh": "PSJA ISD 小学生深入研究人工智能",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdThmSTBpbkpvMmhYMHN0bUFhcUxmZVNXVU9BenVTNGNfbjd5RVY2ajRGcFVLZVpiZG52R3haV1c4QTlqd1FhME9Ld285djRrUHNkSWtvS1ZGY0JtT3V2Nm0wS1FRWmF4TTlNZ194LXJRUjRDckZjTmpqRHhNUjFESko2b2Qxc2xyV1BFb1lyWjhKdTRyZGc3NGw0WQ?oc=5",
           "source": "Texas Border Business",
           "published": "2026-12-17T22:26:17+08:00",
@@ -208,7 +217,7 @@
         },
         {
           "title": "Artificial Intelligence Technology Solutions Inc. Subsidiary Robotic Assistance Devices Receives First Paid Order for RAIA",
-          "title_zh": "",
+          "title_zh": "Artificial Intelligence Technology Solutions Inc. 子公司机器人辅助设备收到 RAIA 首个付款订单",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM2hlZm1EVkN3TjJSVnV1MzBRZTIyb2piX0NuSklqY0hDNHFyUVhhMzFnbmhNa1NrR1pjZ1hxRUR1RDlnbjhTSmQzNmdYSXpiVnFPRmFuUlpqb1NfcmRlR1EwVVFadWZneElOTVdsWThqSTEwVlp6RXpMaEFyamQ3RmE4MUVZcTIweGU4UFE4TWQxQzE4YUdyc0pEOUZsLVB3R01zUmVPZDNFSE5SdUI2OS16d2xzV1MxN1dqUA?oc=5",
           "source": "Nasdaq",
           "published": "2026-12-17T20:38:00+08:00",
@@ -216,17 +225,8 @@
           "summary_zh": ""
         },
         {
-          "title": "Daily Mingle | Artificial Intelligence in eye care",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXRETWNJSWRtcTljbm93ZlcwWEZ0ZDFER1h5WVF3ek5QQ0Z3dFNXYU1FRXVYa0pHcWxaZlZFdGJRMnlSb2Q2SEtUNHBMRVdDNWxOc1Fqb1hKWlY1bkJsS1JsN0hYRDdYMmJYMUFWWTE0WHRvRTEwREF5YmdYNG50Uy1PaTB3OXp4TlBaUA?oc=5",
-          "source": "WTVY",
-          "published": "2026-12-17T22:31:00+08:00",
-          "summary": "Daily Mingle | Artificial Intelligence in eye care WTVY",
-          "summary_zh": ""
-        },
-        {
           "title": "Super Intelligence",
-          "title_zh": "",
+          "title_zh": "超智能",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LNDdCUDJLUjJFbjJuNXNwbWgyMjFJRkg0a2MzR25XNFBWb1U2WUh6QWRNMXRWd1JqXy1RVzhhSTVIVlNCOWhCSGVzdFVOcUw1bnc?oc=5",
           "source": "NASA (.gov)",
           "published": "2026-12-17T03:41:02+08:00",
@@ -235,7 +235,7 @@
         },
         {
           "title": "Math Problems Artificial Intelligence Still Can’t Solve",
-          "title_zh": "",
+          "title_zh": "人工智能仍无法解决的数学问题",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTzhzTHBZSG9PQUpZSlkwbFZqVTdQN0hIY1VlYWxtWUFTb3B6LWZQVzNXamRzUXN2bWVfbVNtWGpndGxhMVN5b2k0TklGLXpWZnY0SU5UT1A0UF9XWDlEb2l1WUpFX0k5UGJ1ZndPNU53aDlhOFJRWVR3SDdyOHpPWlZR?oc=5",
           "source": "Palisadian-Post",
           "published": "2026-12-17T22:35:00+08:00",
@@ -244,7 +244,7 @@
         },
         {
           "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
-          "title_zh": "",
+          "title_zh": "美国四个州起诉美国、中国人工智能巨头，要求独立安全监管",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
           "source": "Reuters",
           "published": "2026-12-17T17:30:49+08:00",
@@ -253,7 +253,7 @@
         },
         {
           "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
-          "title_zh": "",
+          "title_zh": "体现人工智能是人工智能的下一个重大演进",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
           "source": "Robotics Tomorrow",
           "published": "2026-12-17T20:25:21+08:00",
@@ -262,7 +262,7 @@
         },
         {
           "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
-          "title_zh": "",
+          "title_zh": "四个州正在起诉人工智能巨头。新墨西哥州总检察长解释原因",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTROaHVfZ0R5R1FZbzFrUzlMX3owb1EwM2pKNWwxQWZTUVNGQTZGaWdtTi11WWkydDBoeGFCNElURzRURDhuTWdiMVFUM3lZSlFJUkVBQkFVVlZ5YUtnR3BLMWVJMUNxdGJQRUhIdng5aGc1eDdjWmVMR1R6azZBUTJaU2dvaHBZVno2azBRQ1NqUzZSWmVLbno1Sm5Cd0NfN09na3RtVzNxRUk5YWFsTFNKMVo?oc=5",
           "source": "NPR",
           "published": "2026-12-18T00:30:00+08:00",
@@ -271,7 +271,7 @@
         },
         {
           "title": "Should We Be Afraid of Artificial Intelligence? Cybersecurity: The Key to Moving Forward with Confidence",
-          "title_zh": "",
+          "title_zh": "我们应该害怕人工智能吗？网络安全：充满信心前进的关键",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUjJSX3BPX0hTbzlqWXAtOUNHdHBSSTN5NGZobXVjUDNISnZzZEVDOG1VRVJMM1ZxNGZfSjNFU01FcUd5b05acHRTYlVxNnBST2QzRlhKeFNRcXRrb3VWS2VSZGRlZFdoWjhTa0YtcDRlR2RKa25MTExiZE5aN2JkZHRTQ3BXUFdBdmp1TDRTNWpXY2YwTkhzbVJib0lWUThEaDRjSXJCSQ?oc=5",
           "source": "Telefónica",
           "published": "2026-12-17T16:30:00+08:00",
