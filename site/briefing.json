@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "morning": {
-    "generated_at": "2026-12-18T14:25:57.480653+08:00",
+    "generated_at": "2026-12-18T15:05:56.749776+08:00",
     "sections": {
       "worldwide": [
         {
@@ -10,7 +10,7 @@
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5",
           "source": "Reuters",
           "published": "2026-12-18T02:11:21+08:00",
-          "summary": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate Reuters The UK wants to abolish the House of Lords after 700 years. Here’s what that means AP News Burnham Refuses to Rule Out Tax Rises in 2027’s Spending Review Bloomberg.com I don’t know if...",
+          "summary": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate Reuters The UK wants to abolish the House of Lords after 700 years. Here’s what that means AP News I don’t know if Burnham’s 10-year plan is a ‘socialist wishlist’ – but I now see hope for the future...",
           "summary_zh": ""
         },
         {
@@ -37,7 +37,16 @@
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPajVOT3Y4Q3JiVS1CU0FfVjNaMU53bGlzWGRRRnAxcmRjeTlWZVlqVkxlWktoVVFZX1hHc294ZzNmWDZEWFdHTGhLdTRrTGRrOEtlSWxTcGpNcEhnRXdEaGpfOUYwYXl6b19HZFhzNVBxT0hhdXlkT19RUUYtRWwyMzJscGVUcEdxcWdXN1FocUhGMmlydlUyS1QtRlZGYm5ISENJ?oc=5",
           "source": "Newser",
           "published": "2026-12-18T08:54:00+08:00",
-          "summary": "Inquiry Doesn't Blame Attack at Bondi on Intelligence Failures Newser Bondi shooting: Extra counter-terror resources could not have prevented attack, antisemitism inquiry says BBC Albanese defends intelligence funding as Coalition questions Bondi findings ABC News & Headlines...",
+          "summary": "Inquiry Doesn't Blame Attack at Bondi on Intelligence Failures Newser Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting AP News ‘Flawed’ Process Allowed Bondi Suspects to Obtain Firearms, Inquiry Into Massacre Finds The New York...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Crocodile Attacks Woman Swimming in Australia",
+          "title_zh": "澳大利亚游泳女子遭鳄鱼袭击",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aREtPTmdNLWk5Rk1mLWFTRS1qNTdrTTdUQWxOQlVRTHNNNENTSGRkelNCMXVvWjFCRU9HYUwxc05DV2JqMFIwc2NyX3hYcDhSSEhCTmRoNUp3M3l0N0FGY1BrREg3MzJ5Wk5aZzJKNWNlNnkwYzdBTktjX2o?oc=5",
+          "source": "TMZ",
+          "published": "2026-12-17T23:06:55+08:00",
+          "summary": "Crocodile Attacks Woman Swimming in Australia TMZ 23-Year-Old Woman Hospitalized After Being Attacked by Crocodile While Swimming at Tourist Hotspot People.com Rare crocodile attack at Queensland’s popular Fitzroy Island leaves woman in hospital The Guardian Snorkeller taken...",
           "summary_zh": ""
         },
         {
@@ -55,7 +64,7 @@
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ05MRHBMZ2xna2NmNmFPSHdJeHNQZm5YZFgwQkpOMXlXOWhLcm1hVTBmekJDNE5UeE5CVi1ERjZZV3hmd1NmNlRlN3NEWUxIYVFjbVBaTlU2UU9DSXlEQXhaZjU2T0NXTW4xTUFLNzBDY1UzQmg1MVR4cmowWnhzQnlFRkE2WF94NkFXS2U4Uk1JT29iWGh3UGtMb2VPUUpBVEJRRWQxODJWdjBpSDFfbnJ6SDdLUzMtZFVTTFhWTi1RZ2s?oc=5",
           "source": "PBS",
           "published": "2026-12-18T01:32:13+08:00",
-          "summary": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth PBS Sara Duterte convicted: Impeachment court votes to oust Philippines vice-president BBC Philippine Vice President Sara Duterte is impeached and barred from running for president CNN...",
+          "summary": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth PBS Sara Duterte convicted: Impeachment court votes to oust Philippines vice-president BBC Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes Reuters...",
           "summary_zh": ""
         },
         {
@@ -68,43 +77,25 @@
           "summary_zh": ""
         },
         {
-          "title": "Iran Is Blaming Israeli Strikes For Its Worsening Gas Crisis. But Its Gas Exports To Turkey Have Jumped 25%.",
-          "title_zh": "伊朗将其日益恶化的天然气危机归咎于以色列的袭击。但其对土耳其的天然气出口量猛增了 25%。",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMFRaVTlqUEpobDh2dm1LclVoTl95TVE5Qmx2M2o3LXJoaXpxNVBmM1JKbzh5U2tVVURVWGhCNkRyYjdmSFZ5NzZRN0FtdFdDREJnWmExb1NyMjNjaElzaVdKZm9rVktUMTNPRmhMZTVaWXV1Z2loYXYxcm5vQ291eHljbGQyMkZqVVBV?oc=5",
-          "source": "International Business Times",
-          "published": "2026-12-17T00:03:10+08:00",
-          "summary": "Iran Is Blaming Israeli Strikes For Its Worsening Gas Crisis. But Its Gas Exports To Turkey Have Jumped 25%. International Business Times Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis The New York Times A Gas Crisis Is Keeping Schools Closed and Turning...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Kremlin Polls Russians on Attitude to Nuclear Weapons Use",
-          "title_zh": "克里姆林宫就俄罗斯人对使用核武器的态度进行民意调查",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1NCbGVZd0hValhBeFQwVXVjemU0WW1BRXplVEljODRxOVRVeTkwZUFmOGVkQzltS2Y3WklTSDV3SUY0YU1oUDI1U3FyQmlwMkJwaVFGR3E1bEMzTnpkUWduSVZKMk1qbDFDcmlrT3VCaFFQelFabWJZWTJBck51ZVFTbUxRaXJ0QXdJWGFKM1FMTlhKNWhIQmZTUlBkQ21ORDlJYXVldzhzLVE?oc=5",
-          "source": "Bloomberg.com",
-          "published": "2026-12-17T23:13:33+08:00",
-          "summary": "Kremlin Polls Russians on Attitude to Nuclear Weapons Use Bloomberg.com Russia Tests Public Appetite for Nuking Ukraine Yahoo Exclusive: State-Run Pollster Starts Asking Russians About Using Nuclear Weapons in Ukraine The Moscow Times Bloomberg: Kremlin begins gauging...",
-          "summary_zh": ""
-        },
-        {
           "title": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation",
           "title_zh": "以色列新政府正在扭转内塔尼亚胡的一些政策，希望缓解孤立状态",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEdHNzh0cWlpUXF0OERCbC1hQkRpamYxMGYyQmwzV0xjYktKQk4ybXFkRE5sQUMteEttbENGYTEwZlJiYk5Zd2lMbmRGQUlvU05VTGFCblkyRXhqZmc3YVFGX3RBa1k3cDl6TTJmMWtuOUZJX3ExazRFS0hrQ0lhVkV6OUkzbGc1cV84ZjY3dlVzVW9JTG5jcEIyMExPWDNEMkhuYy1EdG1OZ1Q4UFE?oc=5",
           "source": "AP News",
           "published": "2026-12-18T01:51:00+08:00",
-          "summary": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation AP News Netanyahu calls for new rally against government after days of violent protests The Washington Post How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime...",
+          "summary": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation AP News Netanyahu calls for new rally against government after days of violent protests The Washington Post Can Benjamin Netanyahu really bring down new Israeli prime minister, Gadi...",
+          "summary_zh": ""
+        },
+        {
+          "title": "After 11th failed vote, U.N. heads toward unprecedented “caretaker” chief",
+          "title_zh": "第十一次投票失败后，联合国将迎来前所未有的“看守”主席",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeHltUTlVcUlMWUlUZ3JqaEhuMnhuWDZMdkpYdHc4YWFVdTMyVHZGRXhsaTlCUjQyN2lRNUVGanR2dFZhd3JWdnVzWFBfbVdSTENVSURiRTcybkJBbXJpRlV4VmRuZXk4R3REMkV2V3N2ZElpT0w0Yy1LOW5mZmJTeXQxWkFPYWxURFFUNnJyZVZrZHkwYk9pMVZpU1JrWTFxVWhMNF9Fa0MycmR1OGpmODhzNFBNMTBVQXlPdURGdm11eHc3Vnhmaw?oc=5",
+          "source": "The Washington Post",
+          "published": "2026-12-17T13:22:00+08:00",
+          "summary": "After 11th failed vote, U.N. heads toward unprecedented “caretaker” chief The Washington Post UN likely to appoint first caretaker secretary general in 65 years as security council remains deadlocked The Guardian Race for UN’s top job deadlocked over Sudan allegations Semafor...",
           "summary_zh": ""
         }
       ],
       "china": [
-        {
-          "title": "甘肃会宁5.8级地震烈度图发布 地震最高烈度为Ⅷ度",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UbnRnX0hkM3I1Q2hnRUJiOEk3ZUVkeGF5Umc3dUtVdEpycC1LMEg0V2phMGx0X3VyOTJPRkVjQzRhNXVrOVVnQ3JmVXh6em8wd0tSZjk0cnZSTDRocGNTdk1Ia3JYVFlyYUFPYkdxRzA?oc=5",
-          "source": "中国科技网",
-          "published": "2026-12-18T09:43:22+08:00",
-          "summary": "甘肃会宁5.8级地震烈度图发布 地震最高烈度为Ⅷ度 中国科技网 人民子弟兵持续奋战在抗震救灾一线 军事频道 会宁5.8级地震后板房加紧建设 保障群众生活 光明网 【特别报道】踏冰卧雪送温暖十名志愿者夜宿山村接力护送救灾物资|甘肃省|公益|好人|杨虎娃|张国麟_新浪新闻 新浪财经 地震后，路断了、信号没了，救援队怎么知道先去哪儿？ ThePaper.cn",
-          "summary_zh": ""
-        },
         {
           "title": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示",
           "title_zh": "",
@@ -120,16 +111,25 @@
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DS2FNel8yYmRpLWNackNwcDZEdHBFN011dEhXZ2tWNFR6cDR5NXNZUEstWXFFdTdpc2s0azNub1dkSU5sZzlndVNUZmplOUZsUENCMWlsY3VaVTgtb19TYnYwRGZ6dw?oc=5",
           "source": "中非合作论坛",
           "published": "2026-12-17T23:27:00+08:00",
-          "summary": "习近平主席重要讲话为二十国集团促进全球增长指引方向 中非合作论坛 时政微纪录丨习主席的迈阿密时间 新浪新闻 G20峰会突出能源“关键作用” 中国主张引关注 中国网 记者手记丨从三个关键词读懂完善全球治理的中国主张 光明网 为世界经济开辟更广阔的发展空间（和音） 人民日报",
+          "summary": "习近平主席重要讲话为二十国集团促进全球增长指引方向 中非合作论坛 时政微纪录丨习主席的迈阿密时间 新浪新闻 视频丨凝聚共识谋大势 传递信心展担当——国际人士高度评价习近平主席出席二十国集团领导人第二十一次峰会 China Daily 习近平回到北京 中国经济网 记者手记丨从三个关键词读懂完善全球治理的中国主张 光明网",
           "summary_zh": ""
         },
         {
-          "title": "【学习进行时】热议：习近平总书记对高校思想政治工作作出重要指示 大工师生第一时间学习",
+          "title": "甘肃会宁5.8级地震烈度图发布 地震最高烈度为Ⅷ度",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1taUFVSDlSR0t2TDdmUUxDWXkwcFI5dmtxTGw5Z3hwTk1JdDRLeC1Yb1ZVc1lKRzFWRnVyTGd6VVB4UkpEQXJmelM3NVRkWi1LTDBtUmRkUmM?oc=5",
-          "source": "大连理工大学新闻网",
-          "published": "2026-12-18T08:32:19+08:00",
-          "summary": "【学习进行时】热议：习近平总书记对高校思想政治工作作出重要指示 大工师生第一时间学习 大连理工大学新闻网 坚持不懈用党的创新理论铸魂育人 人民日报 十年：一所“尖兵”高校的立德树人答卷- 中国日报网 China Daily 习近平对高校思想政治工作作出重要指示 中国青年网 把“人民”放在心间，把“健康”扛在肩上——首都医科大学十年思政工作答卷-首医要闻 首都医科大学",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UbnRnX0hkM3I1Q2hnRUJiOEk3ZUVkeGF5Umc3dUtVdEpycC1LMEg0V2phMGx0X3VyOTJPRkVjQzRhNXVrOVVnQ3JmVXh6em8wd0tSZjk0cnZSTDRocGNTdk1Ia3JYVFlyYUFPYkdxRzA?oc=5",
+          "source": "中国科技网",
+          "published": "2026-12-18T09:43:22+08:00",
+          "summary": "甘肃会宁5.8级地震烈度图发布 地震最高烈度为Ⅷ度 中国科技网 人民子弟兵持续奋战在抗震救灾一线 军事频道 会宁5.8级地震后板房加紧建设 保障群众生活 光明网 【特别报道】踏冰卧雪送温暖十名志愿者夜宿山村接力护送救灾物资|甘肃省|公益|好人|杨虎娃|张国麟_新浪新闻 新浪财经 地震后，路断了、信号没了，救援队怎么知道先去哪儿？ ThePaper.cn",
+          "summary_zh": ""
+        },
+        {
+          "title": "光明日报：行走在路上，畅思于云端——高校思政课书写立德树人时代答卷",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tdlpnX01kYlV3Ym45TWUwdnJ6cU16TWJ1T0ZFRVdfVEhDYVFWTVJxNVZxU3BuQ1d1MkRNRkxYZVM0OFE0R28yYnlYaE1rRE96SmdCNjVXNA?oc=5",
+          "source": "天津大学新闻网",
+          "published": "2026-12-18T09:58:09+08:00",
+          "summary": "光明日报：行走在路上，畅思于云端——高校思政课书写立德树人时代答卷 天津大学新闻网 坚持不懈用党的创新理论铸魂育人 人民日报 习近平要求建强高校思想政治工作队伍 联合早报 十年：一所“尖兵”高校的立德树人答卷- 中国日报网 China Daily 学习导读 | 习近平这样指引高校思想政治工作 Sohu",
           "summary_zh": ""
         },
         {
@@ -142,21 +142,12 @@
           "summary_zh": ""
         },
         {
-          "title": "安理会呼吁加强追究侵害维和人员罪行责任",
+          "title": "强化实干担当 开创高质量发展新局面——党的二十届五中全会精神宣讲活动在澳门各界引发热烈反响",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4VzlOWFl4ODkwV2dGYnNfTUpGbXkwczZXVmFFc2FIVEx4cEtIakNmMVcwdVRLcFlDOEpfTnZYMy16d2lVN0ZMS2NBNVNkM3ZnSk1GLW1Ucw?oc=5",
-          "source": "UN News",
-          "published": "2026-12-18T07:54:43+08:00",
-          "summary": "安理会呼吁加强追究侵害维和人员罪行责任 UN News 中方强烈谴责以军 凤凰网 以军调查称炮弹初速设置过高致联合国部队设施遭炮击 中国日报网 以军误击致在叙维和人员伤亡 联合国发声、叙利亚谴责 央视网 四名联合国维和人员在叙利亚南部遭以色列炮火袭击身亡 美国之音",
-          "summary_zh": ""
-        },
-        {
-          "title": "报告认为比利时智利联合申办《海洋生物多样性协定》秘书处方案难以成立",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZajA3aGNaUlpHR2RZek5HM3VpZTFMM2N6M1hsZkFrblctbjUwOC1nWWNRY0VEdWlJVW01ZHNzNjBMbzNSQk1oX3R3WWg5T1BRNnZydHdDYWVabnB6TmhhNlRWNnc0a1dheEczU1RzNnp4eUZOQUh0TE84bXpKSFU?oc=5",
-          "source": "新华网",
-          "published": "2026-12-18T09:34:14+08:00",
-          "summary": "报告认为比利时智利联合申办《海洋生物多样性协定》秘书处方案难以成立 新华网 在Google 新闻上查看更多头条新闻和观点",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jaTZKWUFkUU5oV05aZjhEVjVQSmtIb3pUbVoxdnpScHVoQTAxd1liQUszLTM3M0NZd0JYU1hPWFc2U0t0OWRlQzRoeTFJMHNXMWpTbzU2aE5ZejdjRkVQM3NXdTNCdlVL?oc=5",
+          "source": "中国新闻网",
+          "published": "2026-12-18T11:25:41+08:00",
+          "summary": "强化实干担当 开创高质量发展新局面——党的二十届五中全会精神宣讲活动在澳门各界引发热烈反响 中国新闻网 学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲 中国青年网 中共中央党校副校长公开谈习和茅台酒 惹议 大纪元 中央宣讲团成员到政府综合服务中心调研 Sohu 李家超：香港需要自我完善、自我革新的勇气--大湾区频道 人民网",
           "summary_zh": ""
         },
         {
@@ -165,7 +156,7 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GWEZEWjh0ZmlkQ243U0puMUtkX0tabUdFVjNlaExaSDJHUkhyNHcxSVQ1MTRFbjN4QTJWcGtqU3ZSNW1kTEw1aWJERkxORWNOU2Y0VENmY1Fhdw?oc=5",
           "source": "上观新闻",
           "published": "2026-12-18T10:39:00+08:00",
-          "summary": "中央气象台发布暴雪橙色预警、冰冻黄色预警，湖北、湖南、江西等地有大暴雪，湖北局地有特大暴雪 上观新闻 九江部署低温雨雪冰冻灾害防范各项工作 凤凰网江西 今天夜间将迎降雪最强时段！出行要注意哪些，停运车票怎么退？ 中国日报网 中央气象台12月18日06时发布暴雪黄色预警 新华网 雨雪再度来袭，极端天气落区为何与前期“高度重叠”? 央视网",
+          "summary": "中央气象台发布暴雪橙色预警、冰冻黄色预警，湖北、湖南、江西等地有大暴雪，湖北局地有特大暴雪 上观新闻 中央气象台12月18日06时发布暴雪黄色预警 新华网 九江部署低温雨雪冰冻灾害防范各项工作 凤凰网江西 今天夜间将迎降雪最强时段！出行要注意哪些，停运车票怎么退？ 中国日报网 雨雪再度来袭，极端天气落区为何与前期“高度重叠”? 央视网",
           "summary_zh": ""
         },
         {
@@ -174,7 +165,7 @@
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlMEZKZ0NUWnpGcmN2SjNmV0FmbXlmTEhSMVJMU0VpOGtZdnNKei05akdPcHhGZmxpVWd3V09TSzMtNm9nTFctWVRnZnJwanc4bnJ2RmRkVHNZSGgtbU0yWFZn?oc=5",
           "source": "中华人民共和国最高人民法院",
           "published": "2026-12-18T09:20:38+08:00",
-          "summary": "“把知识产权保护送到产业一线” ——海南自由贸易港知识产权法院服务保障封关运作一周年答卷 中华人民共和国最高人民法院 海阔凭君闯——海南自贸港封关一年的八个奋斗故事 新华网 思想引航向海开放 宣讲聚力奋楫争先 ——“自贸港之声”主题宣讲活动综述 凤凰网 制度红利加速落地见效 光明网 跨境金融活水奔腾 封关新程动能迸发 新浪财经_金融信息服务商",
+          "summary": "“把知识产权保护送到产业一线” ——海南自由贸易港知识产权法院服务保障封关运作一周年答卷 中华人民共和国最高人民法院 海南自贸港封关一年：封关展新程 开放向未来 新华网 思想引航向海开放 宣讲聚力奋楫争先 ——“自贸港之声”主题宣讲活动综述 凤凰网 制度红利加速落地见效 光明网 笃行封关新程 深耕开放沃土 新浪财经_金融信息服务商",
           "summary_zh": ""
         },
         {
@@ -185,9 +176,27 @@
           "published": "2026-12-18T10:53:00+08:00",
           "summary": "江苏省气象台发布暴雪蓝色预警 紫牛新闻 雪还在下，大批南京人正在街头 新华网江苏频道 来南京这么久，还没正经看过一场大暴雪|暴雪|南京_新浪新闻 手机新浪网 南京连夜扫雪除冰 保障城市早高峰通行 央视网 江苏局部地区将出现大暴雪 Sohu",
           "summary_zh": ""
+        },
+        {
+          "title": "武契奇重新当选塞尔维亚前进党主席",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzbF83eHZ6dU1kWFBvR1lfSGtwbllnNU9WalZMaXhXblN4ZjdtRmhZVkM0QVZ6dHo2bGpfOGJHMTVEaXhIMmdtSy03eW0xVjltNGFPYkpuRlU5dUwydWNfTWZOS21BQW00?oc=5",
+          "source": "中国新闻网",
+          "published": "2026-12-18T13:41:04+08:00",
+          "summary": "武契奇重新当选塞尔维亚前进党主席 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
         }
       ],
       "ai": [
+        {
+          "title": "Artificial intelligence as assistive infrastructure for urban resilience",
+          "title_zh": "人工智能作为城市韧性的辅助基础设施",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xRUJxSTJpQlJZdUY2TGtSQzFyT3NoUnRyWGdDaVk0NnNqc2VUdV9DQVB2a2RyRXI1aG03cUFKSXpYWWpLY1VsREU5UnlGaC1tUnRJQndIQ3JlbVUwT1RZ?oc=5",
+          "source": "Nature",
+          "published": "2026-12-18T15:02:51+08:00",
+          "summary": "Artificial intelligence as assistive infrastructure for urban resilience Nature",
+          "summary_zh": ""
+        },
         {
           "title": "North Texas Democrat would create the Texas Department of Artificial Intelligence; files nearly a dozen AI-related bills",
           "title_zh": "北德克萨斯州民主党将创建德克萨斯州人工智能部；提交了近十多项与人工智能相关的法案",
@@ -198,12 +207,12 @@
           "summary_zh": ""
         },
         {
-          "title": "This Artificial Intelligence (AI) Stock Just Surged 20% in a Day. Buy It Before It Doubles in 3 Years",
-          "title_zh": "这只人工智能 (AI) 股票一天内飙升 20%。在三年内翻倍之前购买",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOGt5V0RndzE5QVdGelJWRVJNTlJHalV2YkxQVDJQQ2JGTVhuSVFMMzY3SFJDN3plMmpYMkV0aGdMLWxkQU5jMElmRDFjalU0SkVFTWlxT0QtNW52aUFQbnZmZXdxeThCdHN1RWRNYWp0S3BkaWJqVU1lOWFjVjlpQmFKLThrcDlkV3RabnpXOVpfLW5rOEh3WUVrMUxaSkJMX3lDRzJOMVpycWpiSzhNelNOVVBhU05FSDFRek9BeTJnZVBJanVWUWdxWE9uT0pGOE1LUzBGUQ?oc=5",
+          "title": "IonQ vs. SoundHound AI: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027?",
+          "title_zh": "IonQ 与 SoundHound AI：量子计算或人工智能股票是 2027 年更好的选择吗？",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMTdkTTJsUDNYY1FmXzh6UTIzQzdCYUc0QWR3ZkpBTUxrY1gtZ2o2bGlXTlF1dWJuQ09OcEM1N2NOUjBKNHNlc3VuSkR6bW54VzM0TXJHR2x3WXBocTF2V1h1OG13aVZKckhTVE5uMVZESnc2bjA0SHVHWFlpVkFyVXo5T2lFd1FFc0ZjWnltR0RUZy1WcnI3emZYMjBSS3U5em83X3ZCemhfOVBXTmw3RUxBRWMxMVM4M0xuTEFvbWdhLTg4enY2OWFkaGtUMVprUkFNMzhhQkJLY255czlibC0wSGNreUw3NFpObw?oc=5",
           "source": "The Motley Fool",
-          "published": "2026-12-18T04:45:02+08:00",
-          "summary": "This Artificial Intelligence (AI) Stock Just Surged 20% in a Day. Buy It Before It Doubles in 3 Years The Motley Fool",
+          "published": "2026-12-18T04:18:35+08:00",
+          "summary": "IonQ vs. SoundHound AI: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027? The Motley Fool",
           "summary_zh": ""
         },
         {
@@ -252,15 +261,6 @@
           "summary_zh": ""
         },
         {
-          "title": "IonQ vs. SoundHound AI: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027?",
-          "title_zh": "IonQ 与 SoundHound AI：量子计算或人工智能股票是 2027 年更好的选择吗？",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVnNNOWpzZTg2ZG1QMTdrbnlFVjgzUkFxRlVwZFdMS19iZ005bWh6UFhBS1NvSUR2X1FWRmZYN3BpUV9QUG53OHU4ZEE0WGFKc3pucnVDSW9raWVxRmwxNkRLMkFmdU9Ea1pUSE5rMnlhZUZ6bjlsX3lyOUY0NDZnX19zaklWWkxVYTI0cVMtQXVEem02STdjVUlRRVlhZzhieFpoSHozR0kzR2t4bmIxVlNHa2hXSmxxQzQxWQ?oc=5",
-          "source": "Nasdaq",
-          "published": "2026-12-18T04:38:00+08:00",
-          "summary": "IonQ vs. SoundHound AI: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027? Nasdaq",
-          "summary_zh": ""
-        },
-        {
           "title": "OpenAI turned 1 million potentially deceptive election images into cartoons",
           "title_zh": "OpenAI 将 100 万张可能具有欺骗性的选举图像变成了漫画",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2d3NjN5SVUtdHNHcjV4RlFIVkN3Wm8zSzRWU0JpOXpsUkdqN1pZMEFtZkhFVzZPMVhlMXN5QWRhb1pPdE1ta1VQRXExN0l4SWtfQVRsb0xCUlFMRXpQYjd6Sm9UQTZyZE40a0ctRkJndC0tQ3ZoSjBKY21BZms3NEx6OFRfbTNZTnZWZVZIemdENll3YWczN2hDWmRhVVdfTU1TU18tMV94Qk5pNmhMSllmRWIwcFAwd2VneDcyajR0WW8?oc=5",
@@ -270,12 +270,12 @@
           "summary_zh": ""
         },
         {
-          "title": "What Pilots Learned from Autopilot Could Change How Doctors Use Artificial Intelligence",
-          "title_zh": "飞行员从自动驾驶仪中学到的东西可能会改变医生使用人工智能的方式",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnhqZjF1Zm51T0VSMkdYYzFmTWQyNllLQnNuMmctSTR1U1h0SzFZUzJ0Q0VUaHBETEhZR1I4b2NNVENESUxGOFYtcVh1WlNzajZhU2NaWi1Xd0dBQkNMbzF2YU5haUdjaktjbGZEWm5NM21vU1ZlNDEzNEtVVlFSaGxOQnNBWldwbmxiLWZETG5GRVEzY1FMQTdHMnVwRDFlQy10VmM0eS1ncWVPZDFzQg?oc=5",
-          "source": "Harvard Medical School",
-          "published": "2026-12-17T20:00:00+08:00",
-          "summary": "What Pilots Learned from Autopilot Could Change How Doctors Use Artificial Intelligence Harvard Medical School",
+          "title": "AI doomsday fears have existed for years. In 2026, they went mainstream",
+          "title_zh": "对人工智能世界末日的恐惧已经存在多年。 2026年，它们成为主流",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON1VJSHJTanpwUW5qT3lIZ1F6eWc2VjMtbExaR05zYVBQczdIVDBFbFZwNU1vMzhQbmxuZ3FUOHhKUm11b2hXQ0Q3STVUOUNVbDZwOVdiR1pNcVlOQzFwLTFGTTJhUnZjeTJMcU52N2pLZS1TRGlockZSMkwwQW5qSmJkZlBsNV9SMk9fc0gwVUJSNnMyY0dqTWNGaHNmdXhKNDY4RGkxVQ?oc=5",
+          "source": "PBS",
+          "published": "2026-12-18T04:46:55+08:00",
+          "summary": "AI doomsday fears have existed for years. In 2026, they went mainstream PBS",
           "summary_zh": ""
         }
       ]
