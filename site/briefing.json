@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "morning": {
-    "generated_at": "2026-12-19T00:41:52.339125+08:00",
+    "generated_at": "2026-12-19T00:54:13.523604+08:00",
     "sections": {
       "worldwide": [
         {
@@ -10,16 +10,7 @@
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTFBfT0hEMm1WZ3dOWTlsbktlOTZHZGt6LUVHZ0NLZXBnUXo0aXhxdzRSZTRLTWpDcHM0REg3OEg1VThPd2ZQWkNBNklEQzJxYnRBYXQzUmpJVEJDU09CTnBjNVUtZmtfdlNnSjJqVjBuSEppUUc2NzlhUUpyb3dUZlBzdjRZa3UzVlJLYU56UzdzTk1oRTU1bk1PWFhmNzlwd3B4U3BsRTBObGdSSy1SQUZoV19MSWZGSHA5aldHSVZ0dF9i?oc=5",
           "source": "NBC News",
           "published": "2026-12-18T17:40:47+08:00",
-          "summary": "British PM Andy Burnham vows to work with King Charles to replace historic House of Lords NBC News Barons, Earls and Boris’ Assistant: The Dying Days of the House of Lords? The New York Times UK PM’s plan to scrap the House of Lords faces unusual palace response. What comes...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
-          "title_zh": "秘书长安东尼奥·古特雷斯告别“深陷困境”的联合国",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRmM5VG5CSC01ekxBZk1JMmVUWkxVQ2d3Q081UHdLMDlhd0hlWlVZMkN3VTMwT1RoUjVYeEFhWE5DOTBjX3YzV01td2ZqNzNZRE81akpZYjZMdjJjOE9xV3phbEdyelJndC1jTUlMMDZyTmRnQmhNdlR2M2NoR0FVQWQ4TVZYLW9CZVE?oc=5",
-          "source": "NPR",
-          "published": "2026-12-18T19:00:00+08:00",
-          "summary": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled' NPR From AI to global conflicts, Guterres reflects on a ‘decade of extremes’ UN News Departing UN chief Guterres blames big powers for war-ridden world Reuters Departing UN chief to AP: Deepening...",
+          "summary": "British PM Andy Burnham vows to work with King Charles to replace historic House of Lords NBC News Barons, Earls and Boris’ Assistant: The Dying Days of the House of Lords? The New York Times Burnham denies rift with King Charles III over plan to replace House of Lords New...",
           "summary_zh": ""
         },
         {
@@ -29,6 +20,15 @@
           "source": "AP News",
           "published": "2026-12-18T22:23:00+08:00",
           "summary": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says AP News Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire FOX Weather A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
+          "title_zh": "秘书长安东尼奥·古特雷斯告别“深陷困境”的联合国",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRmM5VG5CSC01ekxBZk1JMmVUWkxVQ2d3Q081UHdLMDlhd0hlWlVZMkN3VTMwT1RoUjVYeEFhWE5DOTBjX3YzV01td2ZqNzNZRE81akpZYjZMdjJjOE9xV3phbEdyelJndC1jTUlMMDZyTmRnQmhNdlR2M2NoR0FVQWQ4TVZYLW9CZVE?oc=5",
+          "source": "NPR",
+          "published": "2026-12-18T19:00:00+08:00",
+          "summary": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled' NPR From AI to global conflicts, Guterres reflects on a ‘decade of extremes’ UN News Departing UN chief Guterres blames big powers for war-ridden world Reuters Departing UN chief to AP: Deepening...",
           "summary_zh": ""
         },
         {
@@ -50,21 +50,30 @@
           "summary_zh": ""
         },
         {
-          "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
-          "title_zh": "智利消防队员引发了一场致命火灾。警察仍然问为什么。",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVVwendodlFwUFRiU25DY0ZibFJvRnY1VjFyb2p5VjA0RXdkc1NPQWx4bHNLTjB0eHlCRGN1N0JSQ0ZKU2d2S3k1dFNCSlNGS1BIWi1VQ2hLNU5YazNXV3NSX3pQTU8wSElHNnZ2cHpObUJTSnUxd0k1czFUdmZhdXJraHB2ck1UeGdwRnJaV3hOZw?oc=5",
-          "source": "The New York Times",
-          "published": "2026-12-18T20:25:59+08:00",
-          "summary": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why. The New York Times Chilean Firefighters Convicted of Starting Deadly 2024 Wildfire cwibc.co.id Chilean Court Convicts Seven Firefighters in Deadly 2024 Blaze Demokratis.co.id Chilean Firefighters Face...",
-          "summary_zh": ""
-        },
-        {
           "title": "2 prisoners saw through cell bars and escape jail with bed sheets in Belgium",
           "title_zh": "比利时两名囚犯冲破牢房铁栏并用床单越狱",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcWNNeENwdHdNOXJZVzlHY3FhQ0lYY0k1WGExWG5MdlJneW51WnBGeExQamdrUjhMckJ3Z3NKQTNuTFpqQjNKYnplZG91WU9TS2FGbXNCWXMtSzVjcFJ3TUI3R2ZrN1F0Rnc5b2xqQ1dmX2VNQndHWVlZanFfcmNrRnA0SUJyYlI4aDl1d0VmczQ?oc=5",
           "source": "CBS News",
           "published": "2026-12-18T20:53:47+08:00",
           "summary": "2 prisoners saw through cell bars and escape jail with bed sheets in Belgium CBS News Belgian Prisons Are Having a Bad Run With Escapes Newser Two inmates cartoonishly break out of Belgian prison with hacksaw and bedsheets Brussels Signal Police is looking for two prisoners...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+          "title_zh": "智利消防队员引发了一场致命火灾。警察仍然问为什么。",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVVwendodlFwUFRiU25DY0ZibFJvRnY1VjFyb2p5VjA0RXdkc1NPQWx4bHNLTjB0eHlCRGN1N0JSQ0ZKU2d2S3k1dFNCSlNGS1BIWi1VQ2hLNU5YazNXV3NSX3pQTU8wSElHNnZ2cHpObUJTSnUxd0k1czFUdmZhdXJraHB2ck1UeGdwRnJaV3hOZw?oc=5",
+          "source": "The New York Times",
+          "published": "2026-12-18T18:02:05+08:00",
+          "summary": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why. The New York Times Chilean Firefighters Convicted of Starting Deadly 2024 Wildfire cwibc.co.id Chile Convicts Seven Firefighters Over Deadly 2024 Wildfire Limapagi Chilean Firefighters Face Convictions for...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+          "title_zh": "日本宣布创纪录的国防开支，并告诉公民为冲突做好准备",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaV9IQy1BVk1FMXNGTGZNcVhoZ09ESmEwQmc0RU9FMnp0dlJha3BNUWc1TmhPLUk0VndiM05UZUdyUEJWUlNCb1NaT3Ewd2JNdThrc1RnOW82T2VQTjMxQ0RpY0dyamNXdEhaN3BONHFvX2lGX2t3WDlnSlFUSlNST1NKWlF1UjBuSHNrRzdOU1Axbm11SGJIR2ExUFo1QkFaeElHRHI2ek42NVVpLW5MamI5S1RXMV82STVNVzZn?oc=5",
+          "source": "The Guardian",
+          "published": "2026-12-18T20:20:00+08:00",
+          "summary": "Japan announces record defence spending as it tells citizens to prepare for conflict The Guardian With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion The New York Times Japan adopts security strategy to boost the country's defense capability and...",
           "summary_zh": ""
         },
         {
@@ -77,21 +86,12 @@
           "summary_zh": ""
         },
         {
-          "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
-          "title_zh": "日本宣布创纪录的国防开支，并告诉公民为冲突做好准备",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaV9IQy1BVk1FMXNGTGZNcVhoZ09ESmEwQmc0RU9FMnp0dlJha3BNUWc1TmhPLUk0VndiM05UZUdyUEJWUlNCb1NaT3Ewd2JNdThrc1RnOW82T2VQTjMxQ0RpY0dyamNXdEhaN3BONHFvX2lGX2t3WDlnSlFUSlNST1NKWlF1UjBuSHNrRzdOU1Axbm11SGJIR2ExUFo1QkFaeElHRHI2ek42NVVpLW5MamI5S1RXMV82STVNVzZn?oc=5",
-          "source": "The Guardian",
-          "published": "2026-12-18T20:20:00+08:00",
-          "summary": "Japan announces record defence spending as it tells citizens to prepare for conflict The Guardian With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion The New York Times Japan approves record defense budget after U.S. urges it to ‘pull its weight’...",
-          "summary_zh": ""
-        },
-        {
           "title": "At least six tankers hit near Hormuz as IRGC announces tighter control",
           "title_zh": "伊朗革命卫队宣布加强控制，至少有六艘油轮在霍尔木兹附近遭到袭击",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0xxajJyazI5OWllTVc1R2puTzVZc2VrOFdWa3A0MVVjVnlvSGFUS2RTN1RIY0Z1NVRNS1loSEpudmMxcnUwZ25PenVWU2g5bDEtcHBjajZqSlQzb2RhQ09nX0w1VzlPeGxaUmtVdTk2dXhCTzhYR2pUNTU0WDJSanJVVVlPRlpmMjdXTUowZkUyU2Q2X1V0eTFqWEJ3R2NscGtQLVN4UE1FOTBLcng2cQ?oc=5",
-          "source": "Euronews.com",
+          "source": "Euronews",
           "published": "2026-12-18T17:36:24+08:00",
-          "summary": "At least six tankers hit near Hormuz as IRGC announces tighter control Euronews.com Iran war live: IRGC warns of crackdown on ship-to-ship transfers of oil Al Jazeera Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats WSJ Iran hits at least eight oil...",
+          "summary": "At least six tankers hit near Hormuz as IRGC announces tighter control Euronews IRGC Navy warns of crackdown on ship-to-ship transfers of crude oil Al Jazeera Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats WSJ Iran hits at least eight oil tankers in...",
           "summary_zh": ""
         }
       ],
@@ -102,7 +102,7 @@
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VY1FOSFRUUFJwNVJvWFlTSjdVOTM1RE9LeGZoa1JzUERtYTJ1OVBwbjVmS1l0Y0RKSmZ3VmZqaTNjOHg3aW1UM3NsMVlVNjNTdGJZLS1hWmtFVUJmM3FzT1JGanA3MU5LajhDRFd6VQ?oc=5",
           "source": "东营日报",
           "published": "2026-12-18T16:19:00+08:00",
-          "summary": "近镜头｜习主席阐释全球能源共享富足的中国主张-新闻中心 东营日报 学习进行时丨习近平主席指引智能技术发展“以人为本、向上向善” 新华网 国际锐评丨引领全球增长与治理的中国担当 中国网新闻中心 时政微纪录丨习主席的迈阿密时间 新浪新闻 凝聚共识谋大势传递信心展担当——国际人士高度评价习近平主席出席二十国集团领导人第二十一次峰会 光明网",
+          "summary": "近镜头｜习主席阐释全球能源共享富足的中国主张-新闻中心 东营日报 学习进行时丨习近平主席指引智能技术发展“以人为本、向上向善” 新华网 国际锐评丨引领全球增长与治理的中国担当 光明网 时政微纪录丨习主席的迈阿密时间 新浪新闻 G20峰会突出能源“关键作用” 中国主张引关注 中国网",
           "summary_zh": ""
         },
         {
@@ -111,7 +111,7 @@
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbXRtVDBET2lBUkdjQnl4X21lU3FQdHgwVEhjc2dhbEgzckZpQ29OYlZGNnZ2SlZTWldqZ1ZrRFlaUWxCRjVqbUl2VUUyM21IeGdSOFFTVFRra2pxd2g0QkZVOEIyZUNrcW5HaDVyOEpNdFZOWThYNlRMb1pJR2NKbFpOTXhqY2I1WEg3QjdR?oc=5",
           "source": "新华网",
           "published": "2026-12-18T23:42:23+08:00",
-          "summary": "第一观察｜部署明年“三农”工作，总书记强调持续筑牢基础 新华网 中央定调！2027年“三农”工作这么干 光明网 【央视快评】强化重农意识 厚植爱农情怀 提高强农本领 央视网 视频丨从“稳住”到“筑牢”的深层转向 三张图读懂中央农村工作会议 凤凰网 解读｜中央农村工作会议：守护“舌尖上的安全”，高标准农田建设向建管运并重转变 ThePaper.cn",
+          "summary": "第一观察｜部署明年“三农”工作，总书记强调持续筑牢基础 新华网 微视频｜千里沃野向“新”而生- 中国日报网 China Daily 【央视快评】强化重农意识 厚植爱农情怀 提高强农本领 央视网 数说“十五五”开局之年“三农”发展新成效 新浪财经 中央定调！2027年“三农”工作这么干 光明网",
           "summary_zh": ""
         },
         {
@@ -151,15 +151,6 @@
           "summary_zh": ""
         },
         {
-          "title": "王毅同塔吉克斯坦外长穆赫里丁会谈",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYW45U1lYRkp6OFc0QlAyaktoM0hxeFg4cENzMHNrNFdwc2JmeUk1VDE5cU8xd1NVbWlPbnhhUm9zQ1ZaY0puWVpORTVrblhET0xSZUFrSlMzenhuNFhVUXpIaTNLUkw5R2h6eFN1REJrS3JPRzVMSjd2a3lvakY0WHJocldzVk0wOXMtNWdXREVDM3dZbFZkbVVR?oc=5",
-          "source": "新华网客户端",
-          "published": "2026-12-19T00:18:01+08:00",
-          "summary": "王毅同塔吉克斯坦外长穆赫里丁会谈 新华网客户端 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
           "title": "国产超大直径海底隧道盾构机“甬安号”长沙下线",
           "title_zh": "",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41d0JpNkRKQU5iNGFpTnVJUW5qZ0k3ZUNkOUhaTF9USzctSGg3dl9kUkJlWmk5V2FfVWJBLXFTZzN2OUpQRGo1Nm9JaDltX09pdEhoY1h1M1NTZWZRcTdlY3FEYzM2VDBXbERPbHdIeG1lbmtPd0dGS09KWU5uVnM?oc=5",
@@ -169,21 +160,30 @@
           "summary_zh": ""
         },
         {
-          "title": "力量前置，物资直达！应急管理部门全力应对低温雨雪冰冻",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNelNqWUd3QWVUYmNmbkplUC1JZ2tMY2NnbTVlQlJPcU5EdWRBcFk1VkZPMGxxSk1ub1lWMEhUdVlNYnBkOWstUGlxejZaUmRqeFFYZzBQU2RSZGR0T3BPaWxQbFlGLXlxbTc4SHFHcVk0dkd4S2tHdG5UV3BWWUpOaGlsQkNZLUtw?oc=5",
-          "source": "Sohu",
-          "published": "2026-12-18T16:06:00+08:00",
-          "summary": "力量前置，物资直达！应急管理部门全力应对低温雨雪冰冻 Sohu 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
           "title": "王沪宁会见中国宋庆龄基金会第九届理事大会全体代表",
           "title_zh": "",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9icE5uUGY5bEpSNVhNVlh0cnY3NjBpM1JESEtPc1V2cUZ6X1F5cUgtODFuZmtoZUNKYjNsN1R4ZDh5U1R1NGpnVkxKdmhJYlpYemFWMEh6RWhqbmtjRjFGYWo2Y05sQXROOWx4OTNESDg?oc=5",
           "source": "中国之声",
           "published": "2026-12-18T15:15:10+08:00",
           "summary": "王沪宁会见中国宋庆龄基金会第九届理事大会全体代表 中国之声 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "中央气象台暴雪、冰冻、低温、大风预警齐发，安徽湖北湖南等地有大暴雪",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhUjNjS05xeWw4LUhmamtPQ2xLNjhqYnh4bFdRZVpGUVV4eG4zVjFrZ2FWelNBTEVIeFp5WEFmQUdhOFIzNjJKVmRQeWtfN3VSTG1GNlhsSjBxV04zQTBxTk9TNVFrUVlPSzR5WHlaZVBtQQ?oc=5",
+          "source": "京报网",
+          "published": "2026-12-18T18:55:00+08:00",
+          "summary": "中央气象台暴雪、冰冻、低温、大风预警齐发，安徽湖北湖南等地有大暴雪 京报网 交通运输部：启动低温雨雪冰冻一级防御响应 重点地区非必要不出行 央视网 焦点访谈｜各地多措并举应对冰雪考验 保畅保供保民生 光明网 武汉等地“暴雪之后又迎暴雪”，新一轮降雪天气强度会再次刷新降雪记录吗 凤凰网 低温、冰冻、暴雪，中央气象台三预警齐发！江西局地有大到暴雪 新浪财经",
+          "summary_zh": ""
+        },
+        {
+          "title": "封关一年，海南国际旅游消费中心建设加速推进",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCNVd6MWE1QW1EdEtfWjFjOERfRFhncV94Rm1KZDN1THN4amQ3UzlvMk5KNmJSRE9QLW5xLTJxTDhKblJWdm1seWd1ZHdGNzU2RGlhNjVndUtnOGVxVkRtNGhKN3JzUUh4aFo3R0FWaUE2amk0RTMxOW1CMkM?oc=5",
+          "source": "中国日报网",
+          "published": "2026-12-18T22:24:05+08:00",
+          "summary": "封关一年，海南国际旅游消费中心建设加速推进 中国日报网 海报丨数读海南自贸港封关一年“成绩单” 新华网 海南自贸港封关一年：开放一线看红利 封关运作见成效 中国青年网 思想引航向海开放 宣讲聚力奋楫争先 ——“自贸港之声”主题宣讲活动综述 凤凰网 2026年自由贸易园区发展论坛在海口开幕- 中国日报网 China Daily",
           "summary_zh": ""
         }
       ],
@@ -199,7 +199,7 @@
         },
         {
           "title": "Artificial intelligence scaling competes with the clean energy transition for critical minerals",
-          "title_zh": "人工智能规模化与关键矿物的清洁能源转型竞争",
+          "title_zh": "人工智能扩展与关键矿物的清洁能源转型竞争",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16WlNCUU1oY1lMODVJc1VkaU1vOGRPZHI3X2dOQnJmSktJZ3FJX3JTVkxFRUdqNlhjR25iRFVRRmltOVNSQlFnQ1Z0bGM1R05NbVVDbTA3VHMzMFBDeTdF?oc=5",
           "source": "Nature",
           "published": "2026-12-18T19:38:49+08:00",
@@ -262,7 +262,7 @@
         },
         {
           "title": "Xtrackers Artificial Intelligence and Big Data ETF declares semi-annual distribution of $0.2111",
-          "title_zh": "",
+          "title_zh": "Xtrackers 人工智能和大数据 ETF 宣布半年度分配 0.2111 美元",
           "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQXFIdHRsT19kQ1BERWw1U1RIaEI1WE1RRm5wc1dUd3Z4cDUxZVR4b0EtSmdiRDJEY1NVc3QxaHk3NEhxVUVxeFl4RmdtTkxPaThmWmFtQUNueGwwcktCcGY1ZFBnUmx0VkV6anZOWmg1SUhCU2YxSzhyalZsVU5KQWJjanAybGg3QkstVTMtRVBfYXJIQkdPa0tsRDgwX2tHbmVXbC1tWUdmTHMwWEkySFNvQzFXNFJ1cTlOSGc3UXJlSUpmYVpFQWJnMHVZdXdhYlk5T1JfemJfSHRFN25tX2pOUm4wbDZiUWZtdTVn?oc=5",
           "source": "TradingView",
           "published": "2026-12-18T23:09:54+08:00",
