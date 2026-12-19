@@ -1,389 +1,108 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "morning": {
-    "generated_at": "2026-12-19T14:53:07.979092+08:00",
+    "generated_at": "2026-12-20T00:01:26.687154+08:00",
     "sections": {
       "worldwide": [
         {
-          "title": "Hopes fade for survivors of India coal mine blast with 42 dead",
-          "title_zh": "印度煤矿爆炸造成42人死亡，幸存者希望破灭",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-19T14:08:14+08:00",
-          "summary": "Hopes fade for survivors of India coal mine blast with 42 dead Reuters Death toll at explosion-hit coal mine in eastern India rises to 42 AP News ‘I want my brother back’: Families of missing Indian coal miners despair Al Jazeera India coalmine explosion kills 42 as toxic...",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "title_zh": "罗马尼亚指责俄罗斯在北约国家水域袭击三艘货船",
+          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-19T23:05:05+08:00",
+          "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
           "summary_zh": ""
         },
         {
-          "title": "Burnham denies rift with King Charles III over plan to replace House of Lords",
-          "title_zh": "伯纳姆否认与国王查理三世在更换上议院的计划上存在分歧",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVFJRbTZSN0RmVEJzOV9PQ25La0R2enRkMGpZWEdIazU3SWpXaXNqd0ptaXJvdldvMTVNVl9BQTdQMGhDMF83bGpHbVRzZkFFczczZjRDYzFQZDZWZXBOSW5ZQTMtUDhhXzlXazhlYmcxMVk0aGcwWDNkek5QbFYwQjhCOXJiUC11NGI3X01YUmpIeFpVSlljRWlUUVlFbEdFRlJ4YWliLVk?oc=5",
-          "source": "AP News",
-          "published": "2026-12-19T00:17:00+08:00",
-          "summary": "Burnham denies rift with King Charles III over plan to replace House of Lords AP News The UK’s House of Lords Survived Centuries. Is This How It Ends? The New York Times After 700 years, UK House of Lords faces the axe ABC News & Headlines – Australian Broadcasting...",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "title_zh": "Luigi Mangione 因杀害医疗保健首席执行官而被判处 35 年以上监禁",
+          "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-19T07:54:54+08:00",
+          "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
           "summary_zh": ""
         },
         {
-          "title": "Japan approves sweeping overhaul of its security policy",
-          "title_zh": "日本批准对其安全政策进行全面改革",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3FrYV9ScnJoOFk5ZGVRTHpIajU4bWJBM3QxS05EMUNnN01qZDZSWXJOQjhqbll0dmM0c2RGbGt4dFFSUlJUaEdlUzhsa2FicUFuSWd5b2d3a0xPYzZod241MzlvM0ZGX0FMUWZVVGx2eDZKenY5VFUyU3BGOGtBbmdKNmM4QVZQUWZBeEJSX0tNU0x6Y29OenN1ZGhJWDVjQl9Bcw?oc=5",
-          "source": "The Japan Times",
-          "published": "2026-12-19T09:23:40+08:00",
-          "summary": "Japan approves sweeping overhaul of its security policy The Japan Times Japan approves major defence spending boost in response to 'strong sense of crisis' BBC With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion The New York Times Japan’s prime...",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "title_zh": "俄罗斯称乌克兰袭击了俄罗斯通往克里米亚的桥梁",
+          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-19T13:13:33+08:00",
+          "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
           "summary_zh": ""
         },
         {
-          "title": "Magnitude 7.2 earthquake strikes off northern Japan",
-          "title_zh": "日本北部海域发生7.2级地震",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWllVSVp4RkNZRzE4cnozU1VNelVEZldlYkJvRkY4bnJVdTBQbUxiam8zd0w0SWFvdEozNThVbmdScnN2UmhBalN3YVFVWkJFR1Y0VG9MTnM0YXRUOWZpdXdiOTQ2MWNvblB5bjdHNXFoTXR1czc5eGNFWEJqY1hMSWpzMFMzYXVJVG1SemJ4WQ?oc=5",
-          "source": "Euronews.com",
-          "published": "2026-12-18T22:50:55+08:00",
-          "summary": "Magnitude 7.2 earthquake strikes off northern Japan Euronews.com Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire FOX Weather Earthquake strikes off Hokkaido in Japan with no tsunami danger qz.com Japan warns of possible major...",
+          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+          "title_zh": "悉尼将于 2027 年主办威廉环境地球挑战奖",
+          "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-19T21:01:23+08:00",
+          "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
           "summary_zh": ""
         },
         {
-          "title": "UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon",
-          "title_zh": "联合国批准缩编驻黎巴嫩近50年维和部队的条件",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcC1SSDh3dGE3Nm1uTldwejA5eTYteGJUR01rdjJYX19kTTlQbTV5VXNCd3JVbmUwbUthTDZyX3NWYUtZT215RkRlWHFqU0h1RXpjVmdfSWdNdVR2bFZ1V2sxT29mdmp6ako4MnA5VjVQMk9aVFVjakJsNlNwMnFMTnc4cDc4UHpubmNOWlJLakk3UWlWMkltTi0xeklWLWREYkd0WFUwVkNCQ18zemllOG1lOUF2b1Z6OU92Tw?oc=5",
-          "source": "AP News",
-          "published": "2026-12-19T07:42:00+08:00",
-          "summary": "UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon AP News Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal Al Jazeera U.N. approves conditions for the drawdown of the nearly 50-year peacekeeping force in...",
+          "title": "US says thousands of Somali refugees could be deported",
+          "title_zh": "美国称数千名索马里难民可能被驱逐出境",
+          "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-19T15:27:23+08:00",
+          "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
           "summary_zh": ""
         },
         {
-          "title": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
-          "title_zh": "柏林会谈后八个国家呼吁停止对商业航运的袭击",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-19T01:33:43+08:00",
-          "summary": "Eight nations call for end to attacks on commercial shipping after talks in Berlin Reuters Miliband warns US against renewing hostilities against Iran The Guardian Germany calls for 'safe sea routes' amid Ukraine, Iran wars DW.com Germany hosts European and regional powers to...",
+          "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+          "title_zh": "法律专家称，即使有新法律，爱泼斯坦新文件的发布也面临不确定的道路",
+          "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-19T11:33:24+08:00",
+          "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
           "summary_zh": ""
         },
         {
-          "title": "EU pledges €60 million to Serbia after deadly factory disaster",
-          "title_zh": "致命工厂灾难后，欧盟承诺向塞尔维亚提供 6000 万欧元",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdG1ZYUlRelNHWjl4VUg5empUeHJvYVRmTkdqMUIyRzZBRjRWYkU2MklGQ0xHTFRUMVVtcEtkcjBNQXZRNVdrU2ttYkZPRjUwNUpVRzZQUlI4Q3RGbGZwLXJ1LTJERzNzOVR6emtPOEUxVXRZa2dTaGFsblI3YWx4bnpfNHNZMDdHOTdOWnpmUFB3SlgweUhxckxja19NazNFVHFuNkQxTWEtQXM5RHpHVndmU1hpQjY5UXc?oc=5",
-          "source": "Euronews.com",
-          "published": "2026-12-18T03:19:06+08:00",
-          "summary": "EU pledges €60 million to Serbia after deadly factory disaster Euronews.com Sabotage or no, the explosion in Serbia is all about Russia The Economist Serbia raises death toll from arms factory explosions to 16 people Al Jazeera Serbian Factory Blasts Fit a Pattern of Mayhem...",
+          "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+          "title_zh": "中国首映取消后，《沙丘》发行商为服装设计师的言论道歉",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-19T20:37:58+08:00",
+          "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
           "summary_zh": ""
         },
         {
-          "title": "Inquiry Doesn't Blame Attack at Bondi on Intelligence Failures",
-          "title_zh": "调查并未将邦迪袭击事件归咎于情报失误",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPajVOT3Y4Q3JiVS1CU0FfVjNaMU53bGlzWGRRRnAxcmRjeTlWZVlqVkxlWktoVVFZX1hHc294ZzNmWDZEWFdHTGhLdTRrTGRrOEtlSWxTcGpNcEhnRXdEaGpfOUYwYXl6b19HZFhzNVBxT0hhdXlkT19RUUYtRWwyMzJscGVUcEdxcWdXN1FocUhGMmlydlUyS1QtRlZGYm5ISENJ?oc=5",
-          "source": "Newser",
-          "published": "2026-12-18T08:54:00+08:00",
-          "summary": "Inquiry Doesn't Blame Attack at Bondi on Intelligence Failures Newser Australia’s antisemitism inquiry was sensible but will kindle culture wars Politico Australia's Bondi inquiry says attack may not have been preventable Reuters Australian antisemitism inquiry finds no...",
+          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+          "title_zh": "厄尔尼诺现象加剧斐济严重干旱，灾难状态扩大",
+          "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-19T12:47:47+08:00",
+          "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
           "summary_zh": ""
         },
         {
-          "title": "At least six tankers hit near Hormuz as IRGC announces tighter control",
-          "title_zh": "伊朗革命卫队宣布加强控制，至少有六艘油轮在霍尔木兹附近遭到袭击",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0xxajJyazI5OWllTVc1R2puTzVZc2VrOFdWa3A0MVVjVnlvSGFUS2RTN1RIY0Z1NVRNS1loSEpudmMxcnUwZ25PenVWU2g5bDEtcHBjajZqSlQzb2RhQ09nX0w1VzlPeGxaUmtVdTk2dXhCTzhYR2pUNTU0WDJSanJVVVlPRlpmMjdXTUowZkUyU2Q2X1V0eTFqWEJ3R2NscGtQLVN4UE1FOTBLcng2cQ?oc=5",
-          "source": "Euronews.com",
-          "published": "2026-12-18T17:36:24+08:00",
-          "summary": "At least six tankers hit near Hormuz as IRGC announces tighter control Euronews.com Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies CNN Iran war updates: IRGC says 2 tankers on fire in Hormuz, Houthis hit Jazan Al Jazeera Iran Widens...",
+          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+          "title_zh": "纽约悼念在地铁袭击事件中丧生的中国厨师梁杰才",
+          "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-19T03:55:02+08:00",
+          "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
           "summary_zh": ""
         },
         {
-          "title": "Ex-Philippine vice president accepts her removal from office and asks followers not to protest",
-          "title_zh": "菲律宾前副总统接受免职并要求追随者不要抗议",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWtTTU9iUzktbURXM2xZRG1Ic2dJYVNFOUl0WFRtVXdaU1B0MXFOTlhCWWV6SkRldS16MnlqdHZHY3ZMMUJIY0xVdGt2TGJyQ25LRzA2UW5Wd05jdEZBbldwMEF5Z0dTUGt2REJTSU50Y28ySDduYkpGdnlxQV9ibFVZeU4xS2ZjRzdoODg2UEFQcXdPZXk2ek9FNVZVLURT?oc=5",
-          "source": "AP News",
-          "published": "2026-12-19T02:11:00+08:00",
-          "summary": "Ex-Philippine vice president accepts her removal from office and asks followers not to protest AP News Sara Duterte's ouster removes frontrunner from Philippine 2028 presidential race, but family remains a force Reuters Sara Duterte: Ex-Philippines vice-president says she...",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+          "title_zh": "美国士兵押注40万美元押注马杜罗下台，被判犯有电信诈骗罪",
+          "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-19T08:12:39+08:00",
+          "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
           "summary_zh": ""
         }
       ],
       "china": [
         {
-          "title": "一见·“尊重”，G20迈阿密峰会上的中美互动",
+          "title": "【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1bklJRElvdEFzNGNaMzRoV1FYWE00TGl2RkUybG1MV1R5N243NThCc19ZcnltbVUzWVdEbkdqMm9KOGQ2ZDlGZkdxaHppTkJ5WmlPek9vNk9RWFY2OXhWRldEcGFDMFlkYllFWkE5ZWZIUQ?oc=5",
-          "source": "人民网",
-          "published": "2026-12-19T14:20:00+08:00",
-          "summary": "一见·“尊重”，G20迈阿密峰会上的中美互动 人民网 【Bilingual】习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）_翻译园地 北京市人民政府外事办公室 “一个践行人类命运共同体理念、同世界各国携手发展的中国” 人民日报 国际锐评丨引领全球增长与治理的中国担当 光明网 一见·“尊重”，G20迈阿密峰会上的中美互动- 中国日报网 China Daily",
-          "summary_zh": ""
-        },
-        {
-          "title": "2027年“三农”工作怎么干 中央农村工作会议划出重点",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcEQtNEhwSEVtQ0ZnU3NZSW1xRmRSRmlXT0MwaFZ1bHRRUHRZTUV3VGZ0ZWVDOWxMWkFpSmpublA4NXZINDhwYTZzenZTWVo4WGNYVWk0VmNSN1pVbU96S3JmZW54Q3NPMjdYLUQzTVc5Y0hsOXhmZS14OXgyQmtGRFFB?oc=5",
-          "source": "新华网",
-          "published": "2026-12-19T01:38:56+08:00",
-          "summary": "2027年“三农”工作怎么干 中央农村工作会议划出重点 新华网 划重点！2027年“三农”工作这样干 央视网 习近平总书记关切事｜沃野千里产业兴- 中国日报网 China Daily 中央农村工作会议在京召开 新浪财经 【央视快评】强化重农意识 厚植爱农情怀 提高强农本领 中国青年网",
-          "summary_zh": ""
-        },
-        {
-          "title": "春晚吉祥物善绵绵亮相 泡泡玛特星星人小羊款涨价至388元",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdW1iQWx4c1dUSmEyb0VjeEFfWFQ5LUYyaUFzWThqdTUyc0F6WU5TeExnVjl4Vnd5VEo5TnpNNFRIbFp4T0hMNEk5MXhnWGRIaFpYby1Oc2ZOQXRHcldXb1VpemFobHlZMGhPdFVSTTd1OUlFS3djckJ0V3ZXeUZsaU5R?oc=5",
-          "source": "手机新浪网",
-          "published": "2026-12-19T09:23:00+08:00",
-          "summary": "春晚吉祥物善绵绵亮相 泡泡玛特星星人小羊款涨价至388元 手机新浪网 总台2027年“大春晚季”文创产业生态合作计划启动 羊年春晚吉祥物正式亮相 凤凰网 一抹中国红再进阶！红花郎官宣春晚“绵绵吉祥 喜气洋洋”独家合作伙伴 新浪财经 星星人上春晚，泡泡玛特能反弹了吗？ 36氪 泡泡玛特星星人成央视春晚吉祥物，129元的小羊款盲盒涨至约400元 Sohu",
-          "summary_zh": ""
-        },
-        {
-          "title": "直击救援一线｜谢家岔村首批受灾群众入住板房 生活秩序逐步恢复",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qVzNBM1hDWVRFMzJ5a0tnckVZQXMyS2pyLXdTYXp2MWdzVG1vOVJnbHc1MWgxRVlYYUh4bFhaYnVoWE1DdlVWRU9vSGRoUGw2NEJYNnJaT205NG16T2NiUnVSQVBzZHNj?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02T1JqcTU0Vkt1aFF5RUoweEJkQ0Q0c0N4Z2hOWXlkWVdBcFBEMGZ0czBQV1o4V2hMY0hlMk1VYjdiWGgzV0NCM1NHTWxGQ3YwU2RfbldXTzRBVVdPTmlUV2oxVXVPN0pr?oc=5",
           "source": "中国新闻网",
-          "published": "2026-12-19T11:27:41+08:00",
-          "summary": "直击救援一线｜谢家岔村首批受灾群众入住板房 生活秩序逐步恢复 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
-          "title": "北京日报社区小板报｜考研加油，一战成“硕”！",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hbWhiWjFrQ2tQY191bDJiOEVQYkZGSVNmcDlIN0VJTTBrM1RKeU80SjZPdVg5Y09WOUlyTkNnVXhNQWRIQmVKMUExaHlSODE5eEcxaFVjQmVvT2JLRWc?oc=5",
-          "source": "京报网",
-          "published": "2026-12-19T07:41:41+08:00",
-          "summary": "北京日报社区小板报｜考研加油，一战成“硕”！ 京报网 浙江宣传：祝福你，不只是上岸 凤凰网 延长自习室时间、开设深夜食堂、发放“上岸锦盒” 首都高校暖心护航考研学生 新浪财经 2027年硕士招生考试开考，这些新变化值得关注 中国青年网 直击研究生考试首日 寒风大雪中的温暖护航 中华网",
-          "summary_zh": ""
-        },
-        {
-          "title": "封关一年，海南国际旅游消费中心建设加速推进",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCNVd6MWE1QW1EdEtfWjFjOERfRFhncV94Rm1KZDN1THN4amQ3UzlvMk5KNmJSRE9QLW5xLTJxTDhKblJWdm1seWd1ZHdGNzU2RGlhNjVndUtnOGVxVkRtNGhKN3JzUUh4aFo3R0FWaUE2amk0RTMxOW1CMkM?oc=5",
-          "source": "中国日报网",
-          "published": "2026-12-18T22:24:05+08:00",
-          "summary": "封关一年，海南国际旅游消费中心建设加速推进 中国日报网 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
-          "title": "学习贯彻党的二十届五中全会精神丨入耳入心、见人见事、求实求效——北京、安徽、四川、中央和国家机关组织开展多种形式宣讲活动",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMkRpT3k2RmNHUU5JcFJmQUJRZ1htYm0wSWhCTWU4Z19ZekZwYW0xWER6Vk5UZ2Q2RDZnOUhNbFlLZHhFdkxGcEl1WnNCZDZuWGVvTUNwRElPT0JMU3pybVozNTdCbjI0NWZEZkE1WS1KTXJWMEtLS0I2TFZrd29XcEVjQQ?oc=5",
-          "source": "新华网",
-          "published": "2026-12-18T20:47:13+08:00",
-          "summary": "学习贯彻党的二十届五中全会精神丨入耳入心、见人见事、求实求效——北京、安徽、四川、中央和国家机关组织开展多种形式宣讲活动 新华网 【学习贯彻党的二十届五中全会精神】基层宣讲形式多样 推动全会精神深入人心 光明网 入耳入心、见人见事、求实求效——北京、安徽、四川、中央和国家机关组织开展多种形式宣讲活动 中国青年网 【理响中国】新时代管党治党、兴党强党的四重逻辑及运行机理 凤凰网 州委宣讲团到芒市宣讲党的二十届五中全会精神 腾讯新闻",
-          "summary_zh": ""
-        },
-        {
-          "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNUtKYUJtOW9iTVlXWndyWTJtUnJFMkZhTFR4TU1jOTJONWpBdFhqeFRqMWFUVHF2RUZmVi1QNk12ajZWU2NfeTJkNU1lTmVLeUNGbFlpZE1VblBEMEZodHZzNWRnbXhnOHZUbHJicjlhZXh6SUYxY3E2d1hfbWc4STZUOWw3elgw?oc=5",
-          "source": "新华网",
-          "published": "2026-12-19T11:45:12+08:00",
-          "summary": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人 新华网 人民日报：濒死猪肉的合格证是怎么来的？ 凤凰网 四部门约谈哈尔滨市政府主要负责人 新浪财经 龙头企业上午收好猪下午收残猪 两套生意背后的真相 中华网 中国国务院食安办等四部门约谈哈尔滨政府主要负责人 联合早报",
-          "summary_zh": ""
-        },
-        {
-          "title": "感受科技惠民成果 携手共促发展 ；各国代表点赞这个研修班",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PVnVFTHFqLWhDSmFLM1VaRERTNTNDLUZPR2J0QmFrVnlING5fUDRiejI0RDBTd2M4cUZEZ19JY1V2b0xzTVhVUkcxUkpBajB3QnBJSm1ZaFpoZUZ6UDBLbzRmUFBkRTcyYjI2eFRn?oc=5",
-          "source": "中安在线",
-          "published": "2026-12-19T09:23:00+08:00",
-          "summary": "感受科技惠民成果 携手共促发展 ；各国代表点赞这个研修班 中安在线 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
-          "title": "中央气象台继续发布冰冻黄警！湖南南部、福建西北部等地有冻雨或冰粒",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWVJxY0RWbzNGVWNLNmtNRFNDMVBuajF5Y3NIQ1F3QlpKd2pfc2tqMkcyUGtrQnoydXp5aVF3NTZWVDdLN1gxZFB6RHVOSklmUE9RcXFkWWpsSVhVcXFTR1IwNXh2NmlyWHZIeEd4SnpkLUlMTFc4T0FxS3pLcWpVLQ?oc=5",
-          "source": "北京日报",
-          "published": "2026-12-19T10:23:40+08:00",
-          "summary": "中央气象台继续发布冰冻黄警！湖南南部、福建西北部等地有冻雨或冰粒 北京日报 焦点访谈｜各地多措并举应对冰雪考验 保畅保供保民生 光明网 城事｜新一轮暴雪：全国气温持续偏低，湖北预报图冻成“黑紫” ThePaper.cn 武汉硚口公安浴“雪”奋战，守护群众平安出行 凤凰网 今天夜间将迎降雪最强时段！出行要注意哪些，停运车票怎么退？ 央视网",
-          "summary_zh": ""
-        }
-      ],
-      "ai": [
-        {
-          "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-          "title_zh": "ChatGPT 的起源故事“Artificial”是今年最有趣的恐怖或最恐怖的喜剧",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6QWRhX3VVTFl2TEdyVnZvUlVsUVk4Zl8wbVJ0M2g0OFFaNkRXVmpiQWdpMFJKM2ZBUjBMRVJUNGU5SGZjekVUN1lFZjJSOE50U2FSeDNFWVdVd0dQTmlmcUY5Z0ZvUlJobjQ2THZZSlZoMXlpX2M1emRoSGZmdw?oc=5",
-          "source": "NPR",
-          "published": "2026-12-18T22:01:47+08:00",
-          "summary": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy NPR",
-          "summary_zh": ""
-        },
-        {
-          "title": "Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes",
-          "title_zh": "基于图像处理和机器学习的人工智能模型，用于预测八种桃基因型的叶面积",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5ZzNpZldlSVdUU2dhU0N1eDNTT3hFdERlZjM3RVR4TUI0Tk83b1ozNGU5T3pBTkFTTWlFOUFGM2NpUGFpYnRvSm9sVlptZF92a2d4QTJOWDlfM1Q2TzZ3?oc=5",
-          "source": "Nature",
-          "published": "2026-12-19T12:38:57+08:00",
-          "summary": "Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes Nature",
-          "summary_zh": ""
-        },
-        {
-          "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
-          "title_zh": "《华尔街日报》讲述了今年最大的新闻故事，从人工智能到伊朗战争，再到美国建国 250 周年",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5",
-          "source": "WSJ",
-          "published": "2026-12-19T04:04:00+08:00",
-          "summary": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ WSJ",
-          "summary_zh": ""
-        },
-        {
-          "title": "York Students Explore Readiness for Artificial Intelligence",
-          "title_zh": "约克学生探索人工智能的准备情况",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEMtMkFkRTI2eUJJdjZRZzc5Ylota2lFbXJSNjZ6SHhidHRoM1JSemNCWGlZaHF3MGJPanhDaXZqNC1RY0JudkYzUlFfY2xDZUs4bXd3Zl9GUWpKRkdQamdjZ2VGWVpncnZsQUpzVEJHbktRaE5PVndDaExtYmpRYzlFNWZvRTRRU1hpUEhOVmdXQ01O?oc=5",
-          "source": "York College",
-          "published": "2026-12-19T06:15:44+08:00",
-          "summary": "York Students Explore Readiness for Artificial Intelligence York College",
-          "summary_zh": ""
-        },
-        {
-          "title": "15 Artificial Intelligence Companies in Barcelona",
-          "title_zh": "巴塞罗那 15 家人工智能公司",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVRCQ1J5bElWdkNCVVpYTlZLVl9fbFFmMHB4QW9Sel9SalpXUW8wSkNmN1J5RUs2R0JPaXVDRng0WFhsRU9Bc0c4WjRjSndncmFXRE85aDlkdzBRZlFTXzY3c0VSbDllRHpya29mOHJyZWozZUpEODl0NXM4Q3dSLWpCekg?oc=5",
-          "source": "Built In",
-          "published": "2026-12-19T05:14:50+08:00",
-          "summary": "15 Artificial Intelligence Companies in Barcelona Built In",
-          "summary_zh": ""
-        },
-        {
-          "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services",
-          "title_zh": "Amazon Bedrock 上推出 GLM 5.4 |亚马逊网络服务",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5",
-          "source": "Amazon Web Services",
-          "published": "2026-12-19T03:10:24+08:00",
-          "summary": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services Amazon Web Services",
-          "summary_zh": ""
-        },
-        {
-          "title": "Green Bay Public Arts Commission opens survey on artificial intelligence in public art",
-          "title_zh": "绿湾公共艺术委员会启动公共艺术人工智能调查",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWJnQkgxUEIydUpjdVlFLVF0LXZUekJVY0ZDTXZqY1N4X2hGMnFqb25SZS1TN2RFOWRYZ2lwU2t2RXlnWlZJOUdXRzcwRldpNC1VTTdHVGFGbVNmeUI2VXF6ekpUQ0hFYkZRT2M1NXZNbjAwdmtuWE01NHphcS1ZM2NnSTRUZG9LaURsRE5fQlpjNUsxeU9pSngwaVRxOHJvWlRBbWR5d20tNURxaENXWkxoYw?oc=5",
-          "source": "WBAY",
-          "published": "2026-12-19T03:27:00+08:00",
-          "summary": "Green Bay Public Arts Commission opens survey on artificial intelligence in public art WBAY",
-          "summary_zh": ""
-        },
-        {
-          "title": "New Jersey governor proposes artificial intelligence safety framework",
-          "title_zh": "新泽西州州长提出人工智能安全框架",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOejZfSGtPd1lXYjRWRkVTOWo1OWNtOHB2TEM1RnlpZ05rQ3ptQ0tLZ0pXbHcyY0FqZVduS1o4MEZVYi1PZng2WFlyNmJNUzM0aE9ucXhWSWdIaVF6V1pwQWMwSFpSaHFMcEk0bFJIVjFydlF5M1lMb1JlTzRmdXZjck1XZXl4UVlodGpmRVFtU0E4VlZWamMyeTJDWWxKUXFh?oc=5",
-          "source": "SC Media",
-          "published": "2026-12-19T09:41:52+08:00",
-          "summary": "New Jersey governor proposes artificial intelligence safety framework SC Media",
-          "summary_zh": ""
-        },
-        {
-          "title": "Genre Keyword: Artificial Intelligence (Uruguay)",
-          "title_zh": "类型关键字：人工智能（乌拉圭）",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkx2SnFnaWxwcU1UUEUzUVRIeDVOajNBRHJFMmNrMHRDM25yZVBfX3c4UUs4X0pvSFVWaUVmbURud0VZMXpQd3J4cFpPVGx4TkFQVGJnTUs4ZkNnTFVXLVROQmZ0XzBUZnVPWTh4clJqLUdyY2l2TnprN1h5MmRtSm9GQm0?oc=5",
-          "source": "Box Office Mojo",
-          "published": "2026-12-19T12:11:29+08:00",
-          "summary": "Genre Keyword: Artificial Intelligence (Uruguay) Box Office Mojo",
-          "summary_zh": ""
-        },
-        {
-          "title": "Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence",
-          "title_zh": "乔治城发布受耶稣会价值观启发的新原则，以帮助驾驭人工智能",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlE0M2ZnWno0SzExRk1HOURxVTNvaDhLWW5CNzdZaWdZSjhFZDkzczZuZGVZNURoNTZsS0V0UkNJdFF1RXhKblQ2Ull5WS0yQThkTlJTM0d3UDU1YnJBbllyRjlBRndrT2d0ai1CeFZIUTRsWFdReGtjaUx6RHM4NnJ2dVViSTB6cTd2Mzl4cWZFS0xfTGNoN2VRYk5kSzJRWXE2bnB5Q0cxSS1ZUE9mUXRsa0dfNG41UklZSnd1MXdlVnI1LTU0cHVZTFdsc1E?oc=5",
-          "source": "Georgetown University",
-          "published": "2026-12-19T00:32:19+08:00",
-          "summary": "Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence Georgetown University",
-          "summary_zh": ""
-        }
-      ]
-    }
-  },
-  "evening": {
-    "generated_at": "2026-12-19T23:48:14.323192+08:00",
-    "sections": {
-      "worldwide": [
-        {
-          "title": "China pulls first screenings of ‘Dune: Part Three’",
-          "title_zh": "《沙丘：第三部分》在中国首映",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQUlocE9wVWxaOTZvb0NHRE1LekRESWltbnZETmVQME9MMnVMYjRsc05yM2RRcGVVQ2hHcHplUGs1Q25tT3dMYTVKZzVwZkNhN19lcVBXMVFMVmFQMjBkVkY2Z2FwdU9zUTd1bkRPX05YNUhFQWwxYlNob3A5R0hkOENDTmc?oc=5",
-          "source": "Financial Times",
-          "published": "2026-12-19T19:39:02+08:00",
-          "summary": "China pulls first screenings of ‘Dune: Part Three’ Financial Times Dune distributor apologises for costume designer's comments after China premiere cancelled BBC Here Are the Dalai Lama Remarks That May Have Canceled Dune: Part Three’s Chinese Premiere Yahoo China cancels...",
-          "summary_zh": ""
-        },
-        {
-          "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
-          "title_zh": "法国各城市加强防御，担心新的骚乱可能会扰乱圣诞购物",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-19T22:24:21+08:00",
-          "summary": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping Reuters Retailers fear shopping disruption as France braces for pre-Christmas protests CNN France deploys police nationwide ahead of cost-of-living protests Al Jazeera France deploys 70,000...",
-          "summary_zh": ""
-        },
-        {
-          "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-          "title_zh": "饱受抗议和财政危机困扰的法国获得选举年预算",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFWMkdYMjEzUmhkVlVRcWo3MGhMSEp1enBtNWZMamZFUUlrT1VsNVVlRUxlT1VUZ3pPUGE1N2lzZVRYdkdlWmxOelNIUndicTI0TnNDRVp4Tmd3NjBVVmRwbG5Pc3VfUHhpalRnQjA2TUR2TFg5a3ZTV3p2dXNOWEZJTXlydi04R2c?oc=5",
-          "source": "The New York Times",
-          "published": "2026-12-19T22:13:35+08:00",
-          "summary": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget The New York Times France passes 2027 budget, Macron's last, ahead of presidential vote Reuters France Gets a Budget as Lecornu Clears Final No-Confidence Votes Bloomberg French government passes...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Ukrainian Drones Reportedly Target Major Russian Helicopter Plant in Rostov-on-Don",
-          "title_zh": "据报道，乌克兰无人机袭击了顿河畔罗斯托夫的俄罗斯主要直升机工厂",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcVFwY0xRdUtvNndYTnNvZFg2aWdfN3FSNXMzMlBlRGFndUtwTGVrM0FYWEdncnI1bktuY0ZXMGFwODFiamtWdkxubEJzVi1kQm1vcjJfTWJid3huWWRYLXQzcFprWXZHeUxMcHQxWF9Bc0tjamJkZmRGWDRrYm9GelhvZXA3anRDVDRrNFVSbDlVWWZ3U0ZkTE9yWHMzaUVvNTJZaGZ4UlhEX1FsejF0Z2VmVjllUXpKUzlNTWV3OGVXSjJaWnhr?oc=5",
-          "source": "The Moscow Times",
-          "published": "2026-12-19T18:29:41+08:00",
-          "summary": "Ukrainian Drones Reportedly Target Major Russian Helicopter Plant in Rostov-on-Don The Moscow Times Smoke seen near aviation plant in Russia's Rostov Oblast amid Ukrainian attack The Kyiv Independent Drones Hit Russia’s Rostvertol Helicopter Plant After Strike on Ilsky Oil...",
-          "summary_zh": ""
-        },
-        {
-          "title": "These widows lost nearly everything. They want to ensure that never happens to others",
-          "title_zh": "这些寡妇几乎失去了一切。他们希望确保这种情况永远不会发生在其他人身上",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BU1Q5aG1RcHNpTV9XTlgzb3ZmMU45SVhTQi1TSnFMbFRVWWVHUFZYNGswT1dJQlY3X3dURVlyYkJxblR2VzR4Q2NJQU9KTmxUOEJ4ek1Bb1NzM0NVMmREZlZIWkU3MklRWFAzelo1Y0ZEZw?oc=5",
-          "source": "NPR",
-          "published": "2026-12-19T19:58:09+08:00",
-          "summary": "These widows lost nearly everything. They want to ensure that never happens to others NPR See more headlines & perspectives on Google News",
-          "summary_zh": ""
-        },
-        {
-          "title": "Ukraine charges suspect in Kyiv car bomb that killed a military commander",
-          "title_zh": "乌克兰指控涉嫌制造基辅汽车炸弹炸死一名军事指挥官",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5",
-          "source": "AP News",
-          "published": "2026-12-19T22:01:00+08:00",
-          "summary": "Ukraine charges suspect in Kyiv car bomb that killed a military commander AP News Ukraine charges suspect for car bomb that killed military commander in Kyiv CBS News SBU formally identifies suspect behind Kyiv car bomb attack that killed 3 military servicemen The Kyiv...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
-          "title_zh": "意大利兰佩杜萨岛一艘船沉没，造成至少15名移民死亡",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOem40ckFZNFBabjNNdFhBUy1IR1o1dzNiYVh0VzMtZDVHSHpIUjRqY2pMR0h6MUlkN2JqbHRLcE92MlJjdUNsaG93dkVSTHV4cmp4VVl5NWRQMEVQOWZsLTYxY1Iya2pYTlAxR2h3NkxqbEduMnpJN0g5RHd3TXhrby1xeXhwVGlGYXpGWk5hOTgyOXUtUVFwVllwX3BwSVlL0gGmAUFVX3lxTE9paTVZOExIeFNsVi1xbG9PTi1MUGRJVjBVV0t5ZVEtVlFSQ2ZCZnJYZWhhTDVyQThXbmd0bEpKcms4U1VEc0dtdE1FYzhVN3dSSDJuZDI2ZlRMLXY3LU0wTFl4NXY4S1ljRkhrc1ZqLWx2NXBRZHkxOXpMd01aUS1WRUgxcVNUQWZ4VkYzVTY2RmVnZlNTWGR5Q2RBY2V1MF9jWWdtNFE?oc=5",
-          "source": "Al Jazeera",
-          "published": "2026-12-18T23:52:33+08:00",
-          "summary": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants Al Jazeera Girl wearing ‘Hope’ t-shirt among 19 killed after dinghy hits rocks near migrant hub Lampedusa CNN Death toll in migrant shipwreck off Italy rises to 19, including 9 children AP News At least 15 migrants...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
-          "title_zh": "也门胡塞武装称他们的目标是沙特阿拉伯各地的能源设施",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-19T05:33:27+08:00",
-          "summary": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia Reuters Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region Reuters Houthis Claim Attacks on Two Saudi Oil Refineries Crude Oil Prices Today | OilPrice.com 'Riyadh is safe,...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
-          "title_zh": "土著那加部落首次将祖先遗骸运回印度",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTy1LbzE2TXo0ZlJYSkJ0dEsyMVpUTUdab3VQSlVoWWxtb2pENy02OE9HZzdZMjg1RExvLXZYRnctTk1UTlhIRHB6anY1QUZyemxxTXdjUHN4bHI5eEpPNzhBNDlhU25DNXRyN1lGWXBxNXBxdmhkdFVUd0NwRXNPWjZHQ2lVb1ppUGNHLXpHTWdIeUNIZG1QMEpHbw?oc=5",
-          "source": "The New York Times",
-          "published": "2026-12-19T13:01:13+08:00",
-          "summary": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time The New York Times ‘I should love to burn it’: A British collector’s letters from Naga Hills The Indian Express British collectors removed Naga remains 90 years ago for study and display FlipItMoney...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Japan approves sweeping overhaul of its security policy",
-          "title_zh": "日本批准对其安全政策进行全面改革",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3FrYV9ScnJoOFk5ZGVRTHpIajU4bWJBM3QxS05EMUNnN01qZDZSWXJOQjhqbll0dmM0c2RGbGt4dFFSUlJUaEdlUzhsa2FicUFuSWd5b2d3a0xPYzZod241MzlvM0ZGX0FMUWZVVGx2eDZKenY5VFUyU3BGOGtBbmdKNmM4QVZQUWZBeEJSX0tNU0x6Y29OenN1ZGhJWDVjQl9Bcw?oc=5",
-          "source": "The Japan Times",
-          "published": "2026-12-19T09:23:40+08:00",
-          "summary": "Japan approves sweeping overhaul of its security policy The Japan Times With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion The New York Times Japan’s prime minister produces a feeble defence budget The Economist Japan approves record defense...",
-          "summary_zh": ""
-        }
-      ],
-      "china": [
-        {
-          "title": "大国元首外交，跨山越海再谱新篇",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVko2Y3pZX250QXl6Nkh0TGJHS25SZDdTT2RsSHlkNkFvcEY0ZGlrcmdjUndjWEV2QVNqaTdtTFEzNGxON043ZGt4dzRKMVZzSmV0RTR5QVdJbjFZaHpMVjRvd2NSaDRseExjRHVnVEpfbTJ6SXVlVUpid1FhSUdKZ0Q5UEtSWmpIQlVLaTln?oc=5",
-          "source": "新华网",
-          "published": "2026-12-19T22:58:05+08:00",
-          "summary": "大国元首外交，跨山越海再谱新篇 新华网 【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方 中国经济网 一见·“尊重”，G20迈阿密峰会上的中美互动 新浪新闻_手机新浪网 “一个践行人类命运共同体理念、同世界各国携手发展的中国” 人民日报 【Bilingual】习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）_翻译园地 北京市人民政府外事办公室",
+          "published": "2026-12-19T21:33:39+08:00",
+          "summary": "【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方 中国新闻网 大国元首外交，跨山越海再谱新篇 新华网 【Bilingual】习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）_翻译园地 北京市人民政府外事办公室 “一个践行人类命运共同体理念、同世界各国携手发展的中国” 人民日报 【讲习所·中国与世界】直面世界经济增长之困习近平主席开出中国良方- 中国日报网 China Daily",
           "summary_zh": ""
         },
         {
@@ -392,25 +111,25 @@
           "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNRUFZRUw5a0pKQ0xCOEtjNXRfTUUzbEZOLXFMb3RKSEdEM2s0M3ZkMlItQ2FteFl5eGtQZUt4VVFmSG13TUN4dHNja3FFNzgxMk1seV9kYTFPS2tNVVFpTnlmNUc2MFRCc0ZhM1ZaYjZERGFUVzAxZGJCUjNKR0NMWG5YRVBFSTM0Y1NBTEFIbHJuRmFteGRpSTNIa042Q1ZhZUhIUDJtbTRLMDBXZWc0OXE4Smt5dmVfODRFWS14MExuUU94ZU10TE9NNEtYcG5jaWI2dldZZkFKV0lnZ21acUFEQllkN1llbVIxNDEwdHY3WjFXMzk1eU1HVE9EYUNkMENWci1Pc25nZU1tWTI3dG01WnhvMDNZNllNdlhhTS1MTzRCRk1oSzlMM0RQUE9fQnVZaW5QT2VKYTlDMERkUXFOOElaUdIBxgJBVV95cUxOQTRWS2tFX1dueDlfaVJ6X1dMRnFaN2dYalNaUUtITHlqb1p0a3cyZFpGR1BtaHRfLWtBMTV0dmJZT2FUdHhJMlhyYnVsb3hUXzlaV3I0RVdZd3h4Q2V2T2QwUHBIdDBHclNtLUk4ellxVzJYOF9TZWExZ0FJcXhTRnA1aE80SGRodVU1UXZEcDVlTjBWQzItVGZZdDRNQ09KdDNxdHFoTjhUR1VzSzJ0blJjOUtBaVhmOXdEZDNMQ2ZfTjJ4c2NPSk5QbTYxLTRvblJDYVNVYXc4Q3B3ZlpIMkwxcjJzMmtVdWJ5YnE2NjV5bnV0U0dPX1Qtb1Bma3pHMDhGQ0J2OFNVWWFZUm5oNzVubEMweTZFMW1RTUZRdTBIcXBWNnlYOGt6Z01XMTYyRXp5RExsM3pQUmVZY3cwbi1RNXl1Zw?oc=5",
           "source": "DW.com",
           "published": "2026-12-19T18:21:56+08:00",
-          "summary": "特朗普称台湾芯片“中国制造”，台湾外交部：“台湾制造”就是“台湾制造” DW.com 特朗普：芯片是中国制造的，确切来说是中国台湾 凤凰网 最新封面报道｜国模等芯 财新 特朗普：台湾制造的芯片是“中国制造” 对台立场出现转变？ RFI 关于卖不卖芯片给中国，美国网友这么说 中国青年网",
+          "summary": "特朗普称台湾芯片“中国制造”，台湾外交部：“台湾制造”就是“台湾制造” DW.com 特朗普：芯片是中国制造的，确切来说是中国台湾 凤凰网 最新封面报道｜国模等芯 财新 特朗普：我们不生产，芯片是在中国台湾生产的 观察者网 关于卖不卖芯片给中国，美国网友这么说 新浪财经",
           "summary_zh": ""
         },
         {
-          "title": "海南自贸港封关一年：封关展新程开放向未来_时政新闻",
+          "title": "海南自贸港封关一年：封关展新程 开放向未来",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYZTBEZV9BdkVzWkZHNGc5cFIwQ3czMHlpNjYxeTNVbFNMblFDZ3BPM0IzWGFJQTViZmk1N3o5bUVHbThzZmVMSFJEUUxFRFgtRk83ZFp6WUVjMkw5LVJMRlh6YThybEx1dURpTEs3UHJVX3hILTVVc0x1Zw?oc=5",
-          "source": "大众网",
-          "published": "2026-12-19T15:58:00+08:00",
-          "summary": "海南自贸港封关一年：封关展新程开放向未来_时政新闻 大众网 海南封关运作一年 海口市建设自贸港核心引领区和“六个之城”图片展开展 新华网 一艘货轮上的自贸港｜封关一年 中国青年网 开放之门越开越大，海南如何让好生态变成发展新优势？ 光明网 海南人用自己的文艺祝福自贸港！文内有福利→ ThePaper.cn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KU1pEemVvaFVCdTZqckE4Q2cwRFgzZkczQ29ZWGFYODJIZzFvajM3by1BVzFQWEh5M1g1bVFhcy02N0V4R1FlR1lJcjJ3dldmNWVKcnBFYWpSTG5Ob3VmbFRMLVN2LVdYdHlHQVRSR1BlZUJ5SzZF?oc=5",
+          "source": "央视网",
+          "published": "2026-12-19T18:22:31+08:00",
+          "summary": "海南自贸港封关一年：封关展新程 开放向未来 央视网 海南封关运作一年 海口市建设自贸港核心引领区和“六个之城”图片展开展 新华网 一艘货轮上的自贸港｜封关一年 中国青年网 开放之门越开越大，海南如何让好生态变成发展新优势？ 光明网 海南人用自己的文艺祝福自贸港！文内有福利→ ThePaper.cn",
           "summary_zh": ""
         },
         {
-          "title": "持续筑牢农业农村发展基础",
+          "title": "新华社评论员：不断推动农业农村现代化迈出坚实步伐",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiR0VZc1R3dGkzTldkY245ZEM4SzhCWWlZREY3SEw0YWRnaUxOV3A0VlZWT040VmwwQnFjY2RrM0FNMVRfc2lqSEdBcWxxQnE2c1BIMnFEenJORW9GaWNxdEVKemxvMGV5?oc=5",
-          "source": "中国新闻网",
-          "published": "2026-12-19T22:12:11+08:00",
-          "summary": "持续筑牢农业农村发展基础 中国新闻网 中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示 北京市人民政府门户网站 【央视快评】强化重农意识 厚植爱农情怀 提高强农本领 凤凰网 农民日报社论：持续筑牢发展基础，扎实推进乡村全面振兴 ThePaper.cn 第一观察｜部署明年“三农”工作，总书记强调持续筑牢基础 新华网",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYkJaQi1xRDV1bHM3dUI5aHhLM1ZhTG1maHM5RDRrajEzQklFakJMYTBSdl9qLUd0eHhPZl9ONFpWU3lZM2I0aXYyUk9ua1hMLXlXNk5hclAzeWhFMlF0U2FzX2JGQVVYam96RVY3cFhkV243OE9HYzNfX2ZFQ09CeTBLRQ?oc=5",
+          "source": "新华网",
+          "published": "2026-12-19T23:25:24+08:00",
+          "summary": "新华社评论员：不断推动农业农村现代化迈出坚实步伐 新华网 中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示 北京市人民政府门户网站 【央视快评】强化重农意识 厚植爱农情怀 提高强农本领 凤凰网 农民日报社论：持续筑牢发展基础，扎实推进乡村全面振兴 ThePaper.cn 第一观察｜部署明年“三农”工作，总书记强调持续筑牢基础 新华网",
           "summary_zh": ""
         },
         {
@@ -419,16 +138,16 @@
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ud3ZCUmVubkI3aWwzT1E3SHRjR1BfX1E5ZWpncFJFcGZkamQteXkxc3g0UGEyajQxcVJqODRFNlRRU1NJZVAxODdaeUcwSTNVeEhIY2kzdVRsVVBTdzdRLThXeFN2NTQ?oc=5",
           "source": "中国青年网",
           "published": "2026-12-19T15:06:00+08:00",
-          "summary": "记者探访2027年合肥考研点：当考研遇见大雪，考生与城市共同接受考验 中国青年网 考研遇上南方雨雪天 考前出行这几件事要注意 新华网 347万人报名2027年研考 招生计划向专业学位倾斜 中国青年网 北京、上海、福建等地考研规定：进入考场时，所有佩戴眼镜的考生须自行摘下眼镜，主动配合实施专项检查 新浪财经 考研日碰上绵绵冬雨，考点如何做好保障？ ThePaper.cn",
+          "summary": "记者探访2027年合肥考研点：当考研遇见大雪，考生与城市共同接受考验 中国青年网 考研遇上南方雨雪天 考前出行这几件事要注意 新华网 风雪赴考，武汉江夏交警以坚守守护学子追梦路 凤凰网 347万人报名2027年研考 招生计划向专业学位倾斜 中国青年网 北京、上海、福建等地考研规定：进入考场时，所有佩戴眼镜的考生须自行摘下眼镜，主动配合实施专项检查 新浪财经",
           "summary_zh": ""
         },
         {
-          "title": "日本将建大型军事基地 扩军野心嵌入地方经济产业链条",
+          "title": "日本将建大型军事基地 多功能复合防卫据点",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZT3A1UG16dEg5RUdGTDVyc2RSMmNwZDBNOVZzdzd4SzNHTjU3VHlEeWNDYjV2ZmdWMmpYc3h5Qk5LRUhia1hqRm45VlFMUW11bF95cGxjYjhqTHlDS09UU2g0NmpvQ25m?oc=5",
-          "source": "中国新闻网",
-          "published": "2026-12-19T18:48:23+08:00",
-          "summary": "日本将建大型军事基地 扩军野心嵌入地方经济产业链条 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XTVZhV0VrYU93TDIzMHoteWtZcGJGUXlrVGFsRHR4WTFQZ0EycnJxT2RuSVI1OE0wREw4QmtBR1pkZEQ4T2xvVllDbDVSVEs0RWRZNlF4NzF6VDJLa2pHXzhyd1VfWmxreU44aU9RZm4?oc=5",
+          "source": "中华网",
+          "published": "2026-12-19T14:26:52+08:00",
+          "summary": "日本将建大型军事基地 多功能复合防卫据点 中华网 日本将建大型军事基地 扩军野心嵌入地方经济产业链条 光明网 “日本防卫省盯上了硫磺岛：计划建设战斗机据点” 观察者网 日本拟在广岛建大型军事基地：整合制造维护训练补给，规模“前所未有” 凤凰网 日媒称防卫省盯上了硫磺岛 腾讯新闻",
           "summary_zh": ""
         },
         {
@@ -455,27 +174,36 @@
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wWDk2aENydGNLS19zRUYtaW9fS3Z1RUU5VFlsd2wtWHUtZDZ6cVZfTzRDNmhadDN1Q0x5M2VQelhLMjV0by16SWFFSExOWUdteUU3bk5WcUU5Z2dtajJpRW82Mk5KWlc5UGhFa1VJUkY0ZkZod2dB?oc=5",
           "source": "新华网",
           "published": "2026-12-19T21:00:06+08:00",
-          "summary": "科技融冰、果树盖膜 广西高寒山区的冬日守护战 新华网 国网庆阳供电公司：踏雪保电护酒香 优质电助振兴路 新华网甘肃 国网黄石供电鏖战高山3小时，清除220千伏线路覆冰隐患 凤凰网 深山踏雪为输电线路“把脉” 全力守护群众“光与暖” 央视网 青春送暖雪中情 ThePaper.cn",
+          "summary": "科技融冰、果树盖膜 广西高寒山区的冬日守护战 新华网 国网庆阳供电公司：踏雪保电护酒香 优质电助振兴路 新华网甘肃 踏雪进山除竹障，火线复电暖山乡——黄石15名供电抢修人员清除30余处竹障恢复供电 凤凰网 深山踏雪为输电线路“把脉” 全力守护群众“光与暖” 央视网 青春送暖雪中情 ThePaper.cn",
           "summary_zh": ""
         },
         {
-          "title": "广州局地或跌破0℃！广东多地发布寒冷红色预警，气温继续下降7℃～9℃",
+          "title": "浙江省衢州市发布暴雪蓝色预警",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUDNTc3J3cmE1b3BRcHZBS3c0cWUtRFdqVWpPekc4YXhYOEU2Y25nQXJpWnd4UkFzZTBCcXo0dXFGSGpRQTJ4MTBtVV9ERlJrcndiVVdzZmxIQThXSmc1Z3BralZ1bFZFSjVqelNETjdBcHhjRHZGQ2NpdUMtdjZIV2RMSXlRalJ1T0JRTw?oc=5",
-          "source": "21财经",
-          "published": "2026-12-19T21:33:00+08:00",
-          "summary": "广州局地或跌破0℃！广东多地发布寒冷红色预警，气温继续下降7℃～9℃ 21财经 强冷空气影响广东 部分高铁列车停运 新浪财经 刚刚，阳江发布寒冷黄色预警 凤凰网 20-21日广东将有大范围5℃以下低温 ThePaper.cn 图集｜今冬最强冷空气来袭，东莞街头寒意渐浓 Sohu",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xR0VWRlQ3RTUtWnhfdFQ5cHlXd2dtY3BpaGw3dm9DYTZFUHRqRDczcXhwVnd4dXozcC1tcXByRk9TWXlJUXlrbW93NUZHbXpoUG5DbmVQNUt6Z2lkZkJmbTJtRkQ1RlJ5TnRaODQ0ZnJOalU0TkhPY2Zn?oc=5",
+          "source": "国家应急广播",
+          "published": "2026-12-19T19:00:00+08:00",
+          "summary": "浙江省衢州市发布暴雪蓝色预警 国家应急广播 杭州迎来降雪天气(6) 凤凰网 大暴雪！通往绍兴丹家村的道路已管控，禁止驶入 ThePaper.cn 杭州城区飘雪！运河古街氛围感拉满 市民争相打卡冬日雪景 浙江新闻 杭州的雪下得认真，有人为了看雪连姨妈痛都暂停了|浙江文旅|下雪|杭州|莫干山风景区|西湖_新浪新闻 手机新浪网",
           "summary_zh": ""
         }
       ],
       "ai": [
         {
           "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties",
-          "title_zh": "FAA人工智能新闻：联邦航空管理局官员推动人工智能接管部分空中交通管制职责",
+          "title_zh": "FAA人工智能新闻：美国联邦航空管理局官员推动人工智能接管部分空中交通管制职责",
           "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTi01RFowQTNCWU1OTWxtVEtObkNESXBJRmh4Vjd6emt1Vk1rWk42WmRjNVZIalJiaXJyQjM3dXN5dXpOdkt3VnZrbzlFM0toNVBvYXdJRUlTZFJoNE5qQWpYWWhXeElTbC03ZDYwcDR4enpmeWdBUDZ0TEo5R2toVm1uS3hGSVRXQWlQeGtTb3A1MzZZZzhOYTJpNkl1SWdCSUc0UGFCcUZVN0VVYkU5ZWtsaVEwbzBDM2xDNXU0a2M3LWQycnZBR0tyNS0zU0JfUzVRLUNFSEtwN3VtV0w00gHkAUFVX3lxTFBTQ29fbHZkeHRXaWhyZ1Q5WldVMXJldVc4aDg4VzF1djZJVU51b19TekZhMEhGal8tM3ZoUzUwOUhBZXZVSkw3MUZYbUEzbWRaSkNod3IzSV9nS3JNVWcwcDl6LWVaelAxSm1BV0FOUGMtbWpGVDBGUlpJWUo1QktUZ2dNS3lHbS14ZzVWLXEtQzhmU2JHZTYzVmdEaFpnck0tOHhyYXU0UlNwTWxlZ3ZFWG9rVllmMDRZbENRSTJmSkFfanNJbEZIUG45cVlIdGd6YTZTZ3NBUTBTNmZfc1RDS3g3TQ?oc=5",
           "source": "ABC7 Los Angeles",
           "published": "2026-12-19T20:23:17+08:00",
           "summary": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties ABC7 Los Angeles",
+          "summary_zh": ""
+        },
+        {
+          "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
+          "title_zh": "体现人工智能是人工智能的下一个重大演进",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+          "source": "Robotics Tomorrow",
+          "published": "2026-12-19T22:15:56+08:00",
+          "summary": "Embodied AI as the Next Major Evolution of Artificial Intelligence Robotics Tomorrow",
           "summary_zh": ""
         },
         {
@@ -490,7 +218,7 @@
         {
           "title": "Rutgers’ Artificial Intelligence Collaboratory Showcases Research at Board of Governors Meeting",
           "title_zh": "罗格斯大学人工智能合作实验室在理事会会议上展示研究成果",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVFdYdUpHOUhaQWFOT0tiOHdkeEN5bjNFZ2hCWVdaVEFvMzBZN1JOV2N3R1BVci1fSnZFbDZMQ2FCWFJlaTRHWlBLZjhHdVpJeUI2aXJ2NVYxWHUyVlBfSTN1RXBxbGdYQXJhak0zSlZlU0JQOXY5cnhwQ3o5b0dxUlYwWndDNU9xRmhpWEtZWktpMWlHTUgwYjZGamY4WE8yTVF3RU0tUW16ZnpUc1ZtRUNLTXpuenc1MThpQ1d6Z211NkVST0V1cm8wem5EOFR5OVhXejg3a3JvQVgwWWZmdzRzZ1dPUk8zbkdPcjJXUVA3YVU0dXNPR2ludXg2RVU4aXR6Mw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVk5CeFc1RFc2c3ZZQ0p6QWRsZE5qMm5TMzFwZ2hzUzJUczFSMVRILWdvNEdTWDE2bDNIMjc3N0tta3h3NUxtNEJOTFB0XzJ1ZFpxYTVDYjlDekI1RDJmYTRJS2RoNlpXcHdTLXdJeVpYcTZNemV5b0txNnRxTW5XZklzX29FR00ybUZwTXd3emk3b0FkanBibFhYQ212WWJCcm9LbVpycW9fU1VxZzV0Y2h1S2k4UHVvUmNiTlhhalExM3oycDllbTlkYVBuaWpKTXg5b1BXdks0bDZkbWoyUU5UQ2lyb3BTNmlpRW42a0duRmNCQVNqeUhGNDFCbmFiVWNsdGpB?oc=5",
           "source": "TAPinto",
           "published": "2026-12-19T21:43:25+08:00",
           "summary": "Rutgers’ Artificial Intelligence Collaboratory Showcases Research at Board of Governors Meeting TAPinto",
@@ -533,6 +261,15 @@
           "summary_zh": ""
         },
         {
+          "title": "The New York Times. . In the upcoming movie “Artificial,” Andrew Garfield plays Sam Altman, the chief executive of OpenAI, the company behind ChatGPT. Offscreen, Garfield has cultivated a warm and authentic public persona, going viral in 2021 when he talked to Stephen Colbert about his grief after his mother’s death. He joined David Marchese for an in-depth conversation about the aftermath of that vulnerable moment, his relationship with his father, the importance of laughter in his life and more. https://nyti.ms/3VDTULP",
+          "title_zh": "纽约时报。 。在即将上映的电影《Artificial》中，安德鲁·加菲尔德 (Andrew Garfield) 饰演 Sam Altman，他是 ChatGPT 背后的公司 OpenAI 的首席执行官。在银幕外，加菲猫塑造了一个温暖而真实的公众形象，2021 年，当他与史蒂芬·科尔伯特谈论母亲去世后的悲伤时，这一形象迅速走红。他与大卫·马尔凯塞 (David Marchese) 进行了深入对话，讨论了那个脆弱时刻的后果、他与父亲的关系、笑在他生活中的重要性等等。 https://nyti.ms/3VDTULP",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbjRKaEp4UzlqYnhlLTRBTF9EdldDQ0ZIajY0QXRFaWRqVnJzVHFYLUJuWjRka1E3eWtOYTd0WFd4TGNoTW5CaExVaWN6X2J5czJGRDhBaVh2azNkMkQ2Qzh5OVhhVEF2aU82TFpwQ0gySWV5Nm8tS3NraENpZnkwMi0zVnAxUzdfaXhqeTlWNU50WFM5RnhwQU0tNzMwVG5KTXM3ZTFrcmVqdVBwYmE5WkliUTB4T2g1RllmVWxvNW9Zbm8tZmZzUURUN3ZzVy1pN2Iw?oc=5",
+          "source": "Facebook",
+          "published": "2026-12-19T23:45:01+08:00",
+          "summary": "The New York Times. . In the upcoming movie “Artificial,” Andrew Garfield plays Sam Altman, the chief executive of OpenAI, the company behind ChatGPT. Offscreen, Garfield has cultivated a warm and authentic public persona, going viral in 2021 when he talked to Stephen Colbert...",
+          "summary_zh": ""
+        },
+        {
           "title": "15 Artificial Intelligence Companies in Barcelona",
           "title_zh": "巴塞罗那 15 家人工智能公司",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVRCQ1J5bElWdkNCVVpYTlZLVl9fbFFmMHB4QW9Sel9SalpXUW8wSkNmN1J5RUs2R0JPaXVDRng0WFhsRU9Bc0c4WjRjSndncmFXRE85aDlkdzBRZlFTXzY3c0VSbDllRHpya29mOHJyZWozZUpEODl0NXM4Q3dSLWpCekg?oc=5",
@@ -540,26 +277,9 @@
           "published": "2026-12-19T05:14:50+08:00",
           "summary": "15 Artificial Intelligence Companies in Barcelona Built In",
           "summary_zh": ""
-        },
-        {
-          "title": "York Students Explore Readiness for Artificial Intelligence",
-          "title_zh": "约克学生探索人工智能的准备情况",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEMtMkFkRTI2eUJJdjZRZzc5Ylota2lFbXJSNjZ6SHhidHRoM1JSemNCWGlZaHF3MGJPanhDaXZqNC1RY0JudkYzUlFfY2xDZUs4bXd3Zl9GUWpKRkdQamdjZ2VGWVpncnZsQUpzVEJHbktRaE5PVndDaExtYmpRYzlFNWZvRTRRU1hpUEhOVmdXQ01O?oc=5",
-          "source": "York College",
-          "published": "2026-12-19T06:15:44+08:00",
-          "summary": "York Students Explore Readiness for Artificial Intelligence York College",
-          "summary_zh": ""
-        },
-        {
-          "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services",
-          "title_zh": "Amazon Bedrock 上推出 GLM 5.4 |亚马逊网络服务",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5",
-          "source": "Amazon Web Services",
-          "published": "2026-12-19T03:10:24+08:00",
-          "summary": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services Amazon Web Services",
-          "summary_zh": ""
         }
       ]
     }
-  }
+  },
+  "evening": null
 }
