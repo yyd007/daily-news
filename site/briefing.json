@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "morning": {
-    "generated_at": "2026-12-25T01:38:28.793874+08:00",
+    "generated_at": "2026-12-25T01:54:55.361760+08:00",
     "sections": {
       "worldwide": [
         {
@@ -9,7 +9,7 @@
           "title_zh": "圣诞节休战开始后，乌克兰和俄罗斯互相指责违规行为",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
           "source": "Reuters",
-          "published": "2026-12-25T00:14:48+08:00",
+          "published": "2026-12-25T01:43:20+08:00",
           "summary": "Ukraine and Russia trade blame over violations as Christmas truce begins Reuters Russia and Ukraine accuse each other of breaking holiday truce Politico Russian Offensive Campaign Assessment, December 23, 2026 Institute for the Study of War Christmas Truce Holds in Russia War...",
           "summary_zh": ""
         },
@@ -23,12 +23,12 @@
           "summary_zh": ""
         },
         {
-          "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
-          "title_zh": "联合国自1961年以来首次未能选出领导人后批准看守秘书长",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTdOT2pwWG5tYTI3Z0VMZ1U1LWR6NTd5OVdkWVBqaXVqdzBPVkxKSUNXZ3dWQ1k2bkdabHozMkJtZWVoTG1mbzRBblFfeGRIZmNCVWJZMG5RMm9oZEs2SDZtZVVrci0zaTdSdDU0MVA4TVJEemFlOXFPNk8wdDUxQ3J0TkY4aWlYR1lXTWJsTXZNaWdUNXZUNzFTQzJhZExwbWxnUmZFWXZ4NTg?oc=5",
-          "source": "AP News",
-          "published": "2026-12-24T21:34:00+08:00",
-          "summary": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961 AP News UN names caretaker secretary-general after failing to agree on permanent leader for first time CNN ‘We Have Made History’: The United Nations Finally Appoints Its...",
+          "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+          "title_zh": "巴基斯坦西北部葬礼上发生炸弹袭击，造成至少27人死亡",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG1wRVlpdzJweXBYRlFKQnhRenk1ckdiTEc5cFNDTWp4VE9aMWU1WXB1REU1NGhWZHdCSVpnX0pfeUpmNzVZeWd2OFJOcms2ZGlGTXV0MzR1UF9Ld3pzWmtZa3NyT2p5MEZ4ZzZsZVVUeGUzdDJnN0hBZDlKTXBnekVnQ1NMY0MtMkJyTHBJTWhnOVBCSDZmVUpadFRjNVRWakk4eXNtVU8ybS1yQktrUFcxdm5OOXA?oc=5",
+          "source": "Al Jazeera",
+          "published": "2026-12-24T21:57:21+08:00",
+          "summary": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan Al Jazeera Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan AP News At least 19 people killed in suicide bombing at Pakistan funeral BBC Bombing at funeral in...",
           "summary_zh": ""
         },
         {
@@ -41,15 +41,6 @@
           "summary_zh": ""
         },
         {
-          "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
-          "title_zh": "巴基斯坦西北部葬礼上发生炸弹袭击，造成至少27人死亡",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG1wRVlpdzJweXBYRlFKQnhRenk1ckdiTEc5cFNDTWp4VE9aMWU1WXB1REU1NGhWZHdCSVpnX0pfeUpmNzVZeWd2OFJOcms2ZGlGTXV0MzR1UF9Ld3pzWmtZa3NyT2p5MEZ4ZzZsZVVUeGUzdDJnN0hBZDlKTXBnekVnQ1NMY0MtMkJyTHBJTWhnOVBCSDZmVUpadFRjNVRWakk4eXNtVU8ybS1yQktrUFcxdm5OOXA?oc=5",
-          "source": "Al Jazeera",
-          "published": "2026-12-24T21:57:21+08:00",
-          "summary": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan Al Jazeera At least 19 people killed in suicide bombing at Pakistan funeral BBC Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan AP News Over 20 killed, 30 injured...",
-          "summary_zh": ""
-        },
-        {
           "title": "Pope Leo speaks with Zelensky and expresses hope for a lasting ceasefire",
           "title_zh": "教皇利奥与泽连斯基通话并表示希望实现持久停火",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3lIWkstdElXOTFGUEtxdEtDXzJVZlJINmRYWlYxbkpJZ0xESjk1RDRzTmtJaTNsZjBOZWtyZnp0WHg1N0lYdWRSb19vN3BlYjlnM1pkaF9Md1ZtV1pVdHBZWmg1VDd2S2NyWjB2bWRTV1JHR0JCdVJOME5pbDMtUEpQMFhXNERWYzlCcW41bzRIemhla1h4bWZ0YzhBamRWRUdDQ0RHcHpwQmhmTlczQUVzYUo3dw?oc=5",
@@ -59,21 +50,12 @@
           "summary_zh": ""
         },
         {
-          "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
-          "title_zh": "乌克兰人对美国斡旋的圣诞节停火生效持怀疑态度",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
-          "source": "NBC News",
-          "published": "2026-12-24T18:03:00+08:00",
-          "summary": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect NBC News See more headlines & perspectives on Google News",
-          "summary_zh": ""
-        },
-        {
-          "title": "Afghan forces carry out strikes in Pakistan, ministry says",
-          "title_zh": "阿富汗军队在巴基斯坦发动空袭",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkZpdkVGTmdEZ3d0QmRpRXVKQ1hEd05NNXlsbmZfdk13M1FGeXZoU2VzaUdueGtpSkFIbFliRjlXbTk0ZVhxVndkNkdzbkIzY1E3ckJvd0tOV043ckdNS3pieVFZNU94Z2FoYVBBcUVTTmp6SHFvc0VmNFVKbmROSnN0Nl85Ump1d281M1dJTjNGQ2NvR0NPUWl3Z3V6OXhuOEFqQkxiNmJ1Sngtakd6Mm5GV3FXdw?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-24T05:46:53+08:00",
-          "summary": "Afghan forces carry out strikes in Pakistan, ministry says Reuters Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it AP News Afghanistan claims attacks on Pakistan after deadly air raids in Paktika Al Jazeera FO rejects India's 'unwarranted'...",
+          "title": "Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it",
+          "title_zh": "阿富汗称袭击了巴基斯坦的一处情报设施。巴基斯坦否认",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW9YVzdGNGVrYkowVmdKZGZXSEpLNExGUzIxLXQtRGJodjdJV2JZTE41T1c1b1dpU1FvT3l6RENnazkzXzVTREtSUWRCSkZWY25yaGpvV0Y1VGlkWjFidUJRTzNPb2R3UkRTRDVidVdxVTBNYlpaajQyNHA2S1VmdnA5bDVPOEd4ZE9jMlhnb0FtVi1VM25rWURUSEIxc0laYjRQS0lzVk5xTmR1WXMzdXlTdw?oc=5",
+          "source": "AP News",
+          "published": "2026-12-24T19:30:00+08:00",
+          "summary": "Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it AP News Afghan forces carry out strikes in Pakistan, ministry says Reuters Afghanistan claims attacks on Pakistan after deadly air raids in Paktika Al Jazeera FO rejects India's 'unwarranted'...",
           "summary_zh": ""
         },
         {
@@ -82,7 +64,25 @@
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRUg2ZXJQVWNSdHNNZ0h3UGwzaVAwbnl3WXZfZVF3UTA3WnVkaTdTMEN1S0VnRHZZMVRfX2JrVi1HVUx6RWptVEN6T254UWhReG5xSnVWMUdydFI1SkNFSXhkVjVJVjBqcFJmcEVBY25lUENBMmpEdWdaUkw0MVIzTkhXR3h4MzNVUDlvUTBwLUg4aXRTUXBkQ2JDb1o4Wmk5Uk8xQzVWbml4cVpZUmRpN1dR?oc=5",
           "source": "Vatican News",
           "published": "2026-12-25T00:58:54+08:00",
-          "summary": "Pope at Audience: Let us be filled with wonder at Child Jesus Vatican News The story of Christmas reveals a God who reaches out to humanity, pope says OSV News Pope Leo XIV: Christmas Reveals God’s Search for Lost Humanity National Catholic Register How to Watch Christmas Eve...",
+          "summary": "Pope at Audience: Let us be filled with wonder at Child Jesus Vatican News The story of Christmas reveals a God who reaches out to humanity, pope says OSV News Pope Leo XIV: Christmas Reveals God’s Search for Lost Humanity National Catholic Register Vatican Releases Pope Leo...",
+          "summary_zh": ""
+        },
+        {
+          "title": "A lightning strike kills 6 and injures 11 at a soccer tournament in South Africa",
+          "title_zh": "南非足球赛遭雷击致 6 人死亡、11 人受伤",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU3dGLXlfa3Fscl9tcExDcU94YkpxTVJjbHN0dkE3MXBHc3pIWnFELUdXaW1YWnRwMFNmUlJPb2V1QzlRUTBoTDdwRzU5ekZjZElyVk1reUoxbkRSSERJMGxBOFRCVWlkd0pSRTlmVmxrakY1YlQtQ2NZaEwyRkg2OWFMR3FkQ0lFaGVMSlc0SU9SSjJhSEpXSzYtV3J5aGlrdWs0OWVoNXU2ZEk?oc=5",
+          "source": "AP News",
+          "published": "2026-12-24T22:42:00+08:00",
+          "summary": "A lightning strike kills 6 and injures 11 at a soccer tournament in South Africa AP News See more headlines & perspectives on Google News",
+          "summary_zh": ""
+        },
+        {
+          "title": "Guyana's Catherine Pollard sworn in as caretaker UN secretary-general",
+          "title_zh": "圭亚那的凯瑟琳·波拉德宣誓就任看守联合国秘书长",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYmV4RUI0bWt0amNVdmpHRFNqQV8xWnkxNGhOVUJIMWRsU181c2N5bHFZMlVEazI1WTBqbU9VaWJEbW9kNUZvVkdWTDNDbTJfU1NNYnVEY1VZWXg4Q3RqME9wSXRfejhUeU5fRnpzNHpxT3ZlNUdmSW5qSUlrcU5TUVhIdkFhZW5CMTJJZEhob0J6MDZ2UXBueG16ekZOMlhVZGQwcEo0bXdJRXlEWVcwaE1kRmItSWdUbkpuVUp3?oc=5",
+          "source": "France 24",
+          "published": "2026-12-24T05:05:23+08:00",
+          "summary": "Guyana's Catherine Pollard sworn in as caretaker UN secretary-general France 24 UN names caretaker secretary-general after failing to agree on permanent leader for first time CNN UN appoints Catherine Pollard as interim secretary-general Euronews.com United Nations Set to...",
           "summary_zh": ""
         },
         {
@@ -91,27 +91,36 @@
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX09CX0tsX3lQdTN2bFZsNTJYc3YwVEhBTkoxOERIU1N3dlh0d09Cek9ncXVfNmhCTkF6b0pEN3BPMW96Yk5uUXFiRFhqTExLWUZUX05JVWNXenI2NWg0ZzA4THlwNFpQUGRjQzRkN1pha0U0aUpHR2drbG1jMlduOGFOTTNEOXM3TldrZ21qWjRIU2s5QWkxeC1aTC1jSEdWU2FiMVNaQ0NwUQ?oc=5",
           "source": "France 24",
           "published": "2026-12-24T17:34:10+08:00",
-          "summary": "UN warns that 340,000 people in Haiti need 'urgent assistance' France 24 Today's top news: Haiti, Occupied Palestinian Territory, Sudan, Ukraine, Afghanistan, Fiji OCHA New Violence Displaces Thousands in Haiti as IOM Launches USD 76.8 Million Appeal International...",
+          "summary": "UN warns that 340,000 people in Haiti need 'urgent assistance' France 24 Today's top news: Haiti, Occupied Palestinian Territory, Sudan, Ukraine, Afghanistan, Fiji OCHA As Haiti's anti-gang push intensifies, residents see hope — but questions remain over long-term strategy...",
           "summary_zh": ""
         }
       ],
       "china": [
         {
-          "title": "京冀首条跨省域城市轨道交通线路12月26日开通",
+          "title": "十个关键词，回望会宁 5.8 级地震震后十日",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82YzFvc21od1p4RDEtMldGc0xheFNQS3JSTzBIOWFmaTM3RTZBc2xWNE15ZEZpNkNsU1ZLaGw4bU1VWldjNEczSHVfclVMWFUwYWlQbVpYRG9YR0h2TnVHWTdTQTR0ZnhBaTBGdTUyNVFjajRodWlZQW1SRmZ3ZFE?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZUhESEtMRG1SakRLUWZtU1Jwd1dhQm56UTRNX1d1RjQyWGFPWlk1LUlvT0ViVGMwX0F0NmpTY0R0bGM4ZnhDaTlYd2JsalluOXFmMExyQTdDbEZLZUxpcUJPNVhzTVJKYmE0VU1QXzF3dkZVc3Qteko0UF8tTGMyVTVkRQ?oc=5",
           "source": "新华网",
-          "published": "2026-12-24T21:49:57+08:00",
-          "summary": "京冀首条跨省域城市轨道交通线路12月26日开通 新华网 北京地铁22号线周六通车 凤凰网 京冀首条跨省域城市轨道交通22号线12月26日首班车起开通试运营 人民网北京 都是硬功夫！22号线这样从工地走到站台 腾讯新闻 “终于等到你！”燕郊通勤族期待的这条地铁开通在即，记者试乘 搜狐网",
+          "published": "2026-12-24T18:44:52+08:00",
+          "summary": "十个关键词，回望会宁 5.8 级地震震后十日 新华网 甘肃会宁安置点持续做好精细化服务（在现场） 光明网 病房里，震后救治有温度（在现场） China Daily 不怕疲劳 一鼓作气（今日谈） 人民日报 会宁地震灾区：聚力谋恢复 凤凰网",
           "summary_zh": ""
         },
         {
-          "title": "教宗与乌克兰总统泽连斯基通电话，对圣诞节停火抱持希望- 梵蒂冈新闻网",
+          "title": "12月26日，北京地铁22号线开通！",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORU1XWmFzeExqLTBCdFpLbnd2NHBrY1NCckhyc2ZlRDNJclM0VXVTaG03VmRHWHNTVlBjaTdTUHdPTDh2d1FFU3ItbG9SMV9RcUdMX1FreE9rZDNURlNDanJWU2RqODZySVR5LTFMUG50MTk3UnlUV1hLenNKSDdQRTllbDZTcWdpMkxqLS13YXRGYi1WbmJkRk1BRGRIUjJSQlZJSDFhYXVWMktBMV9PVUxaLW9KZw?oc=5",
-          "source": "Vatican News",
-          "published": "2026-12-24T17:02:10+08:00",
-          "summary": "教宗与乌克兰总统泽连斯基通电话，对圣诞节停火抱持希望- 梵蒂冈新闻网 Vatican News 泽连斯基与欧洲领导人呼吁延长俄乌停火期限，克宫：没讨论过 凤凰网 俄国防部宣布24日至26日特别军事行动全线临时停火 中国日报网 年终对话｜一座乌克兰小城战火中的“去与留”：当离开故乡成为一场冒险，当留下也需要莫大勇气 ThePaper.cn 俄乌48小时临时停火生效，泽连斯基称曾向特朗普发出警告 观察者网",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWNnZlZyWmUxdW5oR2o0U09EelZuREFqVHBUdm9CRW95NWJZYU8zU1hCclVGTTZ6Z25YemtYWkVXMnNSZE5TN1JLWFN0SUVEVUxOMWNYRndTT251RFNvWVR2cmlZNGRMMng4b3dPZC1VMU5zRUhuOTB6ZEhkMGQwdXhLZ084dVpOaWE5WE0tQk9vbGM?oc=5",
+          "source": "京报网",
+          "published": "2026-12-24T21:52:00+08:00",
+          "summary": "12月26日，北京地铁22号线开通！ 京报网 北京地铁22号线周六通车 凤凰网 京冀首条跨省域城市轨道交通22号线12月26日首班车起开通试运营 人民网北京 都是硬功夫！22号线这样从工地走到站台 腾讯新闻 “终于等到你！”燕郊通勤族期待的这条地铁开通在即，记者试乘 搜狐网",
+          "summary_zh": ""
+        },
+        {
+          "title": "俄乌互指对方违反停火",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DdU84VHVfV2d4dUdCbUpfNzNXMktxQ0xrSFBUeXhGY284SmVaS3ltcEEyVW9qWUFjZFphN3Z0S0RpTTczWTRsdXNPSzF2YVJ6Z1hlM1lpb1o1Tklpb3N1NHgzcEV5OVN1U3c?oc=5",
+          "source": "紫牛新闻",
+          "published": "2026-12-24T22:31:00+08:00",
+          "summary": "俄乌互指对方违反停火 紫牛新闻 泽连斯基与欧洲领导人呼吁延长俄乌停火期限，克宫：没讨论过 凤凰网 俄国防部宣布24日至26日特别军事行动全线临时停火 中国日报网 年终对话｜一座乌克兰小城战火中的“去与留”：当离开故乡成为一场冒险，当留下也需要莫大勇气 ThePaper.cn 俄乌48小时临时停火生效，泽连斯基称曾向特朗普发出警告 观察者网",
           "summary_zh": ""
         },
         {
@@ -121,15 +130,6 @@
           "source": "新华网",
           "published": "2026-12-24T19:16:25+08:00",
           "summary": "星空相册丨年度最大满月亮相天宇 新华网 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
-          "title": "掸封尘：会宁地震九千间土坯房背后的历史真相",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nMVc4NHFrT19icWVHSU43ODFiLUZEakRuRUlwYzUxN2NVc0dCbmplNjNHWlJibENUcjlUem4tam1sdW5BSHRvU1RCTWRqWERPRmpQMkhVX0ZhSlI2dVJZbFBn0gFnQVVfeXFMT1BJVm8wTHdYZXNKVmZiTjY0N3lDVHZTWENkWnNMVlRPSWpkN0piTnlNYThlZEFtX1FDRllfcW05VUVISnF0akZxckEzWG1wNENkSFlvbDU3X0tta0Z3SHZ1ZXFtR2pOYw?oc=5",
-          "source": "大紀元",
-          "published": "2026-12-24T14:43:00+08:00",
-          "summary": "掸封尘：会宁地震九千间土坯房背后的历史真相 大纪元 十个关键词，回望会宁 5.8 级地震震后十日 新华网 甘肃会宁安置点持续做好精细化服务（在现场） 光明网 病房里，震后救治有温度（在现场） China Daily 不怕疲劳 一鼓作气（今日谈） 人民日报",
           "summary_zh": ""
         },
         {
@@ -151,24 +151,6 @@
           "summary_zh": ""
         },
         {
-          "title": "顺着大河流向海｜海南万泉河入海处，一座城的开放与绿色先行",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRm1YWndRZzF3RVh2UnowdnMwaV9jQ05IUHNfaXd5aTJ5aFFFRmoydVpZUXUzTDE1a3Fkd1dVQTUycW9JYU9uSGtsZlBNc1puMWFDcHoxbzBYYlBGLVd0UEQ3UmlKSGl0MXVVcnpsLUVIU19MakNMY0pUQXFicWZvSmdxSVlHcXNCSDlPTQ?oc=5",
-          "source": "搜狐网",
-          "published": "2026-12-24T17:36:00+08:00",
-          "summary": "顺着大河流向海｜海南万泉河入海处，一座城的开放与绿色先行 搜狐网 顺着大河流向海｜江河尽处是潮头——海南自贸港封关一年看海口 搜狐网 顺着大河流向海丨海南万宁：做好\"水文章\" 激发绿色发展动能 央广网 【封关一年看变化】澄迈县2026年第四季度项目集中签约开工 凤凰网 顺着大河流向海｜守护“海南水塔”，白沙书写源头共生答卷 央广网",
-          "summary_zh": ""
-        },
-        {
-          "title": "黄岩岛附近海域，“4名马来西亚籍船员，请求中国海警协助搜救”",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LNTBkMmlLeGMzd19oRGZoeDV1VEtrUXV1bTdPbXllMFZxc24wMzlTLTF2X1dIaFlYd2ZwZUdyR0R4VFppemFNOFBtdXVaUTJyczBuZFNUTS1TS3V6ZDY2QjN0OTNYckF6U3FJSWdlMnJzODA?oc=5",
-          "source": "观察者网",
-          "published": "2026-12-24T22:23:00+08:00",
-          "summary": "黄岩岛附近海域，“4名马来西亚籍船员，请求中国海警协助搜救” 观察者网 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
           "title": "中国空间站水资源闭合度达 96%，氧气已实现 100% 再生供应",
           "title_zh": "",
           "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxTy13UndiSUNxMFY1cVYya3lJWllxZFZTLXhPWk1SSThqWUoxbl93eko1XzNUSVluT1JpRGVHRExONkpBQXUtSTlNd3A?oc=5",
@@ -184,6 +166,24 @@
           "source": "北京日报",
           "published": "2026-12-24T20:12:50+08:00",
           "summary": "商务部：中美就吉隆坡经贸磋商联合安排延期达成共识 北京日报 中美就吉隆坡经贸磋商联合安排延期达成共识 新浪新闻_手机新浪网 贝森特宣布美中贸易休战协议再延期六个月 美国之音 中美关税休战延长至7月，吕宁思：务实止损，矛盾未解 凤凰网 中美经贸团队如何讨论美国芯片出口限制措施？外交部回应 ThePaper.cn",
+          "summary_zh": ""
+        },
+        {
+          "title": "广州当前“入冬失败” 气象学上仍然是秋季",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IcnE5UXBHWXBDcTV0VTIzeldFSjlNVjRxYnhHeFZDZl9nN2huUy03LXZnbjRTWERBWjd3YWtTaEpoOUtKazAzaTRCMk9veXhrbWhVa0FsUnVWcnBZZHpoZUtsTHVSN3Uz?oc=5",
+          "source": "中国新闻网",
+          "published": "2026-12-24T22:04:49+08:00",
+          "summary": "广州当前“入冬失败” 气象学上仍然是秋季 中国新闻网 白冷了！广州官宣入冬失败！新一波冷空气明天到货，佛山气温将再回5℃！ 新浪财经 家长担心孩子不穿校服挨批评？茂名市教育局：不强制，保暖安全都要抓 搜狐网 冬至已到，之后还会更冷吗？ ThePaper.cn 7℃！冷空气接连到广东，还有暴雨！荔湾12月16日天气 QQ News",
+          "summary_zh": ""
+        },
+        {
+          "title": "江苏省盐城市发布大风蓝色预警",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90Qk5lOVRMX25IREJiR0Q1cEJxUUdoUUoxSDB1WmtMOVZGaWxheVF1anRaSXZHbTllaWRCVi0xOWhMb3N4Q0hJNkFPM3oxZ2RzSElpZUpRaGlubU5TRnlERlFjUEtIQXRTMjE3bmM5bkREQ1pCekx3Y2pn?oc=5",
+          "source": "国家应急广播",
+          "published": "2026-12-24T15:16:00+08:00",
+          "summary": "江苏省盐城市发布大风蓝色预警 国家应急广播 寒潮发力！中东部气温将陆续降至低点 南方有大范围阴雨 光明网 最低-7℃，有冰冻！江苏气象发布寒潮警报、大风警报和最新天气 凤凰网 应对寒潮强降温 多部门联动守护民生运行安全 央视网 大寒潮要来了！ ThePaper.cn",
           "summary_zh": ""
         }
       ],
@@ -270,12 +270,12 @@
           "summary_zh": ""
         },
         {
-          "title": "HOMETOWN HEALTH: Doctors could soon detect through AI whether a person is lonely",
-          "title_zh": "家乡健康：医生很快就能通过人工智能检测一个人是否孤独",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT29Gd2I4UmxZVzVCV2E0SkU2Z282cGxBYks3ZEdFd3JTdnRPOGdnTTZqdjZfcFJLTFl1WlpVemVweVZNNVVYbHo2Sm0xMjdmT1dMTXJTY24xd29xQ3J6eHlSMEZ6bFdNMmlPM1ZYenRmVkpiZ0FUNG92b0QzYWlmVzdfYm1veDVxc1ZqdHVlMUgyazFTaVgwVi1wbERGa1g2ak5QczlpY2ZvVzlGYmpDadIBxAFBVV95cUxOZjdmT1FlZVdQanVBYzhYQXV1eWNTcmF0QUFnN1BrUm45cVhYQmdUVC1ZZXpCNWU2VFNEVnJ2c0dTRGhoRDZXa0dtSVl3M3FzVTJrNzVXZzhyY3NSNXBKOHNuVXpDeVl0WkRGeGtTWHBvTWd2MkdfTktxdXAxRmZCajVoaHNwcU1zTUNld1hrT2NrQUI4Qk9jelBta2ltZHFKRUpfQWs4Ymphd3YwRGFWUzBMQXhCSmZ1WWNxcjhJd2xQVHd5?oc=5",
-          "source": "WDBJ7",
-          "published": "2026-12-24T22:11:00+08:00",
-          "summary": "HOMETOWN HEALTH: Doctors could soon detect through AI whether a person is lonely WDBJ7",
+          "title": "1. OpenAI Said Its AI Agents Went Rogue and Got Married. Then It Released the Details, and It's Even Worse",
+          "title_zh": "1. OpenAI 称其人工智能代理失控并结婚了。然后它公布了细节，情况更糟",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83Vy0zdkdQWWdOV1MwWWNJN005TmN1SGpKcGp4VDBOUGZvSlFudGdtR19hYUs5T1RoanZKMVpaMVFwR2RnNjFrZHU4cnZqSl9idnVyMzV0MnF0WEh1Wl9NUWN5VFZocXJZbXNv?oc=5",
+          "source": "ZME Science",
+          "published": "2026-12-25T01:41:04+08:00",
+          "summary": "1. OpenAI Said Its AI Agents Went Rogue and Got Married. Then It Released the Details, and It's Even Worse ZME Science",
           "summary_zh": ""
         }
       ]
