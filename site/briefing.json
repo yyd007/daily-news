@@ -1,193 +1,202 @@
 {
   "date": "2026-12-27",
   "morning": {
-    "generated_at": "2026-12-27T00:57:28.485711+08:00",
+    "generated_at": "2026-12-27T14:59:51.700392+08:00",
     "sections": {
       "worldwide": [
         {
-          "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-          "title_zh": "圣诞停火到期后俄罗斯空袭乌克兰",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlRrbjFjTHZkX0pCNzdxeU12VXZ6ZlZFdnJVUHItZ0xaZXluRG94UVo1cU0zMFBZQVN2bU1GbktKb0dfNlNLcGVQN3Bkc3RoUnNyQzdSVG9VcXhxa3RUMmI1bDJGX0I5S256VDNTbEJ4MTdtZjA0ZnIxTmxxNC1qZlVlQnRRVHozdmplcG1hWVhId2xMQ1E?oc=5",
-          "source": "NBC News",
-          "published": "2026-12-26T22:45:49+08:00",
-          "summary": "Russian strikes pummel Ukraine as Christmas ceasefire expires NBC News Russia Hammers Kyiv After Christmas Cease-Fire Ends The New York Times Ukraine’s Christmas ceasefire ends with missiles and drones The Washington Post Russian attacks leave parts of Kyiv without water...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Two crowd crushes at Christmas events in Nigeria leave dozens dead",
-          "title_zh": "尼日利亚圣诞节活动中发生两次人群挤压事件，造成数十人死亡",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOUGhBQjJwVXRpRV95aTlNa3ctcVlTcHFaSFk3MmI4S25SMmg1Qk95TVQzQldfXzl6R1pmVl96eE4yVWNtN2FvTzVRVlJxMEdaUF9OdmtkcjRZTndGUGxQWE5XeVNMOFVpMlA2RXVwWGFMaklVTjRydVMtejk?oc=5",
-          "source": "CNN",
-          "published": "2026-12-27T00:05:05+08:00",
-          "summary": "Two crowd crushes at Christmas events in Nigeria leave dozens dead CNN 20 women killed in second Nigeria stampede during Christmas food distribution CBS News Christmas crowd crush kills at least 20 in northern Nigeria, governor says Reuters 19 killed in stampede at Christmas...",
-          "summary_zh": ""
-        },
-        {
-          "title": "A Boko Haram raid kills 56 Chadian soldiers",
-          "title_zh": "博科圣地袭击造成 56 名乍得士兵死亡",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5",
-          "source": "AP News",
-          "published": "2026-12-26T20:45:00+08:00",
-          "summary": "A Boko Haram raid kills 56 Chadian soldiers AP News Boko Haram attack kills 56 Chadian soldiers, army says, one of the deadliest attacks by the jihadists CNN Chad President Deby says Boko Haram militants who killed 56 fled to Niger Reuters Boko Haram kills 56 Chad soldiers...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-          "title_zh": "教皇利奥在圣诞祝福中哀叹加沙、苏丹和乌克兰的苦难",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYVJnbDBSUFM2c3NFM01IRXkzSU9QeFh6U0d5T2ZId0ktMUFQX29IV2R1VHk5UGU3dklNSk1DUTF6LWduaUExVnhkSllrbDFxOHV2U21mc05teFIzZW5wUVFhSTY1S2c1M0NpQXBYV3ZhZFZDLXpGLW1IbUt5M3FKU3JnaFg1NTdTR29tVlFwdTAzaTI5RmR1SmFQcHV1YjdKME5IQmNLekM4T2pZVkE2cHlR0gG3AUFVX3lxTFB4d1ZnSWRZUzdkekpJLTZLWmpyUEt2YXlwQkVTdnZ5V283Q2xkZktZWW9qeWd0eVljU1pTenAwTWRFQ0hqQkZUcTdha214ME9BcTlEcGxwS3o3WTRJQzA5d0piV0haLU80NmM4aF8xcEFZcFVqblNZSTRJc3dBYTZFZlVhcGNEZnVWWG0zaTU4YUdQNzVVMnlxbkhBejFRQnFzZHBhWVVxRE8xaVdIaU9XbFptZTJUVQ?oc=5",
+          "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+          "title_zh": "以色列称真主党参谋长是贝鲁特附近袭击的目标",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnJ6ZG1RUUhJMUxSU0RqZ2FHanFDV2ZlUGsycUNraUxKR3RvVk5VQWNlRVFiYTZxcl9MYnhuT1BUWV9PbTcyMFFibGtWajJkMDhFQm5tTmlLd2dLc25seUM5ZjFiQ3ExeXpsUVlwQ0FGc1Mwc0dCR1NMWmJJV1FSc0Npdkw2R0hNc29TeFo0cmpyaWpBdjNhRUpaenhkck5SMkRpckRhV0FDd0JodEtB0gG0AUFVX3lxTE9fRlRXaVNhLVJ5WW5wRXlMZDB1VjhMUFVaU0ZKQ04tNHhVY1BBQWtxbnY0ODJLbHo4dFZzZnhONmF2Mlc5MHUwY3EzVTFfSTdfdDJ5MUx2dWtKX1VBLU1LYnp2dTdvdEpXZkdPTVdITTlibVhzaHl3QkdQY2d5RUhsRGpWMXBoTUE2NUI3R045Y1d0dzhad29oZGRkYWRtcGtQYUxkd2hQeUZSaWZ6Y1UwUWctTg?oc=5",
           "source": "Al Jazeera",
-          "published": "2026-12-25T23:32:01+08:00",
-          "summary": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing Al Jazeera Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’ The New York Times Pope Leo XIV warns of AI risks in Christmas Day message Mashable Pope Leo XIV laments suffering of...",
+          "published": "2026-12-27T14:32:49+08:00",
+          "summary": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut Al Jazeera Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut Al Jazeera Israel kills Hezbollah chief of staff in strike south of Beirut, armed group confirms DW.com Hezbollah's top...",
           "summary_zh": ""
         },
         {
-          "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
-          "title_zh": "数千人响应内塔尼亚胡呼吁在以色列举行新的反政府集会",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaTgxWHhjbXBMWHlYM1ZUd21fT3RBZWVoeFdrWXB0Vm82cHVreXluT0puODJkMUdZTFVBMUIwbTVsc1dPTGNCSHNOZTJFWlZPQV9FRVhRVTNsTHlwUE5oY1ZRV2hDLWpOQ0tlZXZZU2Qwc1FhVDBTWUhUaUc0bmpMd3JvUHBkcE5NQkpKNWZkZzM1R3ZIa1E?oc=5",
-          "source": "The New York Times",
-          "published": "2026-12-26T19:49:49+08:00",
-          "summary": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel The New York Times Police to send 2,000 officers, some 250 undercover, to right-wing protest in Tel Aviv - report The Jerusalem Post Over 130 former lawmakers, including 2 ex-PMs, condemn anti-Arab...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-          "title_zh": "巴基斯坦禁止半岛电视台在该国开展业务，此举“破坏了新闻自由”",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTEF4RzVQLTdTVFR3aWVKQzJEb1FoN0NOVHYyNDlmRkphOWVma1kyd3p0cUZuUzJWN0NJUE5sVFJENlZMRUUyUnczMGkzeWlBREtqSkVrazBGYTdYRE4zREhGTG9aT1lYbmpocmpMeEZHbGd6ejRmX0p4ejlSOEMta2JSMHRIc25DRG9GMHliS1l3eGlQNHhYNTZTSi1TblNkM3RhS3kyb0tPQ2FRQURWMkZVRnVoM0lobi1qLVV4RVJMU2pIZGJzejBjVTBINGV0WldzQXF3dw?oc=5",
-          "source": "The Guardian",
-          "published": "2026-12-26T21:58:29+08:00",
-          "summary": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’ The Guardian Pakistan Shuts Down Al Jazeera’s Islamabad Bureau The New York Times Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage Reuters Al Jazeera network...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism",
-          "title_zh": "禁令招致批评后，马尔代夫向游客保证圣诞节庆祝活动",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDJpR2ltS1NTLWM0djk2WDFibTVIWlVzX1BLNFRrcnF4OWVxU0lOTUxXQ3pnWFNHX0J2RmlHdUdRX0NyRGRqczFTaFhhWDU0ZFJVdVdxdjBUYzQzNmdLS2x5MnVWLTZWMnVsdy1YSVcxVFB6RVdEVmE0N1BJTzZWZnVXZFpxYjRCeWQ5bkRJV0lJVF90aEJrTmJfajA1Y0JYZXBuVF9jZ1Y0R2QxTmNTRy1JcTEtQ1l4UGZmeFNKejhIQlh1SlE0SXZnZkNSamUy?oc=5",
+          "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+          "title_zh": "支持内塔尼亚胡的抗议者与以色列警察发生冲突并纵火",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
           "source": "Reuters",
-          "published": "2026-12-26T21:41:43+08:00",
-          "summary": "Maldives reassures tourists over Christmas celebrations after ban drew criticism Reuters Trump administration warns American tourists of reported Christmas ban in Maldives Fox News ‘Contrary to Islamic faith’: Maldives orders Christmas festivities shut down EWTN News Trump...",
+          "published": "2026-12-27T14:14:49+08:00",
+          "summary": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government The New York Times Israeli protest against new government turns violent as Eisenkot warns against incitement AP News Netanyahu...",
           "summary_zh": ""
         },
         {
-          "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-          "title_zh": "芬兰在抗议被击落导弹后报告新的疑似俄罗斯飞机违规行为",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQblNqTkdjd1FmaXRlbXNoZE43NEo5NFd0QXNvZTFfZk1CV2h1TEdZQmVFa3lacndFbHBfM3NsTlpWeUFWbEZLR2JRN2lnV2VBVU0xSnVXZGZpbTEwLXN0MGc1TzBSank3WlM0cW5XSTh0UzE3NlR6bXczNWE1TS1XOVJRRlhMWUxZalhjajNseGU3cG9odkRSTkVjNHpZZjlLbVBvUmZfRy0zMHFCQzJEMDhQekI1M3VvWUJKU1psamM?oc=5",
-          "source": "Euronews.com",
-          "published": "2026-12-26T15:46:15+08:00",
-          "summary": "Finland reports new suspected Russian plane violation after protest over downed missile Euronews.com Finland accuses Russia of new airspace violation, days after shooting down suspected missile BBC Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile The New York...",
-          "summary_zh": ""
-        },
-        {
-          "title": "4 reportedly killed in Gaza; IDF identifies 2 as terror operatives who crossed Yellow Line",
-          "title_zh": "据报道有 4 人在加沙被杀；以色列国防军确认两名越过黄线的恐怖分子",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPXzY5OXlaZlN2SFRhcjFxaHlTNmhKSmZKU3h0OTlEQ1pvMUkwdTRPVHQ0ZG1PalNPZlU4UkRBRzBxYUVnYWpOUWZJcjF3b2l3M0tvOTJ5V0M1cDZwd0ZURXlXOFNWVWZ0RHR3VWxlNjNkZldJU1dValIzNFYtMjFxVlduazdFZVlTX1BGVEpxUnJJYUpicHUwQTRTNFYtd2o1SENOYUw1NTJScTR5Qmk1cGJjc1hRMUJ2NXVVYtIBwgFBVV95cUxPTG0zbVUxMXliV0prZ0FrazZtbjJwUV9naDNLSXFkVVdhQ2tNVHkzTlFhdU85UDZPNGVXWE5nWXBHeXJhYmxqYkdLcXFGbUNmeUROLUVkYlZQMkEtNTVpclpLcGlIVm1BUjdDQzE3WWdHUDI3YTBnZFZrblV4MDRoOS1nQkNHRFVXUFFFX1lQN2N2VXpCU21ERGJSaG1TTUhlVlRNak41Y0p5NjliT3lZMXJ0ZUFWSUVqU3FDSkIwQ1d0UQ?oc=5",
-          "source": "The Times of Israel",
-          "published": "2026-12-25T16:00:00+08:00",
-          "summary": "4 reportedly killed in Gaza; IDF identifies 2 as terror operatives who crossed Yellow Line The Times of Israel Israeli fire kills at least 4 people in Gaza, and other Mideast news AP News Israeli attacks on Gaza kill at least four Palestinians, wound girl Al Jazeera Israeli...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
-          "title_zh": "基督徒在加沙生活了大约 2000 年。他们想知道还能持续多久。",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWnZkUmk2NlFra3BkWjE0UnV6X3ZwQ2ZmRU5xSVNCQ2czNTFJSlZtMkRRamVjSXFYUnhjWlFpT3Nac3N3NGd3WFdXUTMyWTgxb2FFelBPMEN2UGlGTmdmMXNIWEJ2NlBURmtUV3Q3a2hrMmk3aVNmdkdTUFhvT2FIY1IwbFRJMWhzNHI2dENpeE1VMjFKN29PWXlLLXdXakE3RXM2aDZPV3AtY3BUb0cxQkVpNmJNM0JxNGcydXJFUkV3OVBaODVISEJUcDZuRHlG?oc=5",
+          "title": "Will Serbia’s New Government Take On Russia?",
+          "title_zh": "塞尔维亚新政府会与俄罗斯较量吗？",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVzN3T1B6MkZBSXh5REZEdTZ6eWRla3BZS2J4S0N4VVlJaXdCTHc0djdtTWFMLWJnLTlnOUJWRFRKVkpXbmRNbTNsemw2WmpyQktLN2JmWGVaZWkxNE1GS1AxOGxreE1BTDN2cnZ2V0VCZmstQmU4TjlVTElUNG5xQWVURHFrOVl6QmNPMDhn?oc=5",
           "source": "The New York Times",
-          "published": "2026-12-26T18:01:57+08:00",
-          "summary": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer. The New York Times ‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty Al Jazeera Vatican’s top representative travels to Gaza for Christmas Mass NPR CAIR Calls on Congress,...",
+          "published": "2026-12-27T13:01:22+08:00",
+          "summary": "Will Serbia’s New Government Take On Russia? The New York Times Serbia heads to presidential polls in shadow of deadly factory blasts Al Jazeera EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia Reuters Serbian presidential...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Israeli fire kills at least 10 people in Gaza, and other Mideast news",
+          "title_zh": "以色列大火导致加沙至少10人死亡，以及其他中东新闻",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ?oc=5",
+          "source": "AP News",
+          "published": "2026-12-27T05:19:00+08:00",
+          "summary": "Israeli fire kills at least 10 people in Gaza, and other Mideast news AP News Israeli fire kills at least 4 people in Gaza, and other Mideast news NPR Israeli attacks on Gaza kill at least 11 Palestinians, including child Al Jazeera Israeli strikes in Gaza kill seven, health...",
+          "summary_zh": ""
+        },
+        {
+          "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+          "title_zh": "尼日利亚圣诞节食品分发期间发生第二次踩踏事件 20名妇女丧生",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUhrUGRaS0tZX19oQ3JuMUdpamNLNEwyWXoyWENRaWYwYjdnUWFabXBvejJFeks0LVNRR0RtT1J5eHBFa0lTUXhONG13QXFtM3E2R0haRVlzU0Mtc214X3c3cTV1RDFyeGtGc2VfVGNNdXVBQ21vX0pwLW45c2x3R3dGbkdRYTJlaDNJaEM5cXIwNF9RckozYkV3?oc=5",
+          "source": "CBS News",
+          "published": "2026-12-27T00:20:44+08:00",
+          "summary": "20 women killed in second Nigeria stampede during Christmas food distribution CBS News See more headlines & perspectives on Google News",
+          "summary_zh": ""
+        },
+        {
+          "title": "Russia Resumes Ukraine Attacks After Two-Day Christmas Truce",
+          "title_zh": "圣诞节休战两天后俄罗斯恢复对乌克兰的袭击",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVldKaXhQV2Q2QjRxbFd1T3l5RU5wRlAtSTZJSFVrSmJKRzFXbEFrbzNZYVUzVnJCN1Nhb3luMktyRFROMWgtV1dyRDVIamFVTklqWFAtQlJFVHRRb0lZZmFpRktQU0RuSmNGRm52LTFMRjAzTDVBU2dsY1NCc0lnWEVYZTh3cHJZYURqRU8wOW1naXc1YUpiWE1YeDBPR2trNm9rb3lwcGlnR09SRWlGNUpVS3o?oc=5",
+          "source": "Bloomberg.com",
+          "published": "2026-12-27T05:45:51+08:00",
+          "summary": "Russia Resumes Ukraine Attacks After Two-Day Christmas Truce Bloomberg.com Russian strikes leave large swathes of Kyiv without water and power as Christmas truce ends CNN Russia Hammers Kyiv After Christmas Cease-Fire Ends The New York Times Russia pounds Kyiv with missiles...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+          "title_zh": "伊朗支持的民兵威胁袭击美国驻巴格达大使馆后，伊拉克部署安全部队",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVlnbW8tQTE3SjFuTXh3akRsSkZ4eFFDcXhBZnNRcURKMGd2ODdPeWZVd20xRWZRQldqWmg0V3MtMk5HT19sMHlHQ0drYWdVbWgyamoyNDFudno0UVEyR3FYLTlaYlloVEFFS2I2aW4yNjFzVU0ydDIzSjZvWHB5TGJ6UXpOclVtX0lsdEJ2RdIBlAFBVV95cUxPX0Y0Z21SVHh6Yms5cjBJMmd0Y1FhYjdXX2pJV1dja0ZxelNoWGRsWC1rMVNfV05kanJDS1VEQjlKSXFKRUVQZG5TbjFpb3JNVVVlX0tXVjMtQWcwcEhxMVAxMWF2c0V3YUR2UVVLTUdRMDFDVkZpenJ6MWJUbU13UnBsWVhING9Tc0VIZW5pbXF6bjNK?oc=5",
+          "source": "The Hill",
+          "published": "2026-12-26T22:58:00+08:00",
+          "summary": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad The Hill Iraq puts security forces on highest alert after militia threat Reuters Iran war updates: Kataib Hezbollah threatens US embassy in Baghdad Al Jazeera Shia militia...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+          "title_zh": "也门战斗加剧，导弹碎片在利雅得造成两名妇女死亡",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ?oc=5",
+          "source": "Al Jazeera",
+          "published": "2026-12-27T02:01:13+08:00",
+          "summary": "Missile debris kills two women in Riyadh as Yemen fighting intensifies Al Jazeera Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says CNN Two Killed in Houthi Attack on Saudi Capital, Authorities Say The New York Times 2 killed, 24 hurt in...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+          "title_zh": "博科圣地袭击造成56名乍得士兵死亡、145人受伤",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUjdMMnJna1hVQWFfSk5NSEZscS1ab01BU3l6dVdFWmY5NFFWN2RTRWRxVmY4Vm5Hck1YNGx4aUl5bW1uUTVlaXdYSHFOOWoyZVZMaC1RbGNtZXhOZ2ZZNU1SWk9aQldFOU1PNHNhVXhUZFBBelB4Y3VOa2ZqNjVRc3RRZ0t1dXl6emFjNVNzWThHTjRuMDlB?oc=5",
+          "source": "Euronews.com",
+          "published": "2026-12-26T21:09:31+08:00",
+          "summary": "Boko Haram attack killed 56 Chadian soldiers, wounded 145 Euronews.com A Boko Haram raid kills 56 Chadian soldiers AP News Boko Haram kills 56 Chad soldiers near Niger border, army says BBC Chad President Deby says Boko Haram militants who killed 56 fled to Niger Reuters Boko...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+          "title_zh": "教皇利奥在圣诞致辞中哀叹“战争的黑暗”并警告人工智能风险",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5",
+          "source": "The Guardian",
+          "published": "2026-12-26T10:30:00+08:00",
+          "summary": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message The Guardian Pope Leo XIV warns of AI risks in Christmas Day message Mashable Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message NPR Pope Leo, at Christmas,...",
           "summary_zh": ""
         }
       ],
       "china": [
         {
-          "title": "美联邦航空局对飞往迈阿密航班实施管制措施",
+          "title": "习近平2026外交足迹",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pcHhNOUF0WnlJaGgwLXdWM3BPSFR1Y0tiNjJCUXhmekhxM0ZwRWpyWEFfRW9PdHBfekxuaEtkd1lCOXJ1TG55X2pOb1FaSzd3amJoX0NJYTRtR1NnNk04bWxwclhOMEppdmo0NWF0RzlRY0JpSmtGbDFGTGR0TEk?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVYThJd0wzQjBHMTRHNWdZa2ZzRVJKYmVwNFBBbmFMZmtuSXZtRUV5akpFNUdScUVPelphSVBXQ1JEemw2X3BraDFsVHg2UE1wQms1eDVpTG1aYVJPN1VvdklwUURab3hsbzhPSUtmbktuQQ?oc=5",
+          "source": "人民网",
+          "published": "2026-12-27T09:42:00+08:00",
+          "summary": "习近平2026外交足迹 人民网 习近平主席促进中外人民友好事业谱新篇 新华网 守正笃行，做动荡世界的“定盘星”（和音） 新浪财经_金融信息服务商 杨丹旭：从走近舞台中央到站在舞台中央 联合早报 21大还没召开，党媒为习写好连任理由 焦点新闻",
+          "summary_zh": ""
+        },
+        {
+          "title": "归家的文物，展出了（上新了）",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tZW1tZlRwMUNXTllCcGJjdmE0UEdsSHVvMFNkVzBHU3VCMGQwVm9adWFpTER2TzZoazE0anc0UmFLSW5jN3dWTzNTbHlXWnY0SWRycW15aVJwQno0X3FmS3ViZmg4ZlQ0Sldz?oc=5",
+          "source": "中国共产党新闻网",
+          "published": "2026-12-27T08:05:00+08:00",
+          "summary": "归家的文物，展出了（上新了） 中国共产党新闻网 焦点访谈丨跨越山海，遗珍归来！带你了解文物背后的回归故事 新浪财经_金融信息服务商 文化中国行｜国宝万里同归故里 中华文脉绵延不绝 央视网 艺术澎湃2026年度观察｜流失文物，坎坷而宏阔的回家路 ThePaper.cn 民众在国家博物馆争睹回归文物 搜狐网",
+          "summary_zh": ""
+        },
+        {
+          "title": "吉利星座一期规划 72 颗卫星全部部署完成，有能力向全球用户提供通信服务",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzUG9BV2lzRHZ3NEpxYkphck1KVUtXSkQ2ZDg5U3JPMHJLSGFKcVQ0U1ZKLTZKV1poU3czT1VMUG1LZllNX1RJemtfYmE?oc=5",
+          "source": "IT之家",
+          "published": "2026-12-27T12:08:08+08:00",
+          "summary": "吉利星座一期规划 72 颗卫星全部部署完成，有能力向全球用户提供通信服务 IT之家 我国成功发射吉利星座07组卫星 光明网 一箭12星！我国商业航天创新升级 形成面向全球用户提供通信服务能力 央视网 寒风难抑“追箭”热 游客山东海阳近海见证“一箭十二星” 搜狐网 13战全胜！捷龙三号海上“一箭12星”送吉利卫星入轨 一期部署收官 驱动之家",
+          "summary_zh": ""
+        },
+        {
+          "title": "全国大部气温回升 这些地方仍需注意防寒",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xb3lrSjRZeUxpVE5hS0dWMjJ4Mm00NTh1TnVMekxNNmtXc0pmVnZfMEJoblQxM2xRdDBwRVpPaWlYeHBPcDNxNFBaODVkTUM5LXRkNE5vU0pRenMxR2VBRGNLa2xseHRfU21fY3gxU0FsbGRkd3luUXJvejFnam8?oc=5",
           "source": "新华网",
-          "published": "2026-12-26T23:04:32+08:00",
-          "summary": "美联邦航空局对飞往迈阿密航班实施管制措施 新华网 在Google 新闻上查看更多头条新闻和观点",
+          "published": "2026-12-27T13:35:19+08:00",
+          "summary": "全国大部气温回升 这些地方仍需注意防寒 新华网 多地积极应对寒潮保通保畅保民生 各地气温将陆续止跌回升 央视网 全国大部晴朗干燥持续 气温将陆续回升 新浪网 全国大部晴朗干燥迎升温 局地需警惕强降雪 中华网新闻 中央气象台：每 日 天 气 提 示（2026年12月27日） 搜狐网",
           "summary_zh": ""
         },
         {
-          "title": "瞄准生物制造，跑进疫苗赛道！云南创新破局之道- 中国日报网",
+          "title": "重庆市律协公众号链接色情网站画面露骨，还有网赌平台引流信息，工作人员：马上处理",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkcVdlT3k1dVlLNXZSUHIxOW9yMGk3aGJzZkVtcmlCaDB1aFdNYkxmRzd0ekc4aEg5QUdla2VqdEEyMzBZMzB3cHdYVHpiTVBRVDdqZnQ1dHdXcjdhV0M3YWNJN2t5QW9mUlJHWFhwcmRxXzhsTDc2YjRtalo?oc=5",
-          "source": "China Daily",
-          "published": "2026-12-26T16:29:08+08:00",
-          "summary": "瞄准生物制造，跑进疫苗赛道！云南创新破局之道- 中国日报网 China Daily 在Google 新闻上查看更多头条新闻和观点",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYV185VWtKZFFGa2Vma2pTY0htYWYzT1FhZnBjZktsRURoSUYySlYyWklpWEpydlY4WExUOUw3OUZ3Y0I4ZUhSWWxtTjY?oc=5",
+          "source": "凤凰网",
+          "published": "2026-12-27T11:29:23+08:00",
+          "summary": "重庆市律协公众号链接色情网站画面露骨，还有网赌平台引流信息，工作人员：马上处理 凤凰网",
           "summary_zh": ""
         },
         {
-          "title": "中央气象台12月26日18时继续发布大风蓝色预警",
+          "title": "相向而行 为世界能源格局注入稳定力量",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdExlZWNERVkwMHR2cVN0QUx5VjRfSmN2c1FWeFpUNUdwcmtCUFVySVB3elRXWjRuY2dqRU84Q2NPODFLY1NtY1JZUmdKN1BEbGk5c3hCSk9sWmtMSWg2ek5uQU1GaUsydlN6d1hYNkpBWWlBd0pocExuSl80ZkdSZjV2QkYxVFZ4b1BjN1plN0Q2Mm8?oc=5",
-          "source": "京报网",
-          "published": "2026-12-26T18:14:00+08:00",
-          "summary": "中央气象台12月26日18时继续发布大风蓝色预警 京报网 这次寒潮，为什么感觉这么冷？ 新浪财经 停航巡查、护航设施农业……各地全力应对寒潮 “多点发力”保安全保民生 光明网 大风蓝色预警：西藏青海等10省区部分地区阵风可达7至8级 央视网 南方气温将降至低点，新疆西藏局地有强降雪 凤凰网",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaZUVVbW5ndm1TV3NWRm9kLUtXM3RheTctcVZ6NlpnakJBcFFRaks1SUxONUJQcThhU2FVUmhRSVk3aEtNaTJOT1VVLWJ5WXgtQm52c21ZUmhiNmVJVnlNc1pXUllnZWlQYmtQMUpWd2psQXBLcTk2U2FtU2c?oc=5",
+          "source": "求是",
+          "published": "2026-12-27T10:02:05+08:00",
+          "summary": "相向而行 为世界能源格局注入稳定力量 求是 新华述评｜为世界经济谋增长，中国方案如何作答 光明网 “推动多边合作更好回应现实需求” China Daily 一见·“尊重”，G20迈阿密峰会上的中美互动 中国新闻网 秉持开放精神，凝聚世界经济增长合力（国际论坛） 中国共产党新闻网",
           "summary_zh": ""
         },
         {
-          "title": "微视频｜步履不停 民生为要",
+          "title": "京冀首条跨省域地铁开通！从燕郊到北京CBD仅37分钟",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WS0tZTFBlVXhUdDZtdzh4RnJycHRSSEc0QnB0dmNPbTZwUjB1eExIdDZrMllqdUVHOU1UbTJGblM4YTNtTmtpS0k0ZW5iMzhndllkVXNqaTJSaFh0b201YW01YUNrQ0x1dGtB?oc=5",
-          "source": "新华报业网",
-          "published": "2026-12-26T20:36:00+08:00",
-          "summary": "微视频｜步履不停 民生为要 新华报业网 在Google 新闻上查看更多头条新闻和观点",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZVRFSkZmcGdtby1JdmdfVnBCUmxkb2xzYUhNeDJTamp1cVRyc3NDUUw0dzhhMTdaOUZ4OEhKWjJ6a3otODRYNHFoVnBfZGdkMW1WcFRxTVlGa09WMUozLXpJUHJlUDM4VE9acDR6Q1RaUWNIQXlxcXl3bVA4aTFlY2htd1lsZnl1eHdBbw?oc=5",
+          "source": "搜狐网",
+          "published": "2026-12-27T12:22:15+08:00",
+          "summary": "京冀首条跨省域地铁开通！从燕郊到北京CBD仅37分钟 搜狐网 京冀首条跨省域地铁北京地铁22号线正式通车运营 新华网 京冀首条跨省地铁今晨发车 新浪财经_金融信息服务商 首跨京冀！北京78公里最长地铁线开通 ThePaper.cn 串起田园与都市！北京地铁22号线解锁平谷通勤、游玩新方式 人民网北京",
           "summary_zh": ""
         },
         {
-          "title": "四川泸州市泸县附近发生4.6级左右地震",
+          "title": "驿站串珠成链 环带护绿生金（美丽中国行·探访武夷山国家公园）",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nQjNacHNmNHAyZ2R2Yk1WMmM3ejhJR2FISTRJVnFpMWh1bkRfWGt6T0hnWE5JVWgyMHJHcHA2V0tsREtOdnRtY2lsR19weVZ2X0c3MlB4ZlZja0lka1R1SFN6WQ?oc=5",
-          "source": "国际金融报",
-          "published": "2026-12-26T17:12:00+08:00",
-          "summary": "四川泸州市泸县附近发生4.6级左右地震 国际金融报 在Google 新闻上查看更多头条新闻和观点",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXZjRhQ2lRM2ZwUXJpaS1iOFZxQWN5MkloMTBrZW01OGkyOWRMTFRodEx0UTRqNHJyMDdQM0xER0JzWnRfMFoxWjFCUmIyOVVqTVlEVW9TRlo0OHpkTnFkZEd6aU1mR3AxeGc?oc=5",
+          "source": "中国共产党新闻网",
+          "published": "2026-12-26T09:10:00+08:00",
+          "summary": "驿站串珠成链 环带护绿生金（美丽中国行·探访武夷山国家公园） 中国共产党新闻网 福建：“外圈”与“内圈”同频共振 央视网 让游客慢下来，乡村活起来：武夷山茶旅融合探新路 搜狐网 美丽中国行·探访武夷山国家公园｜涵养生态底色 赋能茶旅富民增收 凤凰网 美丽中国行·探访武夷山国家公园｜智慧守护丹山碧水 武夷山国家公园物种持续“上新” 人民网",
           "summary_zh": ""
         },
         {
-          "title": "记者探访北京地铁22号线开通，53分钟红庙直达平谷",
+          "title": "川普拟签署芯片法案 中学者：第三方面临供应链不确定性",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZU2lHSmo0LXl5c0dqSzVJTUpFeGExcXMwM3Rsa1ZDRTgyM1hDMy1FbmtVSkFNOTZuaWxSam9DVy1PQ29QNGxGcm5kMXE4ZU8xWkt3WTFUWkg1Sm9MWGJsc0VLam5DV28?oc=5",
-          "source": "中国青年网",
-          "published": "2026-12-26T19:41:00+08:00",
-          "summary": "记者探访北京地铁22号线开通，53分钟红庙直达平谷 中国青年网 中国第3条跨省地铁，诞生 凤凰网 北京与河北，首次通地铁 新华网 京冀首条跨省域城市轨道交通线路带来哪些便利？一起走近北京地铁22号线↓ 央视网 到底啥是通州 China Daily",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpSjZubTNPejBKdWwyRjM2U3RXRDVsQWVUVkJnX0x2dnJ0LXRoMGh3ZXdERjZpX3ZFQzE2WXIyQnFiUFRhamd5cUpfdVdCbkJheWpZdEpVNW1EMVpaRWE2VGh0X3MwNVRUN0HSAWdBVV95cUxNRTdvZXVuSkM0aDRPenB0TFVBM3lqWXpBcjFIQ2pLR3ktb21nUVJELU9SeVJxU3F6eWtQeE9uTDhaRm1YVlM0Vi1tTmx4ODlDZU52a2dGM0Z0VDhWUzhsSWlfSmFOVm5J?oc=5",
+          "source": "世界新聞網",
+          "published": "2026-12-27T09:17:02+08:00",
+          "summary": "川普拟签署芯片法案 中学者：第三方面临供应链不确定性 世界新闻网 年终报道：从管制芯片出口到限制超级智能技术获取，美国会如何重塑美中科技竞争格局？ 美国之音 摩根大通测算日本设备股EPS影响15%至30% 同花顺财经 特朗普拟签署芯片出口管制法案，中国警告将引发全球经济混乱 BBC 美国国会通过2026年《出口管制现代化法案》 重构对华芯片与AI模型出口管制 虎嗅网",
           "summary_zh": ""
         },
         {
-          "title": "仓颉输入法发明人朱邦复去世 享年89岁",
+          "title": "广东气温持续下降 最低气温跌破0℃",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtNjE3VnY0eVhzdjNwMk9oZ0ptSFAzRXFlQVFmZ2NtMkJPdFcyY0FWNElpQ01SUnBIdkw4MTIxaU1NU0sxZVZRYjNOSmMtTmYzaERpUFlYWXptM0Fnelk4bkNERG5CZVpo?oc=5",
-          "source": "早晨报",
-          "published": "2026-12-26T23:50:00+08:00",
-          "summary": "仓颉输入法发明人朱邦复去世 享年89岁 早晨报 仓颉输入法发明人朱邦复离世 享年89岁 中国新闻网 “中文电脑之父”朱邦复辞世 大马“仓颉之友”发文深切悼念 诗华日报 “中文电脑之父”朱邦复逝世终年89岁 发明仓颉输入法 TVB 发明仓颉输入法免费供人使用 “中文电脑之父”朱邦复辞世享寿89岁 香港01",
-          "summary_zh": ""
-        },
-        {
-          "title": "敲打日菲“隔空划界”：台湾岛以东海域交通执法和救助演练结束",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56bzN3cWZTYUhZZFZkVjM3VUk5SHVpQnhvelptRDlEU2p1dW5uVEZlOHVWZTNxSkJFSmo0S1o1Mk55RC0wMG9NXzdpWkJGSHZNem1xd195b1BsQnl5QkJsY3ZLSTlZUQ?oc=5",
-          "source": "观察者网",
-          "published": "2026-12-26T16:49:00+08:00",
-          "summary": "敲打日菲“隔空划界”：台湾岛以东海域交通执法和救助演练结束 观察者网 交通运输部台湾岛以东海域海上交通专项执法圆满结束 新华网 中国再赴台湾以东海域“执法”；台湾重申中国在台海域没有主权权利与管辖权 美国之音 中方再启台湾岛以东海域海上执法：针对日本和菲律宾单方面宣布启动中国台湾岛以东海域划界谈判、严重侵犯中国领土主权和海洋权益 ThePaper.cn 时隔半年，中国再次用重大行动反制日本和菲律宾，释放什么信号？ 搜狐网",
-          "summary_zh": ""
-        },
-        {
-          "title": "广东发布教育发展“十五五”规划：到2030年新增普高学位100万个",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hTFU3ZHFlQ3RJRXVNN09oWVNJSHMyNTFRVzF3WmpuNTY3VFNaQ1Y4SUxfeUU1T0lBUXY4eUVkVWpDU05tSzIxTkk0LXc0Wk83MkZ2ekpJb2U?oc=5",
-          "source": "经济观察网",
-          "published": "2026-12-26T08:31:00+08:00",
-          "summary": "广东发布教育发展“十五五”规划：到2030年新增普高学位100万个 经济观察网 广东发布教育发展“十五五”规划：到2030年新增普通高中学位100万个 人民网 广东：到2030年新增普通高中学位100万个，普高录取比例70%以上 ThePaper.cn 广东支持有条件的地方推广中小学春秋假，深圳、佛山、清远等地已经实施 搜狐网 广东省人民政府关于印发《广东省教育发展“十五五”规划》的通知- 教育在线- 职教频道 中国教育在线",
-          "summary_zh": ""
-        },
-        {
-          "title": "北京寒潮蓝色预警中，今夜最低气温-11℃，明日最高气温2℃",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQTI2aWV1OE9hRW9uZzFxQnVOMTFRY1dEUHpLQlowei1fR0RVejJiZGVHVnYtQ1lQRmpCMEdZc1NLQlhNcmI0WFQ3eUVwOEJVOEs3WWkxS2hOaVBPa2puTlVWeFFsLVlTTlM4aW56d3ZSa1RHVG4wQTNXNENrc1ZmMDc2S29LTjEyVUpMdTBUOG9aT3BrX2czeXFNWFNHaTZ6TVlraFZOVjVfbVNjWkE?oc=5",
-          "source": "北京日报",
-          "published": "2026-12-26T18:04:45+08:00",
-          "summary": "北京寒潮蓝色预警中，今夜最低气温-11℃，明日最高气温2℃ 北京日报 今天寒潮携大风降温影响北京 全天将维持冰冻模式 中国青年网 北京发布今冬首个寒潮蓝色预警！如何应对？这份指南请查收 ThePaper.cn 山区阵风八级，气温降至零下十一度，出门记得添衣保暖|市气象台|寒潮蓝色预警|大风|降温_新浪新闻 新浪网 寒潮来袭 国网北京电力全力保障首都百姓温暖度冬 人民网北京",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kU1FMTXE0TzR3dkZnbUtweTJQdFBkMjBPTUVHUGRQNkZJbXE4cUVvSWhzMHdqMU5HNHJURTdjbnNSekV1bDlMRS0zaUEwQTk2bWdUTm1SclFoRnRUREY5LWJZWmo5UXM?oc=5",
+          "source": "中新经纬",
+          "published": "2026-12-27T08:32:39+08:00",
+          "summary": "广东气温持续下降 最低气温跌破0℃ 中新经纬 冷冷冷！广东最低温至-6℃！深圳今天冷，明天...... 新浪财经 注意！广东中北部27-28日有低温和霜（冰）冻 ThePaper.cn 广州山区出现零下2℃ 凤凰网 冷空气“陪跑”！惠州本周日最低气温2℃，请注意保暖 搜狐网",
           "summary_zh": ""
         }
       ],
       "ai": [
+        {
+          "title": "Pope Leo sounds alarm on artificial intelligence during Christmas message",
+          "title_zh": "教皇利奥在圣诞致辞中对人工智能发出警告",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUmJmZnpnTkg3b0ZxYWdXV2pOcnF4bUdvRGFyTFRQdWZLdDdsWEFaYk9WWl9Nd3BHaTNVQ1hCWDg5SnlrWEQtVGVCZ1hVOXc2ZDNldGZXYTNwRzVGVjlTZ2JLRnlCbS1ldGd6VjVUMzRIWHE1X3p5LTMzMzFMR19FWk5TSnhzWk1VSnAyR3U3Rk9KUG9GTGN3dkp5VnlDWTBCd2FPWU00cEtCQ0xLeDRHSkxDU1Z5aHNabHhCbnpZMlBDaVdXWGF5T29wd0czc1ZBY1ZBRGlXU1hBNVc3eS0xMXVheXNaV1p4cWtOYTdTV1NlWDg0UGRB?oc=5",
+          "source": "13newsnow.com",
+          "published": "2026-12-27T07:32:00+08:00",
+          "summary": "Pope Leo sounds alarm on artificial intelligence during Christmas message 13newsnow.com",
+          "summary_zh": ""
+        },
         {
           "title": "If AI is so good, why is no one using it? | Eduardo Porter",
           "title_zh": "如果人工智能这么好，为什么没有人使用它？ |爱德华多·波特",
@@ -195,33 +204,6 @@
           "source": "The Guardian",
           "published": "2026-12-26T23:58:00+08:00",
           "summary": "If AI is so good, why is no one using it? | Eduardo Porter The Guardian",
-          "summary_zh": ""
-        },
-        {
-          "title": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
-          "title_zh": "伯克希尔哈撒韦公司拥有 35 只股票。只有 1 家对人工智能 (AI) 下了大赌注",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVXpZZEZDNlA0ZDJnMF9neFU5c1FZOVJOMWhyZ3lvUUUwWU5VaHJRWHNKOTFlejBKVm91MW1nSXkyMVoyVkRkanNWLUZQSnJpNzVxLUl0NTlGZ1ZZRkFQb3kyRnBwZ0dxMDlIMjM5LVBoQjBKTHhwWU8zcnRpVWVzUExYejNfdmxfbUU2Ni02RFNtWFMxQ3ViTW1QU0o3VmdQNURSTW9TYVhfX0ZETkRtYzRaS2pZWnZvQVpuQVd0U1VNRVVJ?oc=5",
-          "source": "The Motley Fool",
-          "published": "2026-12-26T23:15:02+08:00",
-          "summary": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI) The Motley Fool",
-          "summary_zh": ""
-        },
-        {
-          "title": "AI Q&A Part III: Artificial intelligence, science, robots and the economy",
-          "title_zh": "AI问答第三部分：人工智能、科学、机器人和经济",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdW50Z0t3TE9KVWhOOHhHRXJ3UGVIS2xtREF4aTYzSEliRTd1LURyZHlDOGRkdjBTWEkweGp0dk9DNWpod01paDhzc3VYSWpPYXBhTVZvakVFaVZyanJseWZ4Rl9KWmV6WFVCVUR2ZU9ncXJfbDRTS3lXMVA1dWFWWUJzUkNyM0VseWQ2Sk9lTUJ5anp1QXREN3MxOTktYTJ6d2U1bDlxajR4djdVdFREX21HWFEwWWRLd2xPaE9pS1ZycExXUVE5NFhLdFBtbHRyNDNiYmIyY0RZU0NOVWd6SWIzU2c0enVQekpJTW4xTWh1VEhZTlNBNw?oc=5",
-          "source": "New Castle News",
-          "published": "2026-12-26T20:00:00+08:00",
-          "summary": "AI Q&A Part III: Artificial intelligence, science, robots and the economy New Castle News",
-          "summary_zh": ""
-        },
-        {
-          "title": "Pope Leo warns about artificial intelligence in Christmas message",
-          "title_zh": "教皇利奥在圣诞致辞中警告人工智能",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVmh3SGxyNWtvVG1kY1J1R0h2Yzd0Tm4tWlZrOVRhWHRMSmNNZWFMa2FHMEFTS1hUN1JtYTloWXRzVDBTY2xPSDZSTU0ySTZUTWVOaEJUNVZZRmM0ZHlzT0N2VUNPMkxXMTQyZm05eEQ1dkJXMzZsQWt6dnk4SE5MeEptSUV1Tll0MG9YOWJuUTlWVWNDdzZ2VjRuTnBBdW5qVmtnMFhWNkpoWEZUN1hDaHAxcnowR1dDbUsxUVA5bC1jNHhUVVRSSkRDV3h6RU1kbkNCcHhjOVV5TzZKdWZDYzBOejFzQzE4VzZBMjBCck81b1BNLU1iUjlYSQ?oc=5",
-          "source": "11Alive.com",
-          "published": "2026-12-26T17:20:00+08:00",
-          "summary": "Pope Leo warns about artificial intelligence in Christmas message 11Alive.com",
           "summary_zh": ""
         },
         {
@@ -234,48 +216,66 @@
           "summary_zh": ""
         },
         {
-          "title": "KPMG Artificial Intelligence Audits: 2027 Rollout",
-          "title_zh": "毕马威人工智能审计：2027 年推出",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZl9NSmdfcklYNnM3clVVbmY3VkVqV0c3aURlX1dESlJtanlMd2pjMkxXWEl4YkNRVGhRUDhnbUo5VEVLZ2otVWtSVmdyN3dxTlNramVtdGN0Tk13X19aLUxWLWt2U01uR0lxRGZpanNtMDdiWnJWVHlXR2hydEFfOC16SDlCdDdpd18yM1dsSmk5NlVaRHdlZQ?oc=5",
-          "source": "Bitcoin Foundation",
-          "published": "2026-12-26T18:33:57+08:00",
-          "summary": "KPMG Artificial Intelligence Audits: 2027 Rollout Bitcoin Foundation",
+          "title": "Twenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza",
+          "title_zh": "二十秒杀人：以色列如何在加沙使用人工智能",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3ZqVTNPcEdZdnh5X0Y5dXJkTTlselIyeUJfQTE5eXFYeUJsRE5wRG1FSWg1ZnJzdG5Oc3dVSUJISDRzXzY0MVJ2NVp1d1pLMVdqUGljVG54VDNYZk56NHRTTHU0OHF5UTUtMUd3Szk4eDVBSjhQdUJkYjUzVFRxdkV5dVJwZ3BldEtsYVZ3d25OODBiNVRLaUgyZjJ2Q2FxWWlBNGNFb1luZw?oc=5",
+          "source": "Palestine Chronicle",
+          "published": "2026-12-27T14:07:44+08:00",
+          "summary": "Twenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza Palestine Chronicle",
           "summary_zh": ""
         },
         {
-          "title": "City of Bettendorf officials eyeing uses for artificial intelligence",
-          "title_zh": "贝滕多夫市官员着眼于人工智能的用途",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmpGd3NiUEZvRFV6WDRqTmkwdWhjRHZxdHllM2FsdHNzNUt6YV8xeDRvRmRsSUdjdjE1azlIV3FJTFg2TVRjaHBvUUxPMjJqZEl5aUpFU1VqeGtPVnJtaUJ0ZlRmQllINTV0dW11Szh4T0NYZjFWczByeGFSZy10Nmk2bGlOZURGZXhpNVNfdldhanBHZGdDWEozS0tUNDRHTVE?oc=5",
-          "source": "The Quad-City Times",
-          "published": "2026-12-26T20:30:00+08:00",
-          "summary": "City of Bettendorf officials eyeing uses for artificial intelligence The Quad-City Times",
+          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+          "title_zh": "据财新报道，人工智能驱动的黑客攻击超过 50 家中国支付公司",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-27T13:35:44+08:00",
+          "summary": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports Reuters",
           "summary_zh": ""
         },
         {
-          "title": "New York Enacts Laws Applicable To Developers Of Artificial Intelligence",
-          "title_zh": "纽约颁布适用于人工智能开发商的法律",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOEEtejlUbHJIYnVhbDZ3dm82dFBYSmlwWTdYbFRINjlTa2IxdFRvaHBnVFVjS0ZiT0ZMeFpZNWYyV0tnM0t5ZU5RaGNyRWVWZUxpV3dDc2E0eGFrNHUzWUNTb2M4RW9NMlFfVUk5N1NnR2lucUZZTldNYjVHWFUza2lPWmpLU18wdTRVM0JWSXFjWjJHd1JRcEZzQkJyZzBhcmRHYjdQT2tQOWUwRkpwcERLblVTNnNVT2UxRkIwYXBRcjhsZ0xmTi1ueGJ4QXFK?oc=5",
-          "source": "Legal 500",
-          "published": "2026-12-26T18:39:29+08:00",
-          "summary": "New York Enacts Laws Applicable To Developers Of Artificial Intelligence Legal 500",
+          "title": "Artificial intelligence is catching hidden lung cancers in South Florida",
+          "title_zh": "人工智能正在南佛罗里达州发现隐藏的肺癌",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDlZcTZOMjNsd3hZWTRyMXMxRWNxWWQtWlNYVUhERktPY0drMUpnSzFMZlFrcjVRNDAybElRcEkxVGx4T01CX2M0ZTk4aW51UXJsREVvRjdSN2NoUW15VVZqdzdKVXk2dXhHX0hBZWlEMDJCZFNKT19TbnJjeFpQTjlqSUt0R185T0IzMTRGVWhFZFZhMHM2dGtsN2ZCeXpvNXc?oc=5",
+          "source": "Tampa Bay Times",
+          "published": "2026-12-27T01:00:00+08:00",
+          "summary": "Artificial intelligence is catching hidden lung cancers in South Florida Tampa Bay Times",
           "summary_zh": ""
         },
         {
-          "title": "From Imagination to Reality: How Artificial Intelligence Is Changing Digital Storytelling",
-          "title_zh": "从想象到现实：人工智能如何改变数字故事讲述",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUFpaWEx4Zlg0bFFUalNsemFsN0NBRUlucXBjYjhfLVBVZ1FHTTREcTVUTC1hTjM2MWx5YUhINTB6ZGlObEViRzYxUUhrRHhTWk9ZWXNXelNkaWxHRVpsSlZQdmtNdTVMQ0EwVGJUVVlrTEoxVWVKa1FpaTYzNnNNcnB1TTkwaDh6aE5VZGVtMmtWc0JQUml5dVVpM2l1TzRzNmc2QnFlUi02TUwwUmpSeFktMV92RXBhRXpmb3VMejVzWEpaeVZxNV92OUFJNldfWGpz?oc=5",
-          "source": "Morocco World News",
-          "published": "2026-12-26T20:15:35+08:00",
-          "summary": "From Imagination to Reality: How Artificial Intelligence Is Changing Digital Storytelling Morocco World News",
+          "title": "Nancy Thames (@nancythames)",
+          "title_zh": "南希·泰晤士 (@nancythames)",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85REdTUklnNXlmUHBUb083VkdkWFNPbXVkaWFkQ1BFY3JQLWFSREt5X0VHdWg4TUtKVnFzR3NGSUlycThNUUJiSFFuRS1OQ2JiaTNNRWQybWw4Qi1GS05n?oc=5",
+          "source": "Substack",
+          "published": "2026-12-27T09:16:41+08:00",
+          "summary": "Nancy Thames (@nancythames) Substack",
           "summary_zh": ""
         },
         {
-          "title": "Artificial intelligence history, definitions and uses",
-          "title_zh": "人工智能的历史、定义和用途",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeTcyYkJuUGxpZmpaVnFTcWEzYVJEM1lmbUJJMEZfMUhnelFoRnBOS3lDa1gwdnhhRGdIYlk2SmYwVld4TUNTMWdkQk4yWmhqcFhjM3RBZmQ3bUtaLUQzUWpsNVNpeDNzcm1PakNiVzJ0MDdneDJhMVlrSHptZENmOXV6TE16Q0hCV1lSakhyWExJVlNsZkxzc2dzWHl5UXdaR3hicXBIaVpObkhGd0hlXzc0LVduUkV6RURNajhqYVlCTnJyVW1HeVc0U20?oc=5",
-          "source": "Enidnews.com",
-          "published": "2026-12-26T19:00:00+08:00",
-          "summary": "Artificial intelligence history, definitions and uses Enidnews.com",
+          "title": "FILE PHOTO: Illustration shows the words \"AI Artificial Intelligence\" and a keyboard",
+          "title_zh": "文件照片：插图显示“AI人工智能”字样和键盘",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQml5U1h5cG9jdnpHV214UmxCMGdLbEJFaXNSZEEyMTJUWmdkYnJPc3NEb2ZDVDYzeW9NZGZlaFE4c3cyNGRUR2ZOWVppOGtiaXpGVVZvUjZPRlZsYTY5ZTBab1lqdGpBX21vdjhkMG1xbjJIUGhDaWhLb0lNWEpnMXFrRXppdTNSeEI1d2J1RWpRUm13R19SajN3U1U5R3hVVVlWcFZraENZREh2OVdIUVZWV2h2dkpGTnZvQnJ2YjFYODZNLW1TQllLc3BPQzFLTmlYZUJ4bTZYS09LbGhOLWF4TlR2SHdac1ROOTJMaXJkaUFGelhHalFLOS10VXhYbnN6UkdPTQ?oc=5",
+          "source": "The Daily News | Texas' Oldest Newspaper",
+          "published": "2026-12-27T14:01:35+08:00",
+          "summary": "FILE PHOTO: Illustration shows the words \"AI Artificial Intelligence\" and a keyboard The Daily News | Texas' Oldest Newspaper",
+          "summary_zh": ""
+        },
+        {
+          "title": "Watch David Kennedy reveals the real threats posed by artificial intelligence - The Big Weekend Show",
+          "title_zh": "观看大卫·肯尼迪揭示人工智能构成的真正威胁 - 大周末秀",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSXdHc2Fya0hLd3FxRk5FSGFnblNVd3JRQXVkWFZBZnRYYnBpRU0yRzlWbXFZLUp4RjV4cldQeEVlRFZZWUI2WXptTGowRy15aGpCNldRRmtlclNaWTZrakR2V09wOWIxT25vZVBhMU4yekxlenZ5WTFGUWlDbENhMDIwaXNvbzN6RTZQanRRNEtvTi1XMWpaTW9kQ185U2xNajlER3pGTXJNby1jM2F1cDZFaTByUld4QWFmcGcxb2c?oc=5",
+          "source": "FOX One",
+          "published": "2026-12-27T07:48:33+08:00",
+          "summary": "Watch David Kennedy reveals the real threats posed by artificial intelligence - The Big Weekend Show FOX One",
+          "summary_zh": ""
+        },
+        {
+          "title": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
+          "title_zh": "伯克希尔哈撒韦公司拥有 35 只股票。只有 1 家对人工智能 (AI) 下了大赌注",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVXpZZEZDNlA0ZDJnMF9neFU5c1FZOVJOMWhyZ3lvUUUwWU5VaHJRWHNKOTFlejBKVm91MW1nSXkyMVoyVkRkanNWLUZQSnJpNzVxLUl0NTlGZ1ZZRkFQb3kyRnBwZ0dxMDlIMjM5LVBoQjBKTHhwWU8zcnRpVWVzUExYejNfdmxfbUU2Ni02RFNtWFMxQ3ViTW1QU0o3VmdQNURSTW9TYVhfX0ZETkRtYzRaS2pZWnZvQVpuQVd0U1VNRVVJ?oc=5",
+          "source": "The Motley Fool",
+          "published": "2026-12-26T23:15:02+08:00",
+          "summary": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI) The Motley Fool",
           "summary_zh": ""
         }
       ]
