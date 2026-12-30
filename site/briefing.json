@@ -1,88 +1,43 @@
 {
   "date": "2026-12-30",
   "morning": {
-    "generated_at": "2026-12-30T03:03:04.314559+08:00",
+    "generated_at": "2026-12-30T15:48:07.973412+08:00",
     "sections": {
       "worldwide": [
         {
-          "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
-          "title_zh": "Habemus canem：梵蒂冈确认松狮犬是教皇利奥家庭的一部分",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmJzZkZjM3JUemQ4YndwOXp1ZE5nanNScFdhcEVFdEcwMGFrWFktcEZwWXhWQUNoUzZFNjVIdUtTcXZGYmNvWktNTTBtbmxYbmt6YzdqR2ZTcnQtRzJFdDFtejFRdmQyeDFES01tcFBMcGZKMmp5Zk1fVW1EUVdfUGsyMHhZMWY3N2NvbkNfazJUdWtUeXNYOA?oc=5",
-          "source": "AP News",
-          "published": "2026-12-30T00:13:00+08:00",
-          "summary": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household AP News Meet Max, the new Chow Chow puppy gifted to Pope Leo CNN Chowlelujah! Pope Leo welcomes a chow chow puppy, Max, to the Vatican household NBC News Max, a puppy welcomed into the papal...",
+          "title": "China holds naval, air patrols around disputed Scarborough Shoal",
+          "title_zh": "中国在有争议的黄岩岛周围进行海空巡逻",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHVULXVob2RxczYwV25XLXJfQVFOek1QLWU1b3YxenJ0MENJbV9IeDRlVnMxQmx6MWNMNFNiSlVVQU5UY2Q0RXdqZmR0LXJXYjd2SW5zNmgwenRyd0NUVnB1SmFxajBpWXpkSTBYN1BuY00wVWlQSlFJWExPYmlXZ2FnaTFKdDdIUTJYMXFvZkRCcWwxbG9lcTRaRmthTVhHRXVnUThEdDVITjR1SUFTUg?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-30T10:23:10+08:00",
+          "summary": "China holds naval, air patrols around disputed Scarborough Shoal Reuters Expert warns Philippine military drills with outside powers near Huangyan Dao could escalate tensions 巴士的報 China Shows Force in Disputed South China Sea Waters As Japan Steps Up Vigilance news.sbs.co.kr...",
           "summary_zh": ""
         },
         {
-          "title": "An 11-year-old boy is Mongolia's new spiritual leader",
-          "title_zh": "11岁男孩成为蒙古新精神领袖",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSkxTMVlfa0hFN1BEcUd5VkNTbkl1NFpaTVBoZFFaS3ZqQUFSdDVWZEpTOXpERnZDNGhJbnZISklRdUlRS3I4SmxLdk1jemRBRTNvc1lmS3l1ZGtBX1gxaDZLYUI3MTZrdFFCT2Q5QldMM2M5RlhaSV81dDMzU3BvbDRQMXVXOS1aM28zaXVoSll2QQ?oc=5",
-          "source": "Euronews.com",
-          "published": "2026-12-29T17:38:05+08:00",
-          "summary": "An 11-year-old boy is Mongolia's new spiritual leader Euronews.com Eleven-year-old becomes Mongolia's top Buddhist leader BBC Mongolia enthrones an 11-year-old boy as its new spiritual leader, drawing China’s criticism AP News China urges Mongolia to heed its views on Dalai...",
+          "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+          "title_zh": "特朗普的古巴袭击对中国的台湾计划意味着什么",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SjVmc2V2bndjdmhlT2FTT3MwTFdQdHpNWjE5SkNsa1h5Qjh2M2tYSkY4MUZ6UFhGalgxWXZOS0stdVhoMkxiMkJJelNMN2Q2dExuRy1IYTlNdmJkaTB0ODlRNmJPQ29wUGtZYdIBckFVX3lxTE5JbXR1SjJlM1VOZktHeW5zOGJ3YldOdzNlVy02d0hnR0RMdXpDbTItZ181eWlwY0lKRkJkQlpHUDhqS0NkWjZvQjRCTUVYRFlERFhGVUZjNzVrMnhDM3Z3ZGdoUzRYZ1lfV2Q4cHZmWlRldw?oc=5",
+          "source": "CNBC",
+          "published": "2026-12-30T05:31:47+08:00",
+          "summary": "What Trump’s Cuba strike could mean for China’s Taiwan plans CNBC Ripple Effects From the Cuba Strikes The New York Times Gallego says Cuba strikes give China justification to attack Taiwan The Hill Chinese State Media Hypes Taiwan Reunification After Trump Attacks Cuba...",
           "summary_zh": ""
         },
         {
-          "title": "Hezbollah exploited Assad’s fall to loot arms, recruit chemical weapons experts – NYT",
-          "title_zh": "真主党利用阿萨德垮台掠夺武器，招募化学武器专家 - 纽约时报",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYjhOcENwLVRERkRBY2xYY2V3QUdyMHE4SFZWeVkwNTM2RllRb3ROQ1pNVHZfY09DdnZ5dnlHYXZuZUNIUmVzTDlQYXBOZWg2MnUyclBqRC1UOXFHR2JkTEdNck53dHJhdG1SZzFqNGNXMnJTY2tDUUM4WWRTSHF5Sm02ZGEwWER2TWJvYlRxM3d5LV90bVE4a3JveElPSy0wbDIzNnFNTEpoRC1vSU5wbldR0gG3AUFVX3lxTE9jTW1HdzNWWVZCVnRuZm1vWHhPNEtQZFc0OXd4ZXNacUkxTGxnZnB1c1F1Skw4dG9HZkhvNGF4M0FmV2xaYjQ1WDhrZnRnS0FqRWtmYkRVNXBvdTROX1lYUC1STDMwam55cHJDWGJ6aEtsOXRyV2xlSzdiNVY5YW5zTjhqV3Z0bS1MM01YMkY0UFpqZHFWeWZSWElLbXduVUVBeElnRHVKZXFjUXJQNmpndVYyY0swaw?oc=5",
-          "source": "The Times of Israel",
-          "published": "2026-12-29T17:40:36+08:00",
-          "summary": "Hezbollah exploited Assad’s fall to loot arms, recruit chemical weapons experts – NYT The Times of Israel Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria The New York Times Hezbollah rebuilt arsenal with weapons looted from Assad's military - NYT The...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Netanyahu refusing to leave Israeli prime minister's residence citing security at private home",
-          "title_zh": "内塔尼亚胡以私人住宅安全为由拒绝离开以色列总理官邸",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOUlZd0lrajRjNUpvTEJYdzRaQzFUcEk1Y2o1ejJFamxWRlJwdU51Q19fS2ZLRnpPajRnd1BOQ0hYbjk0YjlYekFBcnhaME80M1AtOUExVjFZY1FqNmJWTWVaYmstS2Q5b0phSjBVV0k3UzNpZjd5WVEtWXJITEFJN0M3NkxVdnM?oc=5",
-          "source": "CBS News",
-          "published": "2026-12-30T01:53:41+08:00",
-          "summary": "Netanyahu refusing to leave Israeli prime minister's residence citing security at private home CBS News Netanyahu Refuses To Vacate Prime Minister’s Residence In Jerusalem | Exclusive i24NEWS Netanyahu Refuses to Vacate Prime Minister's Residence Intended for Eisenkot Haaretz...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran",
-          "title_zh": "美国多年的制裁并没有阻止这个人帮助伊朗",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOamdfNlAwZXFhXzEyRHdHMm5iakg4TEMxWTB3M2JEbHFXN0xLczV6bnQ4dzhTeEpHX21hR3NOeVhoSU82RzNyODhOYlR6ZURlN0lRXy0xVldyZW41Q3JsOVI3eHF5UnZKS0h2c3R6SW9sdDRjakxYNDdzV3NSS251dDczVVI?oc=5",
-          "source": "WSJ",
-          "published": "2026-12-30T01:31:00+08:00",
-          "summary": "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran WSJ See more headlines & perspectives on Google News",
-          "summary_zh": ""
-        },
-        {
-          "title": "Putin’s rare admission raises new questions over Russian missile incursion",
-          "title_zh": "普京罕见的承认引发了有关俄罗斯导弹入侵的新问题",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdV96WkppNjRlSlB2Zmx6V01GS1RTbEMyTDRhYVRYUVRUakw3QW9wYW9oSTF4TnJXd082TG4yTUdiS2ZJbVB4NU0yenVydGdBeUxFR2sxeGh6V2RTa2oxMlRhTjBFX3g4bkVRU2dXdjktQWJrZU1oZG1aUzkxOFF0b29iMXpRcXhzaklXcWQtS2NRYlExMUdHdjVXMWJqdUVudkx1b0NGeFotQ1JGUkR6QTd3?oc=5",
+          "title": "Chowlelujah! Pope Leo welcomes a Chow Chow puppy, Max, to the Vatican",
+          "title_zh": "乔鲁路亚！教皇利奥欢迎松狮犬麦克斯来到梵蒂冈",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3RHelhQeFFQVDVMN0hUT1phZXNwRVNCTVBwSkJyNXpqWUtKTkZaeXNnRmZMVHYxUkwxQUMzSXRJUEMyUlROM001OXBTVlVaZXJiQmNQemZlcjBQVi1GRWJHTERvbFUzR2szaVVBcGlpOU5zbTNHTDR4ZDRQcmdKV2ltdV9jWjVuQXNLbks3VDRVUXhScWg4RE9HYUhfVy1OU19HZ1VmRXRsZFdVWm5rUmtJNFdLOUstM3hVaU9n?oc=5",
           "source": "NBC News",
-          "published": "2026-12-29T21:23:51+08:00",
-          "summary": "Putin’s rare admission raises new questions over Russian missile incursion NBC News A rare near-apology from Putin – but was Finland incursion really an accident? The Guardian Putin admits Finland missile incursion, blames technical fault Honolulu Star-Advertiser As Russia...",
+          "published": "2026-12-30T02:29:08+08:00",
+          "summary": "Chowlelujah! Pope Leo welcomes a Chow Chow puppy, Max, to the Vatican NBC News The Pope Got a Surprise Present: A Puppy The New York Times Max, a puppy welcomed into the papal household Vatican News Meet Max, the new Chow Chow puppy gifted to Pope Leo CNN Need a breviary? And...",
           "summary_zh": ""
         },
         {
-          "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
-          "title_zh": "谢赫·哈西娜试图返回孟加拉国失败，他得到了什么？",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2lMb1U4aHY2Ml8wMWVhMGdYRW9MQXVpUmxqR0RINjVjbDdfRmZqY1ZSajZOZHNZR0gxVzhab0UxOURUVmVWMnVScDdjZF9pWWY4Q1BHSEszUmloU3Y4R3JsVUdEdXZaQnNDZS1xSTRFVVZnTVZBOGZFb3hWelBhTmRfaWNvNTRlbl8wVXR4QUowNHlLLUZRY3VLaXRPdmJsX1pCRXJTOXpKRXl0SF9yN1NxMmdrUknSAbwBQVVfeXFMTXMwSHZvMVhZaVAxNFIwbmZnVnZfcUJpVDlBR1U5Z1IyMEZ5cTZaZnlEZktLQUYxNm1Rbzh4ZmNaTnIwX090ODZ3SDU1Z1NtakJiakYyd1ozUDJncGtuRzB2Vk1tT1luQk9iVkhXLTZoaUd0Qk5KdWJ6ckc1SnpUSGlYVnpZY0FrTDRxakNwV2p4aDNpZEJ4eWIwbjF6OGttVlQ5djFvOUw2cTR1d2pfNFN6cnMzWjdyUGsxQkI?oc=5",
-          "source": "Al Jazeera",
-          "published": "2026-12-29T20:12:33+08:00",
-          "summary": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh? Al Jazeera Sheikh Hasina’s foiled homecoming tests India's gamble on Bangladesh BBC Bangladesh: Ex-PM Sheikh Hasina's failed return poses a dilemma for India DW.com Ousted prime minister Sheikh Hasina...",
-          "summary_zh": ""
-        },
-        {
-          "title": "In the U.S. Strike on Cuba, Unsettling Signals for Taiwan",
-          "title_zh": "美国袭击古巴，给台湾带来不安信号",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRS2hLNHFobzJLYXY0WUplR0dyOWFHZ2tSQkFMWDY0eUd0azNMMTBPWjREOUtiTV80NFQ0ak9mMVJiSkdwRkVFelVOSzhsbXY3bDduMmZKYkwxYjRnOG1kaTNZSTkxZGRjb1oyc19NeDNnU2ZkdGZISEJ5d2tJUm8?oc=5",
-          "source": "The New York Times",
-          "published": "2026-12-29T18:55:21+08:00",
-          "summary": "In the U.S. Strike on Cuba, Unsettling Signals for Taiwan The New York Times Gallego says Cuba strikes give China justification to attack Taiwan The Hill Trump’s Cuba Strike Stirs Taiwan Invasion Fears The Information As U.S. Attacks Cuba, What About China and Taiwan? WSJ...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Gaza death toll passes 75,000, Health Ministry says",
-          "title_zh": "卫生部称加沙死亡人数已超过 75,000 人",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdC1kdU5qcXFYMlluQWV1a29NTXhiaGZaTmRuZ214bDRnRENUQnhuTWdrUnFTX2dCcEhFTGplcVJiRXFpeXpVVnF0ckRyanFHaUUtc0hhV043cWZKRGh2Y3Z3MUhwSlluVGVETm1jdC14SGVaZW1TY1dqVjlQMHNMRzQteTYxc2hNNnRaM1VOd0xFck93b092c1k4N3N2OVk?oc=5",
-          "source": "The Washington Post",
-          "published": "2026-12-30T02:22:37+08:00",
-          "summary": "Gaza death toll passes 75,000, Health Ministry says The Washington Post Yemen strike kills 28 people, Palestinian 10-year-old killed in Gaza, and other Mideast news AP News Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim The Guardian...",
+          "title": "Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago",
+          "title_zh": "据报道，以色列情报机构警告特朗普，古巴的伊朗无人机可能会袭击海湖庄园",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbThtaG9DZ29WRFFwbTd2ZUtuejk0MjlIcGZ3QkdVakd6NS1DelVGalduaUhNUWROb1hBWVhSZ2xOeGd0cmtwT1NsaUFpWnByNUQ0VlBNQ1lBMDFOTU03aTFtWGNhLTZmOVB3RTg3T3A5X1lpelFzM2lnVUtKbS1RUmdKMC1fQW5NaEVPNkhQblZBMi01OU9YVFlFdmVtT2VoRS1UYnhYbDlXUnExcXd3a1lSU00?oc=5",
+          "source": "The Independent",
+          "published": "2026-12-30T07:08:00+08:00",
+          "summary": "Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago The Independent Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN BBC EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a...",
           "summary_zh": ""
         },
         {
@@ -91,146 +46,182 @@
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTdOQk1QQkV0YUZQbFRBYVVwcHhJNDVMNlFackNmR3hPbGhJc25DdTNSVlByZHJUalVMdGgzMElaVmJKd2NVaElRckp3WGhZV0NESWxhUmkyMTRXSURUTzZ6MVY2QTZlMzJmTEdGSndyQi00ZnItTUVmYUk2bUlaSVYyMFBOcmQtekMtNFNoNXZjR1pNVHlYcExkR3JxY2R4VlZad2ZwdGwzSzRiYTZ6cUhfQ0lJcTQ?oc=5",
           "source": "WSJ",
           "published": "2026-12-29T23:21:00+08:00",
-          "summary": "Seafarers Suffer Deadliest Month Since March as Iran Steps Up Strikes WSJ Iran war updates: Iraqi armed group claims Kuwait drone attack Al Jazeera Iran Steps Up Attacks on Ships in the Middle East Crude Oil Prices Today | OilPrice.com Hormuz attacks cause ‘catastrophic’ oil...",
+          "summary": "Seafarers Suffer Deadliest Month Since March as Iran Steps Up Strikes WSJ Oil prices dip despite Gulf tanker attacks CNBC Oil falls more than 1% as US stockpiles rise Reuters Oil Steadies With Mideast Ship Attacks and Stockpiles in Focus Bloomberg.com Iran Continues Harassing...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
+          "title_zh": "特朗普赞扬乌克兰与俄罗斯囚犯交换和假期停火的最后阶段",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5",
+          "source": "The Washington Post",
+          "published": "2026-12-30T10:00:00+08:00",
+          "summary": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire The Washington Post Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31 Reuters Trump announces ‘final’ prisoner exchange between Ukraine, Russia The Hill Trump's envoy Witkoff...",
+          "summary_zh": ""
+        },
+        {
+          "title": "34 men beheaded after being kidnapped from church in Mozambique, aid group says",
+          "title_zh": "援助组织称，莫桑比克34名男子在教堂被绑架后被斩首",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRDR2RS1rS1VEYm9kekVGSnpyRXNBSllyeUgtXzM4d1VUWWNGY0kzOHRiQTVHby03cEpyWE1neFpFQlJQVDJUa0JhQ3dkMGNybXFBRnZPQl9rMl9hVzB2elg1amxDajBHMVdOMjNxVnYxc2lHUDBwNXdUV24wR1l2ZXpNMVFUdw?oc=5",
+          "source": "CBS News",
+          "published": "2026-12-30T00:12:00+08:00",
+          "summary": "34 men beheaded after being kidnapped from church in Mozambique, aid group says CBS News Mozambique: More than 30 Christians killed in attack on Manlia community Vatican News Christians found beheaded in Mozambique after jihadists raid pre-Christmas church service Fox News...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Life goes on in Havana the day after : The Picture Show",
+          "title_zh": "第二天哈瓦那的生活仍在继续：图片秀",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDV0bFJWWHRzVTF2UGRtWmpwbU1NZnk2dVYyTkQ0WUFla2ZEYlhVTVQyalgxUnhKUHphbk9UWDVRWTl5VjlKRW1VcS1lQi1xNWFDMVhNOXlRb2Y1Qzk2WHFyNnc1cGotMDNoM2tUZkFKZWFYcmp2NDVEZzk4SGN5dnRyRENNYkc2aXVVTXFkME9xYkVjbmY0eGptQThfVnhWeGFteVVVQ0FZZw?oc=5",
+          "source": "NPR",
+          "published": "2026-12-30T05:41:24+08:00",
+          "summary": "Life goes on in Havana the day after : The Picture Show NPR Opinion | We Already Know How to Open Cuba The New York Times Against backdrop of US strikes on Cuba, a charcoal maker ekes out a living Tampa Bay Times In Havana neighborhood, doors pocked by shrapnel and a...",
+          "summary_zh": ""
+        },
+        {
+          "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+          "title_zh": "拥有 8000 年历史的洞穴艺术受到土耳其采矿业繁荣的威胁",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONDNFWVVrNFBIVDJtLXBOdGVWQi10S3hyV29va2xZMEFKb1dFTkJLR3dpRVRCdngzVzBpRWFMeVBXWURMUWVEa19HT3E5bXJQbnZ1RWZrRjRNMlBVZ2VELTFsZ2lRdWlMMTJPOFFNbnlRZldGY0xNd1hLNlozT2R2eVM2WQ?oc=5",
+          "source": "NPR",
+          "published": "2026-12-30T04:01:21+08:00",
+          "summary": "8,000-year-old cave art under threat from mining boom in Turkey NPR Mining Expansion Threatens 8000 Year Old Rock Art in Turkey cwibc.co.id Turkey’s quarries are closing in on 8,000-year-old rock art Il Politico Web",
+          "summary_zh": ""
+        },
+        {
+          "title": "America Is a Bully - by Jonathan V. Last",
+          "title_zh": "美国是一个恶霸——乔纳森·V·拉斯特 (Jonathan V. Last)",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaV0tXaHV2MVpsSDJSS3Rkam9aTHl3Rm5FVk5JZGxUX3Z6UlR1c2ZITVlCT1VVTjNTaWZRMXFVRkhMYWlxNWNGVldkLWhFdlZ5Rjl4TjJ0dEcwRWZRc3NrY2xnUXBaTEZidmc?oc=5",
+          "source": "The Bulwark",
+          "published": "2026-12-29T01:53:01+08:00",
+          "summary": "America Is a Bully - by Jonathan V. Last The Bulwark Questions Congress should ask about the Cuba strike CNN We texted 1,000 Americans about U.S. strikes in Cuba. Here’s what they said. The Washington Post U.S. Public Grapples With Trump’s Latest Military Action in Cuba The...",
           "summary_zh": ""
         }
       ],
       "china": [
         {
-          "title": "中方在联合国安理会强烈谴责美国军事打击古巴",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wQ2g1N3k5aER5LXd3OE1XV2dJM3AtYlBhdjdCQnNiWU9lZGNRZUZOOGxlTzZxME5OcWFVU1Y3eFJfY1R2ZWpxSmc4aWcwZlZDZDFBQmZ4c3Y1ZFlJWHRXSWtGRVp5V29ZYUxJVTFsenZCSmczQWpfX1lhaFc0QQ?oc=5",
-          "source": "新华网",
-          "published": "2026-12-30T01:04:29+08:00",
-          "summary": "中方在联合国安理会强烈谴责美国军事打击古巴 新华网 特朗普选择有限度空袭古巴，但下一步行动仍不明朗 BBC 联合国紧急公开会上，中方强烈谴责！ 凤凰网 古巴驻华大使白诗德：美国不能孤立古巴，也不能在经济上把古巴扼杀 观察者网 古巴称绝不放弃自卫权 武装部队处于全面战备状态 新浪网",
-          "summary_zh": ""
-        },
-        {
-          "title": "白云机场年旅客吞吐量首次突破9000万人次",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04NzVvS3JKaFNXYi15X3FRYk9yNHFzZlBzLS1pazhPNTMzZ2ctUWlkVldpUUxBWl9YaWFwYXpsRmdmLVp0Z0s0ZUNhTlVnSXJteEI0UFln?oc=5",
-          "source": "新快网",
-          "published": "2026-12-29T22:22:00+08:00",
-          "summary": "白云机场年旅客吞吐量首次突破9000万人次 新快网 新浪网· 新浪网 评论：C919见证9000万人次，广州白云机场写下开放新刻度 搜狐网 南方财经全媒体集团 伍素文 2026-12-29 18:58:41 南方财经 海陆空齐发，广州重新定义枢纽边界 https://xxsb.gz-cmc.com/",
-          "summary_zh": ""
-        },
-        {
-          "title": "古巴国家主席重申：将坚定决心 团结一致抵御侵略",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42MVJZM3BIeVVRVGVFRUl1c3JYMEhzSWN6MC0yemYxMi1YVUZiRWpfVmNXYlUybFZ6Qm41ZUEyN3VlSk9ueVk2eWZRNUJCS3JEUklQLUZjWmMtN3M0cklPSEhCQQ?oc=5",
-          "source": "国际金融报",
-          "published": "2026-12-29T23:04:00+08:00",
-          "summary": "古巴国家主席重申：将坚定决心 团结一致抵御侵略 国际金融报 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
-          "title": "和谐号退出京沪线老车去哪了 功成身退引发关注",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1eURkX1YxYmw3dUJGNkp6b0kybzdUbEV0RS1ETmlfaWtOUkg0OGtWOXRuYlQyelVXVzRiWk1pOHJOaVE5UHVtX3BOc3pqQ2R4bmp0N2xpTFRMd3VEdzdEUHhVQnJJMldxODF6Wi1hLWY?oc=5",
-          "source": "中华网新闻",
-          "published": "2026-12-29T23:22:04+08:00",
-          "summary": "和谐号退出京沪线老车去哪了 功成身退引发关注 中华网新闻 铁路今起实行新列车运行图丨早读四川 新浪财经_金融信息服务商 新图新车次，出行有何新变化 人民日报 好评中国丨 一张新运行图，见证流动中国的传承与跃升 中国青年网 在场丨京沪列车提速记 光明网",
-          "summary_zh": ""
-        },
-        {
-          "title": "鸿茅药酒官方店铺下架商品？",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pQ3pheklKOWFfMGZrRnZYXzF6WGhWdmd5RVBlWUhmMlQ4R1pYc0pkQXh5VlZuUHRzR0NGUzNkVXN4SW9yYXB4Rmk5aHhzUjd3WnBDbmI1VDdRbzhjTFFoNWRnM2c?oc=5",
-          "source": "新京报",
-          "published": "2026-12-29T22:10:00+08:00",
-          "summary": "鸿茅药酒官方店铺下架商品？ 新京报 鸿茅药酒紧急下架，回应来了 观察者网 鸿茅药业2024年总资产7.46亿元，去年退出部分网店运营公司股东行列 凤凰网 逝者｜谭秦东离世：生命脆弱，我们曾经彼此温暖 ThePaper.cn 鸿茅药酒多个线上官方店铺紧急下架商品链接，店铺全清空 新浪财经",
-          "summary_zh": ""
-        },
-        {
-          "title": "珠海市政协召开党组（扩大）会议 认真传达学习市第十次党代会精神",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05Z1BRNVVLTnRtaGw2N2FOWjFMbUlsTlZ6N1VLQUFNZm8yYmxWY2h5ZjBMejQxX2lNQ1ZVdUpPN1JvVHEtbTk2TUpZT3NYU3p3Zmstd05TNWdaSnhCVzdXN0M3cGV0dVRSTVlESVlWMUVtMzhWdDFz?oc=5",
-          "source": "珠海网",
-          "published": "2026-12-29T19:26:00+08:00",
-          "summary": "珠海市政协召开党组（扩大）会议 认真传达学习市第十次党代会精神 珠海网 中国共产党珠海市第十届委员会书记、副书记、常委名单公布 凤凰网 五年、共富之城、一张待办单：党代会报告里的珠海民生账 搜狐网 权威访谈｜吴卓文：积极发挥先导作用，推动五方面联通 搜狐网 权威访谈｜黄南荫：打好港澳、产业、改革、高校、海洋“五张牌” 搜狐网",
-          "summary_zh": ""
-        },
-        {
-          "title": "牛市早报｜明年起我国将调整部分商品关税税率税目",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mVjczX1dwemRTUFJXSTdYTkFmemdTTWlmZ0FxX1dUeFQwdGJtaHd2SUJfQXVxU2t4VWwtU2E2LVhRYWVTUlBuZlNHTFJOWHBjcHhEU2dtX3JRQXFuVndSeQ?oc=5",
-          "source": "ThePaper.cn",
-          "published": "2026-12-29T07:53:00+08:00",
-          "summary": "牛市早报｜明年起我国将调整部分商品关税税率税目 ThePaper.cn 明年1月1日起部分商品关税将调整，会带来什么影响？ 凤凰网 明年起我国将调整部分商品关税税率税目 中国日报网 国务院关税税则委员会：继续给予42个与我建交的最不发达国家100%税目产品零关税待遇 36Kr 2027年关税调整方案公布 936项降税与3项复税并行 中华网新闻",
-          "summary_zh": ""
-        },
-        {
-          "title": "李强会见缅甸总统敏昂莱",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcVFkTXFqci0yV0R3S2Raa1hBb3dWNlotSnY4RFE3ZEFpdWxkTGgwdlIwRW8ySndBdXE3OGc2T0I0MTlESk1VVlZPWDRSZVZNdzlBZGhsT3NSMjlTREwtUFJTaGdhT0d2R1VVT3FUVjFac3JzOVdsbG9veUFicmdlU09yV0tOVWE5QW1zYWdn?oc=5",
-          "source": "新华网",
-          "published": "2026-12-29T21:12:21+08:00",
-          "summary": "李强会见缅甸总统敏昂莱 新华网 总台纪录片《共赴新澜湄》：讲好“金色样板”故事 央视网 李强出席澜沧江—湄公河合作第五次领导人会议 人民日报 全球媒体聚焦 | 澜湄合作迈向2.0 六国共启金色新十年 光明网 越南总理会见玉柴、北部湾港负责人，推动中企深化越南制造业与港口物流布局 凤凰网",
-          "summary_zh": ""
-        },
-        {
           "title": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13R3FoSzdUY3V3YS1GbXJ6TVYwcWxvQmhZeS1XNm5JRndudXVuTE4tYUx1VWN2cFRyTm9sN3NqMGdrRk0zcjMxOHZGOEhPbkFPLUZtek9YdlprNGhJbzRYdkFiZEVpQk55dnFfNlZVd1JoeFZq?oc=5",
-          "source": "中国驻伊朗大使馆",
-          "published": "2026-12-29T20:23:00+08:00",
-          "summary": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言 中国驻伊朗大使馆 在Google 新闻上查看更多头条新闻和观点",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0clhxTTk5Z3N5czd3Z1Rremp6S216bm04a3M2MEozVUpTM0FPS2Z5QkFPam1WSXRLdmx5QVR2cDQ2ak5YdFA2bERnMmVJM29ibmR6aUVmZVJRY3liX3dEaGtFS1FqTllEd1E?oc=5",
+          "source": "中国共产党新闻网",
+          "published": "2026-12-30T08:41:00+08:00",
+          "summary": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言 中国共产党新闻网 在Google 新闻上查看更多头条新闻和观点",
           "summary_zh": ""
         },
         {
-          "title": "中餐申遗成功：饮食方式整体保护迈入新阶段",
+          "title": "流动中国添活力 铁路新图促发展",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkpLNi0zOFJnQVE4WVJib1NqOEIwYkE0RzVuZWRhcWtWdUJKdUI3MnEtSUtfTTVpeXliY3ljQVRnLVFDb3NqSWdUdVBwakVxVDZFQmFVMFNCZGg2OHA0VUhucjA1clhtNDE1RVBmQkRFUkxWYUtiTVFHNmdZWlJ0MnRxRkZxMzg4Z3RHaw?oc=5",
-          "source": "搜狐网",
-          "published": "2026-12-29T09:56:00+08:00",
-          "summary": "中餐申遗成功：饮食方式整体保护迈入新阶段 搜狐网 中餐申遗成功！元旦春节，去博物馆读懂舌尖上的北京年味 北京市人民政府门户网站 中餐非遗保护传承高层论坛在扬州举行 聚焦“传承、育人与产业” 搜狐网 昱见 | 中餐申遗成功，到底意味着什么 中国日报网 欢迎来中餐馆｜中国味道 融入各国民众烟火日常- 国际 中工网",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Ob3Z4eThEd096bWl5T0lBZ0NFanlpM2dQT19JT1JSVV9EemxRVkFUQXR1djdWVGVVQl9pMEZ5UXlYcVFzQ2Y1bVBhdWFsWXFuY0JyQjQzNzhPMkNkVHY2NTU4MVJkZHltM29ieHF5dzA?oc=5",
+          "source": "中华网",
+          "published": "2026-12-30T10:51:39+08:00",
+          "summary": "流动中国添活力 铁路新图促发展 中华网 今日调图！江西新增多趟列车 新浪财经 和谐号退出京沪线老车去哪了 功成身退引发关注 中华网 好评中国丨 一张新运行图，见证流动中国的传承与跃升 中国日报网 大连北至杭州西高铁于12月28日首发 搜狐网",
+          "summary_zh": ""
+        },
+        {
+          "title": "国家主席习近平将发表二〇二七年新年贺词",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CdFZFc2Jkb2NQOVZnbVZHRnRLSlFlcElHZzR6OHFEUzhOZW1rZllHVlJoVWRiS2loLWtMU29WZ0JfamJha2c3d3o3VEVfOFFpUndVb0FNTFFpSnlZeklNZWl4eS1XVFRuZ0E?oc=5",
+          "source": "中国共产党新闻网",
+          "published": "2026-12-30T10:10:00+08:00",
+          "summary": "国家主席习近平将发表二〇二七年新年贺词 中国共产党新闻网 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "2026，总书记治国理政的难忘瞬间",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wTkR6LWF6SkY4WjBNTlZDYVRLYWhxOHhYWUptQnZZeEQyb2hneTJicnFHVkZpNHdTV2NvNzVSTkdxc2w1SV9fRXJIOWtlOV9QdnRQTGNGTlREalVaSmtvU1V6TUkyZEIwMW1RR0gtY0JOTjFnSGM1b3Q4WV8?oc=5",
+          "source": "求是",
+          "published": "2026-12-30T11:03:46+08:00",
+          "summary": "2026，总书记治国理政的难忘瞬间 求是 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "拾光纪·2027年“是党和国家政治生活中的重要一年”",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZWm1GMXg4dW9VcWlaWXRQYklPbkZ4OE84LVRTc09KUUdFMHRDWUZaaHkxSG5mVXAtYzdTR1lGUFdyNUZsWmxKOGZURTd4bXhhZ3ctU2dwaTlvbGRONUhNNVAyT2piRHR1SFJn?oc=5",
+          "source": "中国网新闻中心",
+          "published": "2026-12-30T00:08:00+08:00",
+          "summary": "拾光纪·2027年“是党和国家政治生活中的重要一年” 中国网新闻中心 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "美国轰炸古巴如何影响中国在拉美战略部署？",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TelI2ZDdkLTl3Mnp2WmpMTGlXVmNxMGNjT2xhNC1CZl9zQld2ZTNvdEJCTDM2c1FGTzhRUEdISGJJOXN0bFE0Z3ZYTjhkVjA1c0MycXYwRkhZWnliWkxmbmhlN2dWMUnSAWxBVV95cUxNYTJKWnF5aVdQN1FRY1FOa1lpSWQ4ekY5MGpaUFpmNGpnRVZRdDJQQTlrWU4xU2VFLTRKZ1ZLZExSd2VONlExLUUtSmh6MDl2M1BETlRfQ1ZsT3R1MUFKYmpuTDZuRGFTNXMwYjE?oc=5",
+          "source": "BBC",
+          "published": "2026-12-30T08:34:58+08:00",
+          "summary": "美国轰炸古巴如何影响中国在拉美战略部署？ BBC “四常”反对美国 观察者网 安理会吵翻了 新浪新闻_手机新浪网 2026年12月29日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 中华人民共和国外交部 美参议院民主党人要求停止对古巴采取进一步军事行动 凤凰网",
+          "summary_zh": ""
+        },
+        {
+          "title": "关于育儿补贴，各级财政拨付资金超过1900亿元",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT2p1X0lSOHJzd3luUmJ3QUZha2lwME1OcTZfUXJ3bGtuRTZTZEVaUDNuay1YWEtSdTVCaVFMaTNkU1A5WUVkYmpTLWFJaDY2RUhvRENtRktQcGh4bW5vaDZ2OHhQU1pKZmVFbGpQQnpBbzNwcFlNQk9HNDExSEdjZG5WTQ?oc=5",
+          "source": "新华网",
+          "published": "2026-12-30T15:24:39+08:00",
+          "summary": "关于育儿补贴，各级财政拨付资金超过1900亿元 新华网 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "北京市森防办发布森林火险蓝色预警信号",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPemRFZGNTUG1EMGhlS1F3SEhLN1gyS244cjhYZzliVXVfdHk0clFwc1NIQndnRHRVY3ZlVHJiUFZVWlk1eE1fRmJQdGJIRmFBN3pkX19XNDZNVVlYVU5iQlRVZ21SVHVyM0hnajFNYXNkVG1nbVhjalc0WHpnWWpaRWNFTlhIVHRoS0pHLWJzcXBUVEYzNk1rNnFhSHhTaS01YVhxUjczYm1QZGRGeWc?oc=5",
+          "source": "北京日报",
+          "published": "2026-12-30T14:15:05+08:00",
+          "summary": "北京市森防办发布森林火险蓝色预警信号 北京日报 今天北京晴最高气温6℃ 明后天冷空气来袭或重启全天冰冻模式 中国青年网 北京发布大风蓝色预警信号 今夜至明天山区局地阵风可达10级以上 寒潮来袭气温骤降 中华网 早安北京1230：白天多云，最高温4℃；元旦游园新玩法提前“剧透” 搜狐网 岁末北京寒意加重，跨年夜为本周“最冷” 新京报",
+          "summary_zh": ""
+        },
+        {
+          "title": "2027元旦天气地图：跨年寒潮来袭 元旦当天雨雪范围最大",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE55eVQtQnJYUkU0akFHYkNUZEZmNXNMd19RY3RUeUI4ckxGNnYxMVVZQ1ptTkZhMWt4cmNpQm1PWV9kSEdVWGE4OGJNZ0h6UQ?oc=5",
+          "source": "川观新闻",
+          "published": "2026-12-30T11:44:00+08:00",
+          "summary": "2027元旦天气地图：跨年寒潮来袭 元旦当天雨雪范围最大 川观新闻 中东部今天继续回暖 明起跨年寒潮来袭多地或迎今冬来最冷白天 新华网 元旦假期全国大部晴好 外出穿衣要注意哪些？一张图带你看 中国日报网 元旦要冻透，雨雪冻雨冰粒落区看这里→ 光明网 最低4℃！冷空气今晚抵达柳州，影响整个元旦假期！最新预报来了→ ThePaper.cn",
+          "summary_zh": ""
+        },
+        {
+          "title": "国台办：大陆在台湾岛以东海域专项执法是正义之举",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Uc1hSWWI1VVI5S3BVTGZwY1k1TFZ5VV9aMTVWZXphMDRiRTNVVEFiaWIyS0ZlN3JVZlNYY0pGekdmdV90TVBpUHdkNy0xQzNxazZQZFZKRnVxNVVNcnZnYUFyTmkwbGc3TGZjWWpBTjIteXhNYlEwTUFLNA?oc=5",
+          "source": "新华网",
+          "published": "2026-12-30T10:26:13+08:00",
+          "summary": "国台办：大陆在台湾岛以东海域专项执法是正义之举 新华网 在Google 新闻上查看更多头条新闻和观点",
           "summary_zh": ""
         }
       ],
       "ai": [
         {
-          "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
-          "title_zh": "预测：这款人工智能 (AI) 内存股将在 2027 年击败美光科技",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDI3M0lNa2FJQ01PcFZVVkNDWkl3eFV6M3dHbm9FbzFWaDVZS2wxT0FSUzY1UXl1TmNrNVI2WXpvbDZuTzZ1d3lhZUUyTGswRWU5dWo4SFRxNEV1dGhFalluN2h1ZmdET2RkcHZxOGdhWEZWTUp1NzJIbGVYREV6aTRFbW55ZnZ3VDJjUWFzSXRKOW1kcEdoazQybnlLTng3aFJ2cTJfTFlqYkZzLVZwbjdLZm56MG1rTmpBbEtyWl8?oc=5",
-          "source": "The Motley Fool",
-          "published": "2026-12-30T01:57:02+08:00",
-          "summary": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027 The Motley Fool",
+          "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "title_zh": "在私人静修处，Meta A.I.酋长称人类为“弱智”将取代",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5",
+          "source": "The New York Times",
+          "published": "2026-12-30T06:24:29+08:00",
+          "summary": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant The New York Times",
           "summary_zh": ""
         },
         {
-          "title": "Reuse Layer: What compounds when AI engineers leave the room",
-          "title_zh": "重用层：当人工智能工程师离开房间时会发生什么复合",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbG5WaHQ2VG5iOGp4NHFVVlVSeUVYRkJqbGVVTlpqVFVnazNibE11VEdSS3BCQ05UZE5RSUJ1Q0Zia2xpY3VZRFduYjFRcFNEcmlKS1pfQnE1T1NTSXZ3UlFtaTJUbHg4Mmt0U2wwSVE0NlhXQm5PeWZDanduWjVDODJVbm9YdUswbFJSVXhmZUZnZzM1d2xmZnQ0czdMczZ3Wm1CRzI5bEpjUQ?oc=5",
-          "source": "Amazon Web Services",
-          "published": "2026-12-30T00:52:04+08:00",
-          "summary": "Reuse Layer: What compounds when AI engineers leave the room Amazon Web Services",
+          "title": "OPINIONS: Artificial intelligence misses the human connection in local reporting",
+          "title_zh": "观点：人工智能在本地报道中忽视了人与人之间的联系",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeGR4UUZIYWRMbTI1M0p3VUozZTctRjZqMFg2M21EMVUzalZRR0xnS3RaTGlZNWR5VTAzdkdPdVlQdkotb200dnFDZUo4TS1MMlBRdHFNeHZUQUZjS01jaGZCMi1LVVVZR3YwMjlHNjZvcnN4NnZsVTFlTHNfN0tjc0xoUDRFWkZqZHAyM0RDbVdaNjV3RVhua2lpYWk5NDk2R25YUXlQQ1VXRk9rSEVKNXZneDN0VDdfYWRIZ0tsaEVhbE9H?oc=5",
+          "source": "The Dahlonega Nugget",
+          "published": "2026-12-30T13:30:07+08:00",
+          "summary": "OPINIONS: Artificial intelligence misses the human connection in local reporting The Dahlonega Nugget",
           "summary_zh": ""
         },
         {
-          "title": "Editorial: Advancing Medical Education through Integrated Artificial Intelligence and Immersive Virtual Technologies",
-          "title_zh": "社论：通过集成人工智能和沉浸式虚拟技术推进医学教育",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeXRoN3Rtck1UbUp2X0NPQlJfaVRfYkYtX25LOTJtUlliVmRRdnJOQTl1OG1nMkltQzZQeFlQVHl2VnhKamtsZ0dURlBCazZHTkJXS2V0Wk52eUJRSE80cVY5NWtCX3ZSdUtIcU9BLVc0bWt5OXFXX2RhdHVLazNmbGNpWFdQV1oxWHJUR0tKV3JneHo1Qjc4?oc=5",
-          "source": "Frontiers",
-          "published": "2026-12-29T22:49:00+08:00",
-          "summary": "Editorial: Advancing Medical Education through Integrated Artificial Intelligence and Immersive Virtual Technologies Frontiers",
+          "title": "Turf War Among Democrats Regarding Joint Select Artificial Intelligence Committee",
+          "title_zh": "民主党关于联合选择人工智能委员会的地盘争夺战",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanF0cGczelczeDRkX0pvNE1JbWhjMGtHdDZBUlJLazRNZ1JZTzl6OFBvMmNtVWx6VXU5bGdnLTV6YTFxY1M0MHBKVHdma0N4TVNVX2h2b2VLTEthQTkxX1NUMHJCUFJsbGNPeXBOLTBiaHdjUnU1QV9jMVpNSG5SRE9jZHc4Z0RXX3dsVVV3MXQyX2pfZmhXNGlOVWd3bUIzdGxmOHhFSjlKZ0VSckpWWVZFNA?oc=5",
+          "source": "Broadband Breakfast",
+          "published": "2026-12-30T06:25:07+08:00",
+          "summary": "Turf War Among Democrats Regarding Joint Select Artificial Intelligence Committee Broadband Breakfast",
           "summary_zh": ""
         },
         {
-          "title": "Artificial intelligence in pharma marketing: Powerful new tool, or an existential threat?",
-          "title_zh": "药品营销中的人工智能：强大的新工具，还是生存威胁？",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHQzdmxpMUlBS0tScHZ4LW4xWWVoWXdyeHBYQkpSRDlOM0pFV2dQajlxbTlUUlFzSzVwNHAtMmVZYlNTMjlLR3YwRkYyWGlsbmt2Qlo1clNCR1U0VTM1aGJqdF9NanZvOER0TWJxYnVsSms5OUl1YWppeXI0eXVrcVVXc2x6UDRKMHdsSWwzcTg0R0loamlIdFhxSlg3UnduVmZnSG1kYzN1b3h4TjBxeGkyeWUtNzBBU1pR?oc=5",
-          "source": "Fierce Pharma",
-          "published": "2026-12-29T21:00:00+08:00",
-          "summary": "Artificial intelligence in pharma marketing: Powerful new tool, or an existential threat? Fierce Pharma",
-          "summary_zh": ""
-        },
-        {
-          "title": "Artificial intelligence boom still needs people who work with their hands",
-          "title_zh": "人工智能繁荣仍需要亲力亲为的人",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYWFxNGFhNGRrX3VDa3JqYjhDVzk1UDM5QmFpcFNZN2l5M1J6NURjdkNqalkyY3dfWURGMHJqS1FOeTNXblpmQW9RUFg1Tk9tWVJLUnFGczA3bS1KdXVQVDJXckY4Rm5xVE8tX3hoQ2EzejRUWFpVNDNhYk84SnBnSmMzbUVjbzduODRQTjhXNEdUdWgtZzdNNXdaMHA1OGM?oc=5",
-          "source": "Your Valley",
-          "published": "2026-12-30T00:00:00+08:00",
-          "summary": "Artificial intelligence boom still needs people who work with their hands Your Valley",
+          "title": "Inside the AI security war: Who owns the intelligence behind artificial intelligence?",
+          "title_zh": "人工智能安全战争内部：谁拥有人工智能背后的智慧？",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMWZIUmVZOFpqZXFJeVhtNDdRd0kzeHFZQ1EtUXlyYnNyQzNEbUFkcHM4Uk45VkVnN2tvZ1VTVGNFeTNmMl9KaHhzcUxZYmNNaEJrRXYtbE1pVkNsYlJsejdfTVJiOGR3Nm5hTFBHdnZXUmVDdll0RDFQNkNqNVlHcmRpYWhvaDhzXzE3dnJJMDlNNFnSAZgBQVVfeXFMT1B5TTl1NG9vUjBUT2dRWUV1a2ctWjhDMkJuZk1RdjEtb3RRcklMMTQwSDhFdG5HSWpJbjFMY0hkaEhUZTZ5N1dPME9Yc1h4LTUxVlBJeVY4OXcxSmlxNDJwU1UwVENEdE5OYkxJci1aSUt4aVJiMDRZZXgwZnJuQ2oxMXo4azRPaVhLQjE5WU1jODNodXFwUEQ?oc=5",
+          "source": "Firstpost",
+          "published": "2026-12-30T15:13:10+08:00",
+          "summary": "Inside the AI security war: Who owns the intelligence behind artificial intelligence? Firstpost",
           "summary_zh": ""
         },
         {
@@ -243,39 +234,48 @@
           "summary_zh": ""
         },
         {
-          "title": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now",
-          "title_zh": "Alphabet vs. 微软：这是现在值得以 10,000 美元购买的更好的人工智能 (AI) 股票",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVGpneXZSOHpFSll3Z3drSE9XMlQyOXl5LWl3a1BrdDlUZ251NEVSbXM0dGVlS1cxdEUwa0NxM3BrRVdzbGdUajZsb1QtNzlBYnA0cWpndDJoeE11aUVFMnR6b0xsU0dxMjlramRDTkRKSTQ0N295U1NwelRLNVM2dXFCTXlEc3NCdkhzQ3FoWV96WF9reWdnQjlVTkhzR1EzNUE3QUFkQmd0WlNiNDVWNnpLRGhFZkZQZmZF?oc=5",
-          "source": "Nasdaq",
-          "published": "2026-12-29T18:43:00+08:00",
-          "summary": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now Nasdaq",
+          "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
+          "title_zh": "预测：这款人工智能 (AI) 内存股将在 2027 年击败美光科技",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcGtzVlJSZXhXQ05ORVVuNE5HemE0bWFOUmdESlRqVTZ5QTRHTWI5bTNOcENvNUhpUDNPdGRQZFJDeXl3MkFfM1VteUptZ04zbF9Na05qbXdLM0pfMXZxTHhlUk8tb3hoMVRUbGRVRVpwUlFwWDE4TjF2eHJtSEdYemFKZFF5WTBnQnNVZXA2YjFNM3hwOHdyQUtiNHRUV19RR0NZMXdMOW5SV1AwLUE?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-30T02:17:02+08:00",
+          "summary": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027 Yahoo Finance",
           "summary_zh": ""
         },
         {
-          "title": "How Accurate Is ‘Artificial’? Inside the Deep Research and Legal Vetting That Went Into Capturing OpenAI’s Rise",
-          "title_zh": "“人工”有多准确？ OpenAI 崛起的深入研究和法律审查",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMDF6aV9TZE5yZnZlbGFBVWlubGhGX1lpMURPQXhHQzNyenBjSDl6T1U3NTVMaWtWWXZfLU9NSTI5aWxBZVNOR3dfNWtodU9NQnotRmpadHMtMk5tUG54RmlFWlFWc29WZFd4N1oyYlhJYkZ1QU5FaUI5dDZ5TmNZT2pPa1VNY0dHaFBYR1phOXkxazN2S2ZzWXNKb09UcWVJUkZ5SjllNmVXM2c?oc=5",
-          "source": "IndieWire",
-          "published": "2026-12-30T02:30:00+08:00",
-          "summary": "How Accurate Is ‘Artificial’? Inside the Deep Research and Legal Vetting That Went Into Capturing OpenAI’s Rise IndieWire",
+          "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
+          "title_zh": "《华尔街日报》讲述了今年最大的新闻故事，从人工智能到伊朗战争，再到美国建国 250 周年",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5",
+          "source": "WSJ",
+          "published": "2026-12-30T04:10:14+08:00",
+          "summary": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ WSJ",
           "summary_zh": ""
         },
         {
-          "title": "Beyond the Hype: What Artificial Intelligence Actually Delivered for Supply Chains in 2026",
-          "title_zh": "超越炒作：2026 年人工智能实际上为供应链带来了什么",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTFRwWElQVFk1ZDZ0YVhMRE5JTllLdjBNSjFyZ19zb0YyVkxHVUVUa1AzNF83eDZabHE0bXZJcFBKTkEtc3Nwd2c3VEhEdV9hRlp4M0k4MXQ3T0RkTVJiQlRCLTh6RGt1cUo4T1l2eldacDhQcXUzSTVaX3I1X2lGdnB0NlN1dmt3MnNmOXNoMXhFdGsyUHY3MHh0WS13cG9LazdoaXpXMG5WUQ?oc=5",
-          "source": "ARC Advisory",
-          "published": "2026-12-29T20:00:00+08:00",
-          "summary": "Beyond the Hype: What Artificial Intelligence Actually Delivered for Supply Chains in 2026 ARC Advisory",
+          "title": "Congress to question five tech CEOs on artificial intelligence safety",
+          "title_zh": "国会将就人工智能安全问题质询五位科技公司首席执行官",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUUNQUVc4LURpdnJOUVdVMnpDMDNSWDl5VEQxZHhDQm00OUJmay1XQ1c5T3Z0LXAwQ2ZoQjNpTC1MS0lpbC1xajN5MkpBVFNQREZ2NGhLZGpRbTN4NF9UM3NPajd3QVBjUG05bnlYZThKUHJtNEdjX1VpSXdkTlBJRjJSNi1JZENUUVRuZ1V1Y21DNjhIdWZ0b1hCb0toWGhsVXUwdTlYYjZiYnBLd1p2RTRvMG1fU25jNmJqeWJWakItMDVIcUExQUFWUUdjak9uYnpzek1mTG1jU0VkTXo0ZnlzQTllTnRSQW5YTEtpZw?oc=5",
+          "source": "KGW",
+          "published": "2026-12-30T08:59:00+08:00",
+          "summary": "Congress to question five tech CEOs on artificial intelligence safety KGW",
           "summary_zh": ""
         },
         {
-          "title": "14 Artificial Intelligence Companies to Know in Dubai",
-          "title_zh": "迪拜 14 家人工智能公司",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuOHZRSzQwNk55UFBvX1B6c3M2c2lxY21qbml2QXNVUl94eTJDRGpzN25yVU53MExDdm8tMUstNkVVbUR0Qk1vd3FpSG9GUUNEQ0dLNEdRa1ZFNWx2dG9JUA?oc=5",
-          "source": "Built In",
-          "published": "2026-12-30T01:25:57+08:00",
-          "summary": "14 Artificial Intelligence Companies to Know in Dubai Built In",
+          "title": "AI impersonation scams could be a major threat in 2027, tech expert warns",
+          "title_zh": "技术专家警告称，人工智能冒充诈骗可能成为 2027 年的主要威胁",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbzdmWWNwd3psVmJHak52dG1mMmplUHAtdFdWTTk2UVZ3OEZfdVk3eVd1WVdTbm5ka1NYaFlaUUIwUlUwUFJIQ0FlZnBGQXJPZjRZbi1tNkJzd0hkckpfZ0JaSkpRQWh5bjlzTHkyU3pDWmttYTAwbUJaa3l2TWFlNXA0RnNYb3prajlHdzB4VEtfZHlQVE1sN2ZDNzFEZGxJTHfSAbYBQVVfeXFMTUp3bEtwQUhIcW4yR25DTXJ5WG9PRDNrMy1zbFY4a2RPY21XRnprVU04ZnRZRlQzbjV6VVFZc09mSE01dUFuVlptNjZWcnJVWUpRY1oweVlxSVdOVi1ZcU5ULUNoQjNnN3hqUnUtRVVweTFBOXlydVdRYUVVR2ExX2x0YmNvRzg3UkJvZGxCR2podDhhbTl2OVVjaTRGOW85RWVmV3NjOWlXa09YS2VhS0JsZEZ3VXc?oc=5",
+          "source": "WGEM",
+          "published": "2026-12-30T12:55:00+08:00",
+          "summary": "AI impersonation scams could be a major threat in 2027, tech expert warns WGEM",
+          "summary_zh": ""
+        },
+        {
+          "title": "Reuse Layer: What compounds when AI engineers leave the room",
+          "title_zh": "重用层：当人工智能工程师离开房间时会发生什么复合",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbG5WaHQ2VG5iOGp4NHFVVlVSeUVYRkJqbGVVTlpqVFVnazNibE11VEdSS3BCQ05UZE5RSUJ1Q0Zia2xpY3VZRFduYjFRcFNEcmlKS1pfQnE1T1NTSXZ3UlFtaTJUbHg4Mmt0U2wwSVE0NlhXQm5PeWZDanduWjVDODJVbm9YdUswbFJSVXhmZUZnZzM1d2xmZnQ0czdMczZ3Wm1CRzI5bEpjUQ?oc=5",
+          "source": "Amazon Web Services",
+          "published": "2026-12-30T00:52:04+08:00",
+          "summary": "Reuse Layer: What compounds when AI engineers leave the room Amazon Web Services",
           "summary_zh": ""
         }
       ]
