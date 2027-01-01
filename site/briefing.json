@@ -1,61 +1,70 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "morning": {
-    "generated_at": "2027-01-01T16:52:09.655324+08:00",
+    "generated_at": "2027-01-02T02:48:40.545461+08:00",
     "sections": {
       "worldwide": [
         {
-          "title": "New Year's Eve celebrations ring in 2027 around the world. See the photos.",
-          "title_zh": "2027 年除夕庆祝活动在世界各地响起。看照片。",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95aXV5TFlwR2NjbTJTbUhGenRJQWl0QTJvX0hMS0JYcVJobU0zQktWcTVSRDlheUN2cllKbU9mSEppM0ViWnRtVnpKVzI1MlhQOHpwNUZydTYtWXF5ZkZEMmdJdTI4ZWZrSi14YmlOeENBM2JzRjNUWDZKREowQm8?oc=5",
-          "source": "CBS News",
-          "published": "2027-01-01T06:36:00+08:00",
-          "summary": "New Year's Eve celebrations ring in 2027 around the world. See the photos. CBS News New Year’s celebrations around the world, in pictures CNN World rings in 2027 after a year of new wars, political upheaval and AI threats NBC News From Kenya to South Korea to New York City,...",
-          "summary_zh": ""
-        },
-        {
-          "title": "The year ahead: What the world can expect in 2027",
-          "title_zh": "未来一年：2027 年世界可以期待什么",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vcUFSRmt1NVpqOUE0bWFRRDZYd0lBRjF3UVJJbG9hSWhES1hscXlMUFgteENXSlRxS0lRX1U5YU1pYU9BX0pzdDFoSW4xM1gxbWVHR205RDF0ZEczbDg2N0tleVYzMDJET1V1TGY1VmlncWdC?oc=5",
-          "source": "NPR",
-          "published": "2027-01-01T13:00:00+08:00",
-          "summary": "The year ahead: What the world can expect in 2027 NPR New Year’s Resolutions for World Leaders in 2027 Foreign Policy The warning signs are not good for 2027 The Spectator What was, what is, and what will be wng.org NORTH WEST BYLINES: For 2027 no resolutions, just dreams of...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Kashmir avalanche: More than 30 dead and dozens missing after avalanche buries Gurez village",
-          "title_zh": "克什米尔雪崩：雪崩掩埋古雷斯村，造成 30 多人死亡、数十人失踪",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBNTdWZnJPejYyNi02TEtUV2h6LWR2TFdsN3g1VS1TaE9mRGhIUVdVZXdBNnFSWC1sVjcxRlpJeF9KejdwSkR4RUNUNUUxMDZaTDRyLTF6a2VLQ2s?oc=5",
-          "source": "BBC",
-          "published": "2027-01-01T09:43:18+08:00",
-          "summary": "Kashmir avalanche: More than 30 dead and dozens missing after avalanche buries Gurez village BBC Hostile Weather Slows Kashmir Avalanche Rescue as Toll Climbs Bloomberg.com Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead The New York Times Dozens feared...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
-          "title_zh": "俄罗斯和乌克兰在互相指责破坏休战后庆祝新年",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
+          "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+          "title_zh": "英国成为欧洲第一个实施代际烟草销售禁令的国家",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
           "source": "Reuters",
-          "published": "2027-01-01T10:45:08+08:00",
-          "summary": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce Reuters Russia kills six in violation of ceasefire, Ukraine says Reuters Russian Offensive Campaign Assessment, December 30, 2026 Institute for the Study of War Russian Missiles Pound Kyiv and...",
+          "published": "2027-01-01T23:05:15+08:00",
+          "summary": "Britain becomes first in Europe to enforce generational tobacco sales ban Reuters What to Know About the UK’s New Smoking Ban, And Who It Affects The New York Times Turning 18 in the UK this year? You’ll never be able to buy cigarettes WRAL Britain enacts groundbreaking law...",
           "summary_zh": ""
         },
         {
-          "title": "Britain enacts groundbreaking law to create a smoke-free generation",
-          "title_zh": "英国颁布开创性法律打造无烟一代",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUxoWUU4UFlJYWtVdTFsWmtSZ1VZT0JWdElKWmZ5NGd4dVNqdjlaSGF0RXlPUldHR1Y0WmpRLUxjTU1zbWo3XzFvRnJmYTdFbmFMUFAzWnJsQlV4WktTTUJoRE1JdlNEVW1zaGtMOEQ3VXF1XzJMOFZsSDZJYVdNSldxYi1lQklKZnpWVkNPX2NmdnBo?oc=5",
+          "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
+          "title_zh": "克什米尔村庄遭雪崩掩埋，造成至少 65 人死亡，救援人员搜寻幸存者",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXo4Rm4tSnNmYlBDRWFJeDhYTS1TdWI2ZXNHZllqaE03VEttQkpJZ0NIUFR5SWxpV2NraE9TUmdYcXA1b1RZQUczZGRyWUM5dDRFalJSZW1yVHp2UnMzZHpHSGRWUHRRVVBPX0pMdk44QVoxdXVMbEd5dG1SMzAtWA?oc=5",
+          "source": "CNN",
+          "published": "2027-01-01T19:42:25+08:00",
+          "summary": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65 CNN Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead The New York Times Kashmir avalanche news today: India rescuers search for survivors after avalanche in...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+          "title_zh": "教宗敦促“权力崇拜”主导的世界实现和平与拯救",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYbFpHYUFRRko2NXNGSElKaE5OSUR3VGh2VGFjQ0Z5TS1mcFhWN0JKN0JvRVR5RDdrcG9rR2I2SVpteF81ZWFVbVhBaTJEQ3dxNDlYUzNHMG4zRExYc1BnQ2pjdGx3aGRKWDR3bU5tdlEtQQ?oc=5",
+          "source": "NPR",
+          "published": "2027-01-01T19:50:49+08:00",
+          "summary": "Pope urges peace and salvation for world dominated by 'worship of power' NPR As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace The New York Times Pope at Mass: Winds of change deepen our desire for peace and freedom Vatican News Pope warns against 'worship of power'...",
+          "summary_zh": ""
+        },
+        {
+          "title": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace",
+          "title_zh": "从肯尼亚到韩国再到纽约，人们用烟花迎接 2027 年，表达对和平的希望",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdmJDazRZb1F2RGJHRVFoUWwtcWRVZXNMYmNESjUybU1sZVR5M0ZDYzhGU2RHVVRfdzZOWmtxVEFPX2d6UVdBVXFEX3JmQXdyYXl5SjNSNEllbFlBMVlyeGthNloyRW5USUlfX3ZDbVYwc1dHdnNFd2JSeXozSzZtdnVGU2lfQWc3ck9IeElsUGhHUzllemdCemc0bHVmN28?oc=5",
+          "source": "WLWT",
+          "published": "2027-01-02T01:28:00+08:00",
+          "summary": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace WLWT New Year’s 2027: Celebrations Around the World The New York Times World welcomes 2027 with fireworks and hopes for peace Honolulu Star-Advertiser World rings in 2027 after...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
+          "title_zh": "哀悼者聚集在瑞士高山滑雪胜地，纪念致命夜总会火灾一周年",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXNHa3pzcEswY0lEVUEwVG1fLWFEdDdRNUdZckNQU3g5aTE1cUZGT0ZoYzVZNXRmVFo0c3MzWjZmREUyS084Q2Fvd2tBbkZKczNONm9RcDFicGVBSm83aEVxcE16aGZwVGkwS3Q5Si01ZHY1emEwTDE0NjlyXzhSVkNDYlpmWmlfbGNtN29oY3ZtS093Y01UVktVbmltck9IZVJyZHdDTVF5UQ?oc=5",
           "source": "AP News",
-          "published": "2027-01-01T06:51:00+08:00",
-          "summary": "Britain enacts groundbreaking law to create a smoke-free generation AP News UK law bans sale of cigarettes and tobacco to under-18s from today BBC What to Know About the UK’s New Smoking Ban, And Who It Affects The New York Times Millions of Britons banned from ever buying...",
+          "published": "2027-01-01T23:51:00+08:00",
+          "summary": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire AP News 'Every step we take is a victory': One year on from deadly Swiss ski resort fire BBC A New Year’s Day Inferno in the Swiss Mountains The New Yorker Victims of devastating Swiss bar...",
           "summary_zh": ""
         },
         {
-          "title": "Natalie Harp Spotted Huddled With Trump on Florida Break",
-          "title_zh": "娜塔莉·哈普 (Natalie Harp) 在佛罗里达州度假期间与特朗普挤在一起",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNUlvR3FKQjNxWjd5bHpmVlBPa2dDRlI1S1psVV9OTHVtekpXNkFTUzJyQ3RGcjFHenVVcFB2akNrOEpBSzZjM09peHU4OFBHNW5wd0hUOU5faW9VUHA1Nk9EbENyejdoNVg2UzBhRU9VZGItMjVPN19ZV0V5VjZsc1BMSnNsWFFxQ2JsYTRURQ?oc=5",
-          "source": "The Daily Beast",
-          "published": "2026-12-31T07:17:28+08:00",
-          "summary": "Natalie Harp Spotted Huddled With Trump on Florida Break The Daily Beast Which countries support US aggression towards Cuba, and why? Al Jazeera Watch live: Trump convenes Shield of the Americas leaders in Florida The Hill Trump Hosts Latin American Leaders in Florida a Day...",
+          "title": "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza",
+          "title_zh": "以色列在加沙的新年伊始发动袭击造成20名巴勒斯坦人死亡",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
+          "source": "Al Jazeera",
+          "published": "2027-01-02T01:47:29+08:00",
+          "summary": "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza Al Jazeera Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say BBC Israel-Gaza war news today: A stark new year for Palestinians in Gaza Strip as Israeli strikes kill at least 18 ABC7...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Pope Leo expresses 'deep sorrow' at kidnapping, slaughter of Christians in Mozambique",
+          "title_zh": "教皇利奥对莫桑比克基督徒遭绑架和屠杀表示“深切悲痛”",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1VyVjV5ZE12Y0hhbUgzT0lWNW95MnZmZllDTmtBbkd3a2wtUV96Yk5UQnNlaWtGbEpGVy1RNVU0YmFrdE9rcjF5ZEJxejQzSGsycm9VbUhoRHo2MVBzdjlFekQzSU1CSlRTRldNMkNJTWltQk00cWFOamlqZUVNRVRsbjR1YU9jdTNkblRWTU40Z3Vic3ZUWkc1RXBHaWRRUmp2bmZB0gGrAUFVX3lxTE5PdThFb1ZsZ1dtR1JsUHluYkdvU0FrRDhiR1ZBOXBKYlBOQ0tuSk1rQ1NUNFVNRURsZnkza1kxVVZPU0dwRzNRLWN2WlczS2k4Y1RRakNsWWIzcUlYT3F5QnU1MnBfR3dCV2NYTnlXQldlUURDQ0ZueXM2NGhaWFhsaTd6MUV0amhkQldWLVQtMVI3ZG94eGVBMkN2X2s3bHF3dzg4R3VkMFFMdw?oc=5",
+          "source": "Fox News",
+          "published": "2027-01-02T00:31:01+08:00",
+          "summary": "Pope Leo expresses 'deep sorrow' at kidnapping, slaughter of Christians in Mozambique Fox News Pope Leo in New Year's message condemns recent slaughter of Christians CBS News Pope appeals for safeguarding of Christian communities in northern Mozambique Vatican News Islamic...",
           "summary_zh": ""
         },
         {
@@ -64,218 +73,209 @@
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYTMxdFVxdzYxM3dHZ0RISF9rXzczaTJEZUMwWUR3aTRwTWprNEptb2FaTjNfMklwZEp3S2hEZi1vM1QzTWRmeWNOd3JaQWgzQk5IY3NfalVGMWtuV3R4dGtXNnFaN2otcmNQX0tENTBRZk5kQVduV0IwaTZrNnMxZkhCT1dSRXJXXzRFLXV3OGR0UmVaN2lCYzlBRWg0eE830gGmAUFVX3lxTE5zbGVHRExZSUNINVc1OXBzSjFFR2JKMFp1YzllUkgwYTZUQTJwcWY3SFhacHRBbmMzdTZOOHViLU5qcVJVVFRkVkZCX2tQOFgwaEhfODdnOFJqM0JSdTM4ZEFrQXRUdmk1UzltVHRDNW1zUGJfWmNOck11RWJ6aXo3ak1kbmlWcXVlSDhoV3BYT2JiZFJzbTRpRDRjSVEybzQ2TkhTT1E?oc=5",
           "source": "The Hill",
           "published": "2027-01-01T09:09:00+08:00",
-          "summary": "Cuban drones could reach Mar-a-Lago, Trump says The Hill Trump confirms he was briefed that Cuban drones could target Mar-a-Lago NBC News EXCLUSIVE: Trump was briefed on Israeli intelligence suggesting Cuba threat, sources say Reuters Trump Family Member Hawks Crackpot Excuse...",
+          "summary": "Cuban drones could reach Mar-a-Lago, Trump says The Hill Trump confirms he was briefed that Cuban drones could target Mar-a-Lago NBC News Iran denies sending weapons to Cuba following U.S. claim: \"Absolutely a lie\" CBS News Trump says Israel warned Cuba could target his...",
           "summary_zh": ""
         },
         {
-          "title": "Hong Kong welcomes 2027 with the largest fireworks display in its history",
-          "title_zh": "香港举办史上最大规模烟花汇演迎接2027年",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdk9ybEFVVENkT05Ickk5N0JaNFh3N041MDlKbndlVFM0SzFHakpqX3RZMm9zd0JyM2dCRjFJUks4QVlVc3owV2sxTThUY0liMTJUUEl5MkVjdmJtdHFaZG96MFVkanVydFRBWE9SS3pvMFlodjV1SWk4T1ByaW5UUFB0ZlJXNC1Mb18zR211MS1jZzBmdXd6N2dSdmFPc04zMjBNSElKYWtVemtQMVE?oc=5",
+          "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+          "title_zh": "黎巴嫩军队面临对抗真主党、维护国内和平的压力",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWhlWDM3c3dSSUFKMUpZVS05WUJVYlEyWU41N2J5aGJNbEktVlRnMkJGM21KUVRUUjhYVmgwVjlHN2dNUzBRbVk2eFBZODVHbWUzWVVzQXBHbndnRWxuMzA5RkpNMDBjcTVSXzA2U1JyY3BJQlJULWNSSXg3REpKbUpUU3V2Ym5kWUxJQjMwRWY3NXI0b3R5Ymw3MzZBSnkzbE5zVEo3bjNfODFxVVgzelJn0gG3AUFVX3lxTE1oeS1hdGd1VVR5SmlxdWc2QUxDV3Nnb1BqdkpsdC1yS3hMLUhLa01pMkUwamlGMFF5X3h2cW5ia0t0d0ZzQWQxTHRnMXYtNXVKUDV1YWxUd1E0RXJmWHR0ci04U0d5VTczNmFOOFZTVlZaZmx5Q3FxeTUwYkdwb09vVzV2b2ltMU9PNXQxeWhjTEtDMHZUR3hRSFRfNnhMYUt0SGwwenFmY2F1cVRyX1B1aWlMaEgxVQ?oc=5",
+          "source": "Al Jazeera",
+          "published": "2027-01-01T02:17:57+08:00",
+          "summary": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace Al Jazeera Lebanon says 24 security personnel were wounded in New Year's Eve protests Reuters Hezbollah Supporters Attack Security Forces in Lebanon’s Capital Bloomberg Hezbollah supporters again block...",
+          "summary_zh": ""
+        },
+        {
+          "title": "Germans debate ban after fireworks kill at least two over New Year",
+          "title_zh": "新年期间烟花爆竹造成至少两人死亡，德国人就禁令展开辩论",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWVh1a2oxMlpWY1hlOUk1elJaNDNCNWxBY0lHbHBwQVJidS1KM2JWLWxnUmxYWklfbGNBTF9MS0RBc2YwS3YtSExpR1JrcEJjdF9lX2FuYWJZU2lsRkxObE5VektiRmR4czFFNmtaYTZxcXZzSjlMVXNNbkNQNDdjdURwbUVxbFFHdEhCbU9hdVRWc2VNLUpJd056alN2S3lTNkd2aGtZOGl3ckZpTnRyd1dsbmhZUUZE?oc=5",
           "source": "Euronews.com",
-          "published": "2027-01-01T01:59:33+08:00",
-          "summary": "Hong Kong welcomes 2027 with the largest fireworks display in its history Euronews.com In Hong Kong for New Year’s Eve? A guide to fireworks, drones, roads and travel South China Morning Post VIDEO: Hong Kong's largest-ever drone show lights up night sky ABC News & Headlines...",
-          "summary_zh": ""
-        },
-        {
-          "title": "China’s Xi strikes a different tone in New Year address after Trump’s Taiwan remarks",
-          "title_zh": "特朗普发表台湾言论后，中国习近平在新年致辞中语气不同",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRFVSeEc0T1BfVjE4QmZCa1FKWVprTXVjS1Y5TUVwcFpXRXhkR3gwaVl5bU9QZWZTeDBYRXpiU0VaZ0dVeXpEUnhDVHZjel8zaWViWnRfeXkxTzFqUTlUeDhpc2xJcEFvSms5MC1hQmt2bUxJeHk5SjFldVJtMmNoSjU5UHRwclJZRFZnbVZn?oc=5",
-          "source": "The Independent",
-          "published": "2027-01-01T00:50:00+08:00",
-          "summary": "China’s Xi strikes a different tone in New Year address after Trump’s Taiwan remarks The Independent China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern Reuters China’s Xi urges Taiwanese to support ‘reunification’ in New Year address Al Jazeera Xi’s New...",
-          "summary_zh": ""
-        },
-        {
-          "title": "Military plane crashes into building in Ecuador, killing at least 2 airmen",
-          "title_zh": "厄瓜多尔军用飞机撞上建筑物 造成至少2名飞行员死亡",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wc29YWG4yUEpRcVpDTWpDdkhLNDgzUlpHNWV6OW5jd2k2UGV5MXktMV9yUzZBekRsbmVGWnJsbUNuYXJfU2JUajdYQ1R2Yzl0VTZHSWR5RmJ6Y0JyRkZlQ253SDVZU3lITzB5VHFPeGl2ZTk3SEc0V2VlLXNsUnM?oc=5",
-          "source": "CBS News",
-          "published": "2026-12-31T22:55:24+08:00",
-          "summary": "Military plane crashes into building in Ecuador, killing at least 2 airmen CBS News Dramatic video shows military plane slamming into buildings near Ecuador airport Fox News Massive fireball as military plane goes off runway and slams into buildings in Ecuador Daily Mail King...",
+          "published": "2027-01-01T19:05:58+08:00",
+          "summary": "Germans debate ban after fireworks kill at least two over New Year Euronews.com Germany news: Revelers welcome the new year DW.com Berlin, Paris and London welcome 2027 with fireworks and street parties Yahoo Germany mulls ban after fireworks kill 2 over New Year South China...",
           "summary_zh": ""
         }
       ],
       "china": [
         {
-          "title": "2027新年谈话：习近平对台措辞放软 赖清德喊“和平靠实力”",
+          "title": "蒸蒸日上的中国为世界增添信心与希望——习近平主席二〇二七年新年贺词引发国际社会热烈反响",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPM09waEMxeVk2bDlkVG85bnhvQW5heTJaMlM2WC1wVXlsNXp0bkNCR1h3V1JPNHhwbVdnVkU1a2V6LXRBOFA4djdKYmduRjFRWlNMbEFDcnBlN0tHcWw2aXVianFrbThIRm9KTDE3QV94akhFUnZCaVlLZ1F1MXNaV0hXMWdKVjkyU2VISVNucGJxRGQ2anB1QW81RHpOR1pWWko2Y2pQUXNoVUtqS2FNYnU0NUVLUUF4UmVEX2tzczVhbC1Vb1JQdVpSWmdDMy1XVGI0aU1yd0hxeHpmOUE1eUZ1MHQwSjNITnc4MnBZVkNwMC02eXNTbzBqZ2pBSFFoSG90NVd6dFJ1VFN4VmxZVm12bzItV2VxTGpwajhTYlJSVVJvV2NESzVPNFhsMmlSdGxQaEVBdzZ5M18wakZNYWpnckRSZ9IBxgJBVV95cUxPc0p1bFRJTjVJNjNfNkI3YkhLNHRRSkt4S2VQVGxkRmVVZ18ycU1aTEVrb1NXUnp1Qi1TU2t1ZUZIVjhyTVVHNFVQUG1iRE1mOEFhSGxZY3MwOThUb3VkYVY1LWZsQUVMRUhpT0txTU5aVDBxOEF5VnljbDFvVk9LaEpLM09nYUZWXzZ3Um5JSHc5Z0p2WHdVSUhQMllZQ2pWeXh5ZmNncGZIQjhpV3NDaVE1M3E4Y0VNdy1lRWpvcUVoemhEYmU3QVFVSzA3SS1OX19KT1FrTHdRU2dvS1puOTFsOWpmZ0szcjdESURVbWJmV21nblM3NzB6LTUxdmhkRlBqSi1IclhpNzVFc0lUY2xuT25paGxqUElILTZmby1PMXFILTNQNkVNMmtqUDB2MjQxUlYyWkdjTFVvSWVabkdqNmlLZw?oc=5",
-          "source": "DW.com",
-          "published": "2027-01-01T13:19:14+08:00",
-          "summary": "2027新年谈话：习近平对台措辞放软 赖清德喊“和平靠实力” DW.com 国家主席习近平发表二〇二七年新年贺词 新浪新闻_手机新浪网 【央视快评】积聚奋发向上的力量 成就每个人的荣光和梦想 光明网 近镜头｜一起奔赴2027 China Daily 相互支撑的“人”字，立己达人的胸怀 ThePaper.cn",
-          "summary_zh": ""
-        },
-        {
-          "title": "从“人”字出发，与世界携手同行",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mVnlkX1FVQVdlbFVScUJaVV9hbWwzMmN2V0IxTHJUckNMcC1BeG1NU3RCd29fMWVxSjl4M1RHdWhHX0p1Y2o5am9HR0JFZmNXY09MVlc5bDNORXNDWjdTZ0FlaDFnUFdMVjdtdDRheE1Qdw?oc=5",
-          "source": "京报网",
-          "published": "2027-01-01T15:41:00+08:00",
-          "summary": "从“人”字出发，与世界携手同行 京报网 习近平主席促进中外人民友好事业谱新篇 北京市人民政府外事办公室 2026新闻日历丨澎湃早晚报合辑（十二月）_快看_澎湃新闻-The Paper ThePaper.cn 引领的力量 人民日报 中国外交，正在走出一条前人没有走过的路 观察者网",
-          "summary_zh": ""
-        },
-        {
-          "title": "舷号111，海军九江舰官宣",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TcmlIZjBqYWNCc0czVEQ2RENDUFBBTkNHMVB0cEREX0ttVGNUaFNJXzFXeHFHellGa1JBN01CV2s4RFM1ZEVNa2J2SHVUdFo0d09JQkJleUlGMDRMX0VHQXM5VQ?oc=5",
-          "source": "观察者网",
-          "published": "2027-01-01T10:10:00+08:00",
-          "summary": "舷号111，海军九江舰官宣 观察者网 在Google 新闻上查看更多头条新闻和观点",
-          "summary_zh": ""
-        },
-        {
-          "title": "中国纪检监察报编辑部文章丨你好，2027",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81ZzZXZWlRM0EzOTB5YzBtdENvVVZUNU9iVV9sNkFGSDBVQXVQc2RaWEh3clZ4b2d3dlhZTFZfbEFSTXE3ZDhNN1pJa2hwVkNPdDhRN2FxamZCVzBMOGdxc1ZTU1ZZTDhy?oc=5",
-          "source": "南粤清风网",
-          "published": "2027-01-01T09:38:13+08:00",
-          "summary": "中国纪检监察报编辑部文章丨你好，2027 南粤清风网 前瞻2027：党的二十一大召开，人民军队迎建军百年 ThePaper.cn 前瞻：2027年的中国与世界 中国网 历史注定给予2027年浓墨重彩的书写 重要时刻与蓝图交汇 中华网 坚定信心，奔赴下一程山海 ｜文汇报评论员文章 腾讯新闻",
-          "summary_zh": ""
-        },
-        {
-          "title": "态度变了？川普被问“台湾是否属中国”最新回应",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYWGxyVGZ5ekN4ZGJiLVBSdV9VV0xpZWQ4eGV0ZUR2cUUxcVFzb1hIVXJYNTBFbzFzTXBmcVMtQXN4UXU1eldBM2JheEUwY09YcmY3M3ZJdV9LV1ZJNzNTVDBDcExlQQ?oc=5",
-          "source": "焦点新闻",
-          "published": "2027-01-01T14:15:29+08:00",
-          "summary": "态度变了？川普被问“台湾是否属中国”最新回应 焦点新闻 特朗普跨年夜称和中国关系非常好：美中关系取得了很大进展，我们将继续保持这种良好关系，我对美中关系的未来充满期待 新浪财经 特朗普跨年夜称和中国关系非常好：美中关系取得了很大进展，我们将继续保持这种良好关系，我期待发生一些好的事情 ThePaper.cn 不回应“台湾属于中国吗？” 特朗普：我和中国关系非常好 会持续下去 - 国际 - 即时国际 Sin Chew Daily 跨年趴被问“台湾是否属于中国” 特朗普回：我跟中国关系很好 China Press",
-          "summary_zh": ""
-        },
-        {
-          "title": "冰雪赴新约 长春大冬会火炬传递启动",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmhwNkY0dHBiYUZ5WWpjVVJPeExPektfclpnNS1RQUZqNW5vc3J1Skt3QWN2YzF6Y0daclE3bFh4VHJaVFpiYTJVTFQzODY0T2xGRHBPQTFCMFdNaFM4M1hYTmdrNlRpbGcydElwM0s1VkM0WWFFdmJaRUVJS0pXQkoxWFpmeWJuR29aczN5WU83SEpoMWRFTXBB?oc=5",
-          "source": "新华网客户端",
-          "published": "2027-01-01T16:09:55+08:00",
-          "summary": "冰雪赴新约 长春大冬会火炬传递启动 新华网客户端 长春大冬会火炬传递活动举行 新华网 长春大冬会：火炬，在传递什么？ 新浪财经 吉镜头｜定格冬日浪漫，冰雕祈年殿亮相长春文化广场 凤凰网 火炬燃亮青春盛会 长春朝阳交出服务答卷 人民网",
-          "summary_zh": ""
-        },
-        {
-          "title": "以人民利益丈量社会进步",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yR2pvNk9oSVRXQW1XY3BmVFIzLWhTbGg1SkJDWTBvMFRsdWFDT2ZTejEzVHZ6VXEySnBtNjdZdGRiYWxCUkFDcXlMZEQzMGlpcThHRWFRelFYODQ5MzVjYTFPd0dxbFdMSkZKRjNB?oc=5",
-          "source": "人民网-理论",
-          "published": "2027-01-01T08:43:00+08:00",
-          "summary": "以人民利益丈量社会进步 人民网-理论 年终走笔丨万千脚步，汇成笃定向前的中国 新华网 我在中国的家 | 2026年终策划·中国之“大”，归处是家 中国网 新华日报新年社评｜所有的跋涉，终将抵达更辽阔的春天 搜狐网 记者手记｜2026年终美好简报：这一年，答案在烟火与脚步里 中国日报网",
-          "summary_zh": ""
-        },
-        {
-          "title": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aVDRmUDdjZlZPTFZ1cjJEYmFhX0o3NkpmLXQtVVpXdnNQOG4tTjZ2aEQtSDMwc2RfTVV0alMyb0g3X0VDa1BMZFRpeDNSNVA4eENvakdScGp6SmVEWlQzSDE2SjlRXzA3NDNFQURadXRBQnBhQUpn?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT2VCTmQ0UE9HUXBJN2tZRGlPTldUa1hUODBpM2NIUi1HR21rOTBOeUlzcmVBMUZLb3lqZTg0RjRzejc1TERhT0x3YTNtcHVzcnplNUdCTzlqZnprZEdKWkxudVZwT1RoWXBaT3RBVTRkcVFwYUZtV3RTSi1MMksyOHp1Mk5CZ1dfalI3WlZB?oc=5",
           "source": "新华网",
-          "published": "2027-01-01T09:03:53+08:00",
-          "summary": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》 新华网",
+          "published": "2027-01-02T00:59:14+08:00",
+          "summary": "蒸蒸日上的中国为世界增添信心与希望——习近平主席二〇二七年新年贺词引发国际社会热烈反响 新华网 相互支撑的“人”字，立己达人的胸怀 新浪财经_金融信息服务商 【央视快评】辉煌靠实干铸就- 中国日报网 China Daily 新年贺词里提到的这条运河，与云南息息相关~ 凤凰网 时政新闻眼丨从习主席2027年新年贺词，感受家国同心的最美画卷 光明网",
           "summary_zh": ""
         },
         {
-          "title": "长三角铁路元旦当天预计发送旅客360万人次",
+          "title": "啼声启新程，2027元旦宝宝组团来啦",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rTGdCVzRYbzZWVFVDY2lFMmZGakhrY0YyUUNvTjdaMm1qdlJjRFVlbmZRQkRFVi00TWYzYlh4Qkhqb1lSS2VKa1MxR1o2MnE2TzVSZGZjbk1NUQ?oc=5",
-          "source": "上观",
-          "published": "2027-01-01T12:30:00+08:00",
-          "summary": "长三角铁路元旦当天预计发送旅客360万人次 上观 铁路迎来元旦假期客流最高峰，全国铁路1月1日预计发送旅客1888万人次 ThePaper.cn 元旦假期国铁集团郑州局预计发送旅客398.7万人 央视网 铁路元旦假期运输启动 上海站跨年光影秀送祝福 搜狐网 国铁集团郑州局元旦假期预计发送旅客398.7万人 新浪网",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONkNVZzhXUXpFNHItVndDcE5VZXMyUnI3SnV6T2VnRDI0MVB5OEFNM1g2aDZiVkhQQ1dXd3pSQ1oxQlRRRGdFNXVSNzVjRWFjbXFnY2VPa2gwcGZPY1ZiXzhVbkVoTFVRY0tPVzRQVlVKcV9tRG5ZYWREaWNrcnJvRDdMNnpJcnFzQVhJUg?oc=5",
+          "source": "搜狐网",
+          "published": "2027-01-01T20:27:04+08:00",
+          "summary": "啼声启新程，2027元旦宝宝组团来啦 搜狐网 新元启序迎新生，上海多家产科医院迎来首批“元旦宝宝” ThePaper.cn 元旦宝宝来啦！取名“小圆圆”，新年第一天的“圆满”礼物 凤凰网 2027年元旦宝宝来了 新年新生添喜气 中华网 新年新生！成都医护人员坚守岗位，迎接元旦宝宝平安降生 搜狐网",
           "summary_zh": ""
         },
         {
-          "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
+          "title": "续写中国奇迹新篇章——习近平总书记2026年治国理政纪实",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83NHN5X0sybjVyY0QwX1FGbXpmbEE1dzhHc3FJN0NwSnVLb1A1c1BySUVNdHIyaW82ajRlaVdiMzU1Vm1oc21QbDloVkktWlllU3ZUUTVQRTY3RDNfZzViOWowTlRWUmNVUmlqVUNWVG1ObDJ3ZXc?oc=5",
-          "source": "习近平外交思想和新时代中国外交",
-          "published": "2027-01-01T14:23:39+08:00",
-          "summary": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问 习近平外交思想和新时代中国外交 特朗普签了，中方：性质极其恶劣，将坚决反制 观察者网 特朗普签署《2026年网联汽车安全法案》，中方：坚决反对，将反制！ 新浪财经 特朗普签署法案，将中国汽车挡在美国市场之外至少15年 美国之音 中汽协会：坚决反对美《2026年网联汽车安全法案》成法 南方网",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUWnlUcFhWcThiZFlkcHF4eEtQOE5abUZPc3RXQmFBRzZJUGJrZE9yZEQzNlZxZ003bjFUXzFXeDkybHk0SDI4bi0yd3FfOURWRXNoRGROTEstSktpQnRZbF9fWkpPZk5LSXlERS0zdUgtTklrSEpEWQ?oc=5",
+          "source": "央视网",
+          "published": "2027-01-01T20:07:00+08:00",
+          "summary": "续写中国奇迹新篇章——习近平总书记2026年治国理政纪实 央视网 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "2027年元旦国铁广州局预计发送旅客296.7万人次，创历史同期新高",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JdkY4ZTg0MlI0WVd5TjB0MFdzQTA1YWFQNjMtUUhnRnJWUUJNR3hNRUxyUGRoYUpoVFZMRklJWkFVRmtQT20tMzBxRUxpLTlmZGhhWEs0ejNQWG82c20wcHZGLU1iUVFI?oc=5",
+          "source": "南方网",
+          "published": "2027-01-01T22:22:48+08:00",
+          "summary": "2027年元旦国铁广州局预计发送旅客296.7万人次，创历史同期新高 南方网 元旦假期首日南铁预计发送旅客120万人次 加开旅客列车90列 凤凰网江西 元旦假期深圳铁路预计发送旅客近115万人次 新浪财经 铁路迎来元旦假期客流最高峰，全国铁路1月1日预计发送旅客1888万人次 ThePaper.cn 济南三大火车站2027年元旦假期加开北京、上海、青岛等方向临时旅客列车10.5对 搜狐网",
+          "summary_zh": ""
+        },
+        {
+          "title": "会宁5.8级地震灾区群众热热乎乎迎新年",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2N21RQmJFZWlRZ2pENDlEb3VJendqSGt6NkhoUzJQUTFnS2pMZ1BVS254TExybFl1bkJHMkVoc1J6VzVqbUw4bFRPbGtBaGdiWklWbG51TDZMVDBfYmMwQTdiUE1ha1JBbEJENFBjN1RqYlV0YjUwRWVRR1g?oc=5",
+          "source": "中国日报网",
+          "published": "2027-01-01T22:23:51+08:00",
+          "summary": "会宁5.8级地震灾区群众热热乎乎迎新年 中国日报网 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "安保力量前一晚部署到位，北京警方护航元旦天安门广场升国旗仪式",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HN2J5NGQweFU2dzRQNG1aVEI5Q1ltM2xDYjRxVF9lTmNTSVg1NlJDanpUckczckZ6M1Zvb0xtLTlPSG9SckdMX2tqYU10cDZ3OTZkVWtNTTN5eFJKSHNwR2xKODU?oc=5",
+          "source": "新京报",
+          "published": "2027-01-01T21:33:00+08:00",
+          "summary": "安保力量前一晚部署到位，北京警方护航元旦天安门广场升国旗仪式 新京报 新华鲜报丨国旗升起，2027向我们走来 新华网 2027，你好！今晨南昌八一广场国旗飘扬 凤凰网江西 小雨淅淅，广场红亮，重庆孩子眼里的2027 第一抹红|重庆人民广场|国旗|歌唱祖国|元旦_新浪新闻 新浪网 红旗耀红楼 奋进启新岁——互联网企业青年和新就业群体青年元旦升旗活动在北大红楼举行 搜狐网",
+          "summary_zh": ""
+        },
+        {
+          "title": "美《2026年网联汽车安全法案》成法 中国机电商会：严重关切、坚决反对",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ScjdKdWgyN1NLZzJ1MXJhb3JPWjQxSy1ablY1VWx6VkNGYnNBaUh4TmRTOTBpNU9VTFlXeWhDajNITWxaMXZDWDMxY1d0bHA3WkhRQ1c3allVSXJHYmZIX0ViVUZSdw?oc=5",
+          "source": "昆明信息港",
+          "published": "2027-01-01T20:22:15+08:00",
+          "summary": "美《2026年网联汽车安全法案》成法 中国机电商会：严重关切、坚决反对 昆明信息港 美国为何禁止销售中国汽车？ BBC 特朗普签了，中方：性质极其恶劣，将坚决反制 观察者网 胡锡进：不排除中美将出现严重贸易冲突，我们要有充分思想准备 凤凰网 特朗普签署法案，将中国汽车挡在美国市场之外至少15年 美国之音",
+          "summary_zh": ""
+        },
+        {
+          "title": "玩“雪” 挥毫 游园 学艺 | 这个文化新年，好有趣！",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONkVCRjFpeE9TS1ZnNGt3WDAtVTZsV1NCRXBCdE5nTDU5aTBNVktlZ0xlb3E2MGhNLTlkSXpjemtyUkVnYW9aMEhFQWtyYndfSVdNQ2VRQUFtaWFWTnlHSjJGLU41amlSNmM3cUJxLWFBWS05Rm9VOEgtU0ZMcWF4ODZKa3VrUDByMlE?oc=5",
+          "source": "huacheng.gz-cmc.com",
+          "published": "2027-01-01T20:29:23+08:00",
+          "summary": "玩“雪” 挥毫 游园 学艺 | 这个文化新年，好有趣！ huacheng.gz-cmc.com 演唱会一场接一场！广东9市37场大型演出结伴迎新年，深圳11场 新浪财经 羊城之巅拥抱新年第一缕晨光 搜狐网 2027广州跨年元旦烟花秀时间表 凤凰网 新年第一程大家都去哪 岭南开启元气新一年 中华网",
+          "summary_zh": ""
+        },
+        {
+          "title": "北京海淀学生可免费滑冰1小时！圆明园冰雪季元旦开幕",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDBiYWh3dXQwN3FpVG9hZ1JOd1hrWmV6czVxbWxWMHljUEhETTFYYW1XS2FpSkFGbFE2Tlk1MzdXdXVwenB4QjFtOEM2WWotNDZJRWJYWmNMTlVMcW9jUUxpZWlsVGlDYk9lZDhnMkI0ZWZQcm45UldXWFFpZVF4LUE4bGhGNFFTTUs2QXYxNWJ2eHkyNG9Sd1NGNGVxUC12QmxLc2lmbHloLUU1Z1E?oc=5",
+          "source": "北京日报",
+          "published": "2027-01-01T20:44:54+08:00",
+          "summary": "北京海淀学生可免费滑冰1小时！圆明园冰雪季元旦开幕 北京日报 在Google 新闻上查看更多头条新闻和观点",
+          "summary_zh": ""
+        },
+        {
+          "title": "践行联接中外、沟通世界的职责使命——习近平总书记贺信为国际传播事业发展指明方向",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tclotUGZYUlF4cmJJdVdaYktIVDR3RjVPdXc0ay1SX1lPMnZYVE9XbzdZcFA5b0Y2bzBFb0NkalU3SVN0Z08wNDcxcHJxdmRjclpHMUM1dUppYmwxZzd6TXZFWHRKWVpGdWc?oc=5",
+          "source": "中国科技网",
+          "published": "2027-01-01T08:18:06+08:00",
+          "summary": "践行联接中外、沟通世界的职责使命——习近平总书记贺信为国际传播事业发展指明方向 中国科技网 时政微观察丨联接中外、沟通世界，讲好中国故事 央视网 加强国际传播能力建设为深化文明交流互鉴推动构建人类命运共同体作出新贡献——习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响 中国网新闻中心 加强国际传播能力建设创新传播载体和方式 展现可信可爱可敬的中国形象 人民日报 习近平致中国国际电视台开播10周年的贺信 凤凰网",
           "summary_zh": ""
         }
       ],
       "ai": [
         {
-          "title": "What should democracy look like in the age of AI? Austin Sarat on keeping self-government in human hands.",
-          "title_zh": "人工智能时代的民主应该是什么样子？奥斯汀·萨拉特（Austin Sarat）关于将自治权掌握在人类手中。",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGRHZUdyd1RscWE0MThCOUcxbWNybVQxYXZ2RXhacTF1TE5MN1VYRlJIM2dPcE51QU01eUVWM3c2VGpjQkVTRzZ3VUoySTNQVzN2UFlQek81QXlWYUhZZURkbTlfbDFadGVlRVdIeG94TEYyZTF6ZDRBMG9tQ1oyNGtKaE85U1h2djRwYlVnZHF5akU?oc=5",
-          "source": "The Fulcrum",
-          "published": "2027-01-01T15:30:00+08:00",
-          "summary": "What should democracy look like in the age of AI? Austin Sarat on keeping self-government in human hands. The Fulcrum",
+          "title": "POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity",
+          "title_zh": "要点：对 2027 年的无畏预测，从人工智能到实际的愚蠢",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTlLdWRYOXdyajFNYXBUbVV2S01yQUQwcDB3WjhkTWFCZU9QOFZxTlBMQ2REMFFSaF9HczdNcFZIbjFMejV1RFRyRkNselNWX0wwV2gzaTRPSUtRTlFCZ2c0X1ZQTXk3QmpFLWg3amVTSHNIcENpSC1qYVRORkN1anlVUFBUd29LaEJfaHlqOVVqSGlYTFY0alcxWWdGdGtUSnpKbktqcUc5T2M?oc=5",
+          "source": "NH Journal",
+          "published": "2027-01-02T00:56:55+08:00",
+          "summary": "POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity NH Journal",
           "summary_zh": ""
         },
         {
-          "title": "Data Science, Analytics, and Artificial Intelligence",
-          "title_zh": "数据科学、分析和人工智能",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ09IdjM1Vlc2Z1VLS0JidE54b1pfUjdwZHRsZW1oN0hSQVE1c0p1aEJTSzFjWFM3ZkxrbDBHNVVDSHVCejB2WUo0ZWh4U1hyUFFwOHlLcTRtYlZZWXF0bkR4ZERYZ04wczVJNkxSRjRPNHNIS1h5ZmtUbWhaVVpBVw?oc=5",
-          "source": "JPT Homepage",
-          "published": "2027-01-01T14:05:06+08:00",
-          "summary": "Data Science, Analytics, and Artificial Intelligence JPT Homepage",
+          "title": "New Colorado laws on artificial intelligence, rideshare companies begin in 2027",
+          "title_zh": "科罗拉多州关于人工智能和拼车公司的新法律将于 2027 年开始实施",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tdXpnMlVXRHR4S3Y0ajMtSlhIR0NDc2NaUDRtZWpqNWxBcU1KQ3N2WDhDdk9YUEt1UmZjYUdSZGtJTUVISmh6UG01WUp0ekFzVHc3aVBuZEF5MmtxWDV3djRuMUxKOXhENUZtcmNlMmk?oc=5",
+          "source": "Colorado Newsline",
+          "published": "2027-01-01T19:07:45+08:00",
+          "summary": "New Colorado laws on artificial intelligence, rideshare companies begin in 2027 Colorado Newsline",
           "summary_zh": ""
         },
         {
-          "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them",
-          "title_zh": "ZeroTrain.ai 引入了一种新的人工智能方法：编译模型而不是训练模型",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN2RFcUdFYnJmSjRlRmc1UTZNeWluMURLOExPY3VYZ3dZWmNFMUN3M0lRZlR0RjlXZ0pMUVNsbFdjLTZsc1RYU0I1bGxEUEVfTzVkT2toMkp4bXRxYTBjZHQyVTZkSFVEYkxpNHNlNURicHJVQTFicjJBS1ZFZmhiX3p3a3dzVy1vMmRaNU1OaDhMR1FRb1AzcmJPcG5lSUFVcFNrcUtlRUF3S3E1ZVlUd3puNHU1UmpzTFhOS19aU2ZpSldVZnpsNEszTWNkQkt0UHc2QzRHb2I3NXNZbFIyR0dzX0UzclM2REFpdGdOMA?oc=5",
-          "source": "Knoxville News Sentinel",
-          "published": "2027-01-01T13:41:03+08:00",
-          "summary": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them Knoxville News Sentinel",
+          "title": "STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk",
+          "title_zh": "研究：利用人工智能，肝脏扫描帮助研究人员评估心脏病风险",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5",
+          "source": "Georgia Public Broadcasting",
+          "published": "2027-01-01T23:44:00+08:00",
+          "summary": "STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk Georgia Public Broadcasting",
           "summary_zh": ""
         },
         {
-          "title": "Artificial Intelligence trailblazer says AI must be stopped from earning money on its own",
-          "title_zh": "人工智能先驱者表示必须阻止人工智能靠自己赚钱",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdW1fYkFTQmtPSUZubkRpajVsN2cwWVlteEl6RzA0dDdJZzNnRlVuMmVYTUh3aW44X0xxNXpHVWZpVVdCZW9iNGZ6YTNQZmQ3X0pHRndoSW1JbTdUS0xiZnJKWEgyckpmRjNnWnBiMTFFRkhYdXNacGxoRUxRN2tOSGVoaVdDcW1TVzRuTjVNMUhJV1ZpNnpKWWRLVk94UQ?oc=5",
-          "source": "The Spokesman-Review",
-          "published": "2027-01-01T03:00:00+08:00",
-          "summary": "Artificial Intelligence trailblazer says AI must be stopped from earning money on its own The Spokesman-Review",
-          "summary_zh": ""
-        },
-        {
-          "title": "BigBear.ai vs. Innodata: Here's the Artificial Intelligence Stock to Buy for 2027",
-          "title_zh": "BigBear.ai 与 Innodata：这是 2027 年值得购买的人工智能股票",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSFhzc0dvcnUzeG5zbGw4NzVLbUdUemNNUUwwYU1kMGlJZ2tRRGhkdE1UY0JlRVFaLTFQYTZrM1VueGJ6bmZGYzJ3QzhJRUx1c0VlMWY0YkFlSmRTTXVhTXFXanFfU1E0SVVmSlc4UmJ1Q2t6UEc5ZnVObTZrZTRPQ0x2TGI0VlAxZVNIeElvQWJVQmdSbVF5UG5WN1BCM1h5TnRlYjJYYl9FTFBrVFBYajY2Zm1tY3ZXS0hGWmhmcWJ0MjltR2J0eFBwSlM?oc=5",
-          "source": "The Motley Fool",
-          "published": "2027-01-01T00:45:45+08:00",
-          "summary": "BigBear.ai vs. Innodata: Here's the Artificial Intelligence Stock to Buy for 2027 The Motley Fool",
-          "summary_zh": ""
-        },
-        {
-          "title": "Artificial Intelligence Predicts Who Wins The 2027 Mission League Championship",
-          "title_zh": "人工智能预测谁将赢得 2027 年宣教联盟冠军",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR2stN1BqMVFyWkhkNFFsZ1JDOEtxSlFFTU80bjZPNGRNUzIwTHZLd1NvZUF4eEhuTlJhdHVIRnRYb3VtUXdWSU94OG1xS1dmSmRVZUZGMXlIWGRqUTZDZzluQkhlNzJqNzJIWUs2akFjck1rcXZ6Y1A5X3BPUTlQdDNUZFlac0FRdlBPQkJfYmVXeDB5cnRmTm5jZktWaUgxRHVEbHJES1pZQ2FwSDNv?oc=5",
-          "source": "Yahoo Sports",
-          "published": "2027-01-01T06:09:17+08:00",
-          "summary": "Artificial Intelligence Predicts Who Wins The 2027 Mission League Championship Yahoo Sports",
-          "summary_zh": ""
-        },
-        {
-          "title": "Coogan's Bluff: Artificial Intelligence And The Writer",
-          "title_zh": "库根的虚张声势：人工智能和作家",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR3RaT2lRbHdtakd1dVpaTzVYam5VRE5FakdhcXFZSHA4SlloMTlCMml3WUJXZkRYQUwxNVdoeWtib2N5SkJaUVl2cXV1dlNhX01oZ0Mxak9xOWRCN0lPd2VKWVIxMHVyeThkZVZwR1pha21QMjJGLW10Y3RxNGw1V3lodzBZTjdkVkc1REloSGNTM0E5TDNiVXNEb3BmbDhPRDliYW5LUm1acjhtZjhKSi1ibzhmdnAzcEVxMWFwdGZhdDJrNHRBZ29jdlIwblRmQVNicWJXVXBidG1V?oc=5",
-          "source": "CapeNews.net",
-          "published": "2027-01-01T13:00:00+08:00",
-          "summary": "Coogan's Bluff: Artificial Intelligence And The Writer CapeNews.net",
-          "summary_zh": ""
-        },
-        {
-          "title": "Artificial Intelligence Predicts Who Wins The 2027 Trinity League Championship",
-          "title_zh": "人工智能预测谁将赢得2027年三一联赛冠军",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdHhMNFpNUXhRM1BHY3d1VmJJTGJ0MXRBa2hjTW1SckZsZlhpZ2d0UjVkSGtGZEozZTYxWl93Y0xva3R3YUhVM0ZVbWlfcTB1aXpOU3hheDZzakhtQ3E5Wks2ajkwRktMcnZqbnBCVWtwZHRFdHlYOEtkVmRMMFVTVlgyUXVLN1RpR0dJS2FadTVUUGZEWTJYbkozbzhIcGI0VEhTLUtNcnFGcHlhT1VYd1FGLUFfZFluYndBc3VtQWtzVGlCUm10QzRUZ0JpQQ?oc=5",
-          "source": "Sports Illustrated",
-          "published": "2027-01-01T07:55:39+08:00",
-          "summary": "Artificial Intelligence Predicts Who Wins The 2027 Trinity League Championship Sports Illustrated",
-          "summary_zh": ""
-        },
-        {
-          "title": "Caste in the age of Artificial Intelligence: Can technology escape social hierarchies?",
-          "title_zh": "人工智能时代的种姓：技术能否摆脱社会等级制度？",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR256OXB5dEhhMDFRazkzR3k1T20zS09fTnBMVlN0OE9UX29xalljOV90dWFoT2hnYmtWTzNJMEZEVkhablp4MXJZSVZzY09DR3VlOGE3R1F1X1JmZE5EbUtJUzdQanpXS05DcHlIYkdpUHhYeEMyZzctZXZuVEtTQS1xX24xeXpQQVd3RnFUQ29GNGlQQ3VNWTNfbVZoVTBEX0ZRTDMzTGJseUtDaWlWU1oxTklkUURfMFFj?oc=5",
-          "source": "The South First",
-          "published": "2027-01-01T15:06:54+08:00",
-          "summary": "Caste in the age of Artificial Intelligence: Can technology escape social hierarchies? The South First",
+          "title": "What the global economy will look like in 2027, the year of reckoning for artificial intelligence",
+          "title_zh": "2027年全球经济将是什么样子，人工智能的清算年",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWi04R0lpbnYzMXlQRy1RV2dETEk3VEVKa1VtanFiR05VVXlYdkIybHRQR0dMUjd6RTI5YzlsSHlYX01HQXNDOTh1Q19EemRkVC1Oc19vN0RJcXF2d0lFTndGMlRrWmdOT3A2ejV6Zi1IYXp6c05oRTdSR2pScm43OHdEYTFYMGJQakxLb3haV29UZ2tJM2NJTDRqYi1uamtoTGdVRzBYVWl1cGd1NVViZVZDakJkVHNQNHZpZkE2dWwtZTlSM1pEVS1TNkRORHlyZzh5T01XV21rTVlDckQ1NEswdm50Z1F6ZGpSZTRSRVl6QdIBhgJBVV95cUxPRDZ0R2xJRXNaRF8yTGZybV9QOTRMWHluTVllOVg3Tm1WUGhLbDlVZUJWOUgtdnNZQXIwbllxN0g0cXhPUFZFUTkyQVNZQWZ4dDJUcGhWb1lnV2l0aWFDT2lTNEtJVWFpOEx0OWxSQnJsdW9WRlBRWEhveHA1c2J0SndHT0FQWElVdzNFelRMRHVvdHhFN2dDNV9fVTdVTmxNQ1RPMkoyWXZ1TnIxbk4tSVQ5MjdQbDY1YzFBRTF5LTVkT0lmVEhyNXY1LTJvY1dac3JmV2pxX0lPNm5yZ2NNaWdYaXBIdGVGel9ScklqOWVCYl9qczBUSm5vakRZWTU0RVExXzRn?oc=5",
+          "source": "EL PAÍS English",
+          "published": "2027-01-01T19:17:26+08:00",
+          "summary": "What the global economy will look like in 2027, the year of reckoning for artificial intelligence EL PAÍS English",
           "summary_zh": ""
         },
         {
           "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
           "title_zh": "中国在新法律草案中呼吁严格控制人工智能以遏制“极端风险”",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT2FZV244Y2h3UVJISTBYd3phRjdLZ1lySWdlWmVzNzNzREpCM3ZQT3FscS1GTjRCZng2aXF4Z3RPTkw0QVhJaHJFRjBSVHJIX3V5Q2o5S3NXaV9OUmRqd2FjOXBTVU41OWhybkVISTRtZW5JYXJuSGNudF9ITmNTeDRmeWp2UmdHWlo4bFpCWDM3aExVNzFWcjBjeEhMMjRhcGloWUVObG5neHps0gGyAUFVX3lxTE9GSlRHRzFXY0Y3UDJPTE41MUxLRTE0YWV4UVBmanBDdkthcVVyMWhzV3VMc0pRM09lYTNESUhfYUtJWUwtZXE0VzFqQS1BdlZqQVl1VlNDY1RCRjlwc1ZxX3VGQkdoR1NxQUtnRXFFNDAyMlNhS2k1eHpabThzNnpNMTIyQTB1aThldFFmcVdBSnFDbG1GdERURmhfakNrYVV1Y1loa091b0VDTnFYOWs5WEE?oc=5",
-          "source": "KDVR",
-          "published": "2027-01-01T15:03:46+08:00",
-          "summary": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law KDVR",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWWxKN29haXRlRDRXZEUtaFl3ZGhDYURTclIyaklOOXV5X09ZQ3JfSU1GN0xRUGlJMUx0Rzc5cG9IcVlrYjlQcnhqOVJPd0F0TTZvNU5BT3FDc1ZfaE9XclRHcmdJMUZzSjNUR00wVF9EYzZid3I0bnVQSmd1bnNkQm0tQXFuVDdINlZyVzg5ekFUS2dwQ3R4eGhBZkxXYXBaemxrcTdhR1VabFhSQk5HSnVYQUlDeUNiSlI3VlVyd09aZ0VIeHVrYnFn?oc=5",
+          "source": "Los Angeles Times",
+          "published": "2027-01-02T01:39:19+08:00",
+          "summary": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law Los Angeles Times",
+          "summary_zh": ""
+        },
+        {
+          "title": "What should democracy look like in the age of AI? Austin Sarat on keeping self-government in human hands.",
+          "title_zh": "人工智能时代的民主应该是什么样子？奥斯汀·萨拉特（Austin Sarat）关于将自治权掌握在人类手中。",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGRHZUdyd1RscWE0MThCOUcxbWNybVQxYXZ2RXhacTF1TE5MN1VYRlJIM2dPcE51QU01eUVWM3c2VGpjQkVTRzZ3VUoySTNQVzN2UFlQek81QXlWYUhZZURkbTlfbDFadGVlRVdIeG94TEYyZTF6ZDRBMG9tQ1oyNGtKaE85U1h2djRwYlVnZHF5akU?oc=5",
+          "source": "The Fulcrum",
+          "published": "2027-01-01T15:32:32+08:00",
+          "summary": "What should democracy look like in the age of AI? Austin Sarat on keeping self-government in human hands. The Fulcrum",
+          "summary_zh": ""
+        },
+        {
+          "title": "Analysis | The most useful things to do with AI without giving in to the slop and doom",
+          "title_zh": "分析|使用人工智能做的最有用的事情，而不是屈服于失败和厄运",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjJqTk1IdnVyVEZHeE1GbEN1NFA5cVhVaFg3OHdaT0U3WU5YanhnaHBMU1VaQTlMSnhKUW5iczZ2VGtYTVVhM3lWeXNnRmhiel9lNVBOVW5ta1Z2SDdFVjFXd0xNWnV1blY5cEo4NUxoeVFrUHhXVWduSl9fMWQzU3VESFBIU1cxbmgzRmEya0VyTE9SdTk5VnVPekcxaVRncmVSWDN3SnB0Zw?oc=5",
+          "source": "The Washington Post",
+          "published": "2027-01-02T02:00:00+08:00",
+          "summary": "Analysis | The most useful things to do with AI without giving in to the slop and doom The Washington Post",
+          "summary_zh": ""
+        },
+        {
+          "title": "Del. Michael Feggans unveils 2027 artificial intelligence and cybersecurity legislative agenda",
+          "title_zh": "Del. Michael Feggans 公布 2027 年人工智能和网络安全立法议程",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZkZKTHlMN1FrVERyZEhfY3JsSWZYMjVUSzNpbEdETmVqOEZsNEtfX3VTR0dhWGFLVHdHYk9FTWtmVGw1Y3dtZlRTeWJQYUs1c0ZCSFhHcGJzc0gtblpIeFU1N0V3N3pqSlM1NFREaFgxeHVKaWZWVTkzbFpTaW1mMS1hUmFNRnFmeW5zZEh3OEFEV3BmZ3k0?oc=5",
+          "source": "Yahoo",
+          "published": "2027-01-01T23:59:48+08:00",
+          "summary": "Del. Michael Feggans unveils 2027 artificial intelligence and cybersecurity legislative agenda Yahoo",
+          "summary_zh": ""
+        },
+        {
+          "title": "AI Agents in 2027: How Artificial Intelligence Could Handle Everyday Tasks For You",
+          "title_zh": "2027 年的人工智能代理：人工智能如何为您处理日常任务",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbTlDSTJaZTJGdkhDTmQ2cUFFa1QyaGYwLXhjWkIwb3ZXUTQ0M256dmNsLWlkZl8wTVFZeGpybnZjRmFtOFNpcGp0VUNGRjZzYzFWVmxqTHo5YzI3Tkk0QTNDalBiNkhvdVUxaW8zLTVfQ2F3STFvRm1TM1BzQmlGQ1I1WkJxb0JXOEk4b1FDZjFoSWp2Mldxa2taNW9kVUN1M1VORVphMkw5QnZ3TUFVYW15QVVOdGRn?oc=5",
+          "source": "Mashable India",
+          "published": "2027-01-01T20:25:34+08:00",
+          "summary": "AI Agents in 2027: How Artificial Intelligence Could Handle Everyday Tasks For You Mashable India",
+          "summary_zh": ""
+        },
+        {
+          "title": "2027 California employment law updates: Artificial intelligence and workplace surveillance - Part 1",
+          "title_zh": "2027 年加州就业法更新：人工智能和工作场所监控 - 第 1 部分",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeVB0MEI2Y2c5ZzRHWjJQMWN2SlJXdFdBT3ZJcy1pSzFKVGQ3dkxqZTd5R0JueHcza2FKOTA3S3N4NmV5WWRTTU8tcl9iUmJ5c0ZKbVN1dHl2TzUwcjhUUm5veUNpdWMyalgyWXVTV0d1NkQ0OGxnTjdhYlUyLVRYRVZ3WVFNRHpEYWZwcWEwM2JXSG13MTN1WE01eHhfMnRNSTd3Y3VSMF9kbmpRa21oR0p4eEVGMUtLWUtZVlB6Y0pKTGNOV1pILWdlNWtENXd6TS1KRzkwVQ?oc=5",
+          "source": "Daily Journal",
+          "published": "2027-01-01T23:04:16+08:00",
+          "summary": "2027 California employment law updates: Artificial intelligence and workplace surveillance - Part 1 Daily Journal",
           "summary_zh": ""
         }
       ]
