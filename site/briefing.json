@@ -1,12 +1,12 @@
 {
   "date": "2027-01-03",
   "morning": {
-    "generated_at": "2027-01-03T01:20:54.632135+08:00",
+    "generated_at": "2027-01-03T01:31:17.169154+08:00",
     "sections": {
       "worldwide": [
         {
           "title": "Jeremy Bowen: Successful wars have clear strategic objectives",
-          "title_zh": "杰里米·鲍文：成功的战争都有明确的战略目标",
+          "title_zh": "",
           "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
           "source": "this one hasn't",
           "published": "2027-01-02T21:33:15+08:00",
@@ -15,7 +15,7 @@
         },
         {
           "title": "What we know about US and Israel's latest strikes on Iran",
-          "title_zh": "我们对美国和以色列最近对伊朗的袭击了解多少",
+          "title_zh": "",
           "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "published": "2027-01-03T01:18:38+08:00",
@@ -24,7 +24,7 @@
         },
         {
           "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
-          "title_zh": "什么是“炸弹之母”？这种美国武器的威力有多大？",
+          "title_zh": "",
           "link": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "published": "2027-01-02T23:20:32+08:00",
@@ -32,44 +32,17 @@
           "summary_zh": ""
         },
         {
-          "title": "Cuba says drones targeted in US strikes were for defensive use",
-          "title_zh": "古巴称美国袭击的无人机是用于防御用途",
-          "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+          "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
+          "title_zh": "",
+          "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "published": "2027-01-02T02:18:02+08:00",
-          "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-          "summary_zh": ""
-        },
-        {
-          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-          "title_zh": "医务人员和目击者称，以色列袭击导致加沙 20 名巴勒斯坦人死亡",
-          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "published": "2027-01-02T06:20:53+08:00",
-          "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-          "summary_zh": ""
-        },
-        {
-          "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
-          "title_zh": "缅甸以 Rain 迎接新年，这是政变以来最盛大的韩国流行音乐表演",
-          "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "published": "2027-01-02T10:33:52+08:00",
-          "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
-          "summary_zh": ""
-        },
-        {
-          "title": "Celebratory gunfire during Texas New Year celebrations leaves one dead and eight hurt",
-          "title_zh": "德克萨斯州新年庆祝活动中发生庆祝枪击事件，造成一人死亡、八人受伤",
-          "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "published": "2027-01-02T03:52:32+08:00",
-          "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+          "published": "2027-01-02T05:48:47+08:00",
+          "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
           "summary_zh": ""
         },
         {
           "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
-          "title_zh": "大卫·米利班德警告说，2027 年世界将“危险”，“无人真正负责”",
+          "title_zh": "",
           "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "published": "2027-01-02T14:01:22+08:00",
@@ -77,8 +50,35 @@
           "summary_zh": ""
         },
         {
+          "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+          "title_zh": "",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2027-01-02T10:33:52+08:00",
+          "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+          "summary_zh": ""
+        },
+        {
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "title_zh": "",
+          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2027-01-02T06:20:53+08:00",
+          "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+          "summary_zh": ""
+        },
+        {
+          "title": "Cuba says drones targeted in US strikes were for defensive use",
+          "title_zh": "",
+          "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2027-01-02T02:18:02+08:00",
+          "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+          "summary_zh": ""
+        },
+        {
           "title": "Truck explosion in New York City injures eight people",
-          "title_zh": "纽约市卡车爆炸造成八人受伤",
+          "title_zh": "",
           "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "published": "2027-01-02T04:38:39+08:00",
@@ -86,111 +86,111 @@
           "summary_zh": ""
         },
         {
-          "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
-          "title_zh": "龙卷风和大雨袭击洛杉矶，玫瑰碗比赛首次暂停",
-          "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "title_zh": "",
+          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "published": "2027-01-02T05:48:47+08:00",
-          "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+          "published": "2027-01-02T01:37:50+08:00",
+          "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
           "summary_zh": ""
         }
       ],
       "china": [
         {
-          "title": "人民书写历史 实干铸就辉煌",
+          "title": "美国以色列对伊朗新一轮攻击：中东战火重燃，目前已知什么？",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzNEJ2OHI2UGpqcGQ3aWFqblljRVZ4ZmljXzJsajF6RHg0bVduWFlBV2dIWWF4N0J0NWgtV3JPMmt0S0hEQnI4bkNKWXlsUTNOQUZWOWVwa1lmZHFIQjc2aVFJRTRuS0ZkNDBWZ0pzekxRMFFaNjBPRHBNbDU?oc=5",
-          "source": "求是",
-          "published": "2027-01-02T15:30:49+08:00",
-          "summary": "人民书写历史 实干铸就辉煌 求是 此行间·展望2027，新年贺词提到了这两件大事- 中国日报网 China Daily 拾光纪·时隔11年，习主席再提“人”字之喻 光明网 为人生而作 为家国而书 ——《奇迹》引领短剧创作跃升 央视网 深情的牵挂- 中国日报网 China Daily",
+          "link": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Chinese",
+          "published": "2027-01-03T00:40:35+08:00",
+          "summary": "美国表示已对伊朗投下“炸弹之母”，据称这是美方威力最强大的非核武器。",
           "summary_zh": ""
         },
         {
-          "title": "在开放合作中推进普惠包容的经济全球化——2026年国际形势与中国外交年终述评",
+          "title": "特朗普重燃伊朗战火，与国会的政治较量一触即发",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5dlpqeUQwNU9GN0Fpcl9Cb2tRLVlZRU9RSTNkbzVIQjhnYTFjQktkMk5LeDFFOFlVWm9BT09JVG1zZmFjV2o3U1RtMUZoUmRWRi1sR01qM2hHUmk4RjBSREI5ZnFqQk82N3JpcXp3TXNLX0kydmc?oc=5",
-          "source": "习近平外交思想和新时代中国外交",
-          "published": "2027-01-02T21:30:00+08:00",
-          "summary": "在开放合作中推进普惠包容的经济全球化——2026年国际形势与中国外交年终述评 习近平外交思想和新时代中国外交 人民日报和音：携手同行，推动构建人类命运共同体 ThePaper.cn 【讲习所·2026和合共生】从习主席复信中感悟“以心相交者，成其久远” China Daily 习近平主席促进中外人民友好事业谱新篇 北京市人民政府外事办公室 大国外交最前线丨2026年终特别节目·何为大国 大国何为 搜狐网",
+          "link": "https://www.bbc.com/zhongwen/articles/c6eqqg1xl7nwo/trad?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Chinese",
+          "published": "2027-01-02T12:07:20+08:00",
+          "summary": "BBC驻北美记者安东尼·泽克尔分析指出，就在民主党接掌美国国会前几天，特朗普对古巴和伊朗发动了大规模军事行动。",
           "summary_zh": ""
         },
         {
-          "title": "热点问答｜中东战火再升级 本轮美以伊交锋有何特点",
+          "title": "特朗普称“大规模攻击”伊朗将持续至“全部军事目标达成”",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHTFhBLUJCbGlKUWhoekR0RHo2eTByaUZaR0phaml0OFdISDdRWldaV3FoYUQ4UG4zYTRIYy13U3g3UDZiNmw2R2lZa1g4Skh6OUNrUmNrX2dyRjlrLVVHc0JxaUVoZUsydm9xb1Y5OEE2S2dXMWMybFVvVnFEd0k?oc=5",
-          "source": "新华网",
-          "published": "2027-01-03T00:02:33+08:00",
-          "summary": "热点问答｜中东战火再升级 本轮美以伊交锋有何特点 新华网 “美国传话伊朗：不要报复”，但报复已开始… 观察者网 美军称首轮打击针对伊朗核与常规防务相关目标 ThePaper.cn 以色列高级官员：小哈梅内伊已在空袭中丧身，但尚未证实，“但如果他当时在那栋楼里，他肯定已经死了，那栋楼被夷为平地了” 新浪财经 外交部发言人就美国、以色列再次打击伊朗答记者问 中国日报网",
+          "link": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Chinese",
+          "published": "2027-01-02T23:43:56+08:00",
+          "summary": "特朗普称，美国将持续攻击直至摧毁伊朗的“战争机器”。伊朗最高领袖哈梅内伊下落未明，伊朗的反击已波及多个中东国家，区内航运及航空交通受到干扰。",
           "summary_zh": ""
         },
         {
-          "title": "美以袭击造成伊朗161人死亡--国际",
+          "title": "赖清德称“和平不能只靠一纸协定” 元旦演说能看到些什么",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ldk9ibW1yekNPYktrNmgwTmN2OU9HUnRGVmVRaUdtdWtBTk5UUjAwQ3JVRFAtbENCZTdqRlJaMEVqSlFpb1JrNlV6Q1h0UlJicm96X0l6RlQ3a09GRGEzTkJWaENGN1pNZGRN?oc=5",
-          "source": "人民网",
-          "published": "2027-01-02T22:20:00+08:00",
-          "summary": "美以袭击造成伊朗161人死亡--国际 人民网 伊朗称美以袭击造成多人伤亡，相关数字尚未得到独立证实 美国之音 伊朗称袭击塞浦路斯和沙特境内美军目标 ThePaper.cn 穆杰塔巴的地堡遭到打击 新浪财经 伊朗：已打击美海军第五舰队设施 观察者网",
+          "link": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Chinese",
+          "published": "2027-01-01T21:44:55+08:00",
+          "summary": "赖清德元旦新年谈话在国际社会高度关注台海情势、中国人民解放军建军百年，以及香港移交30周年的背景下登场。",
           "summary_zh": ""
         },
         {
-          "title": "外交部提醒在中东地区有关国家中国公民加强安全防范",
+          "title": "习近平新年贺词冀台胞参与“和平发展”学者：论述转趋“怀柔”",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QSGo5ZWlzX1NwU2xQeU1SY1ZvczlQV2ltc19nMTRxRW9ob0VUbXplalFWVmlyVmlCQlJqTGNoOFZzWkZqNTRIU2dEOGdMTlhYSVZkVTlXZVdQb3ZkWUQ5empTRnlzaXNMUUtXeVRKcGdnMFBGbkxxVGFqejFhQQ?oc=5",
-          "source": "新华网",
-          "published": "2027-01-03T00:16:38+08:00",
-          "summary": "外交部提醒在中东地区有关国家中国公民加强安全防范 新华网 以军征召5.55万名预备役 新浪网 中国驻巴林大使馆提醒在巴林中国公民加强安全防范 央视网 以军称伊朗向以中部地区发动新一轮导弹袭击 ThePaper.cn 美国和以色列打击伊朗，中国驻8国使馆发布提醒 凤凰网",
+          "link": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Chinese",
+          "published": "2026-12-31T23:58:46+08:00",
+          "summary": "中国国家主席习近平于12月31日发表2027年新年贺词，谈过去一年中国在国际外交上的“积极作用”；对台论述不再称“统一大势不可阻挡”，而是希望台湾同胞一同参与“和平发展大业”。",
           "summary_zh": ""
         },
         {
-          "title": "特朗普：将继续推进直到实现所有军事目标，伊朗永远无法拥核",
+          "title": "美国为何禁止销售中国汽车？",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxQZTJMclZZcFMzQ1NNNHBQSW9NbnFhWWM4Zk5nNFNWZ1l4NjBjZnNrR3d1WmszYVkxNDkxeGFLakRXb0FlSVgtN1BTTFNDUnloYV9nR2xZam84LUlHdGdqWWRlYlpzU1dhdmdmT1hTOTdwNXZvZnZxRXBieHBVbklpREhwWVI2YmpwZUFsemF5SEZyZVkzV2FURmZEcDFneTBWOEQtZzVFMTZBak1yOW5fVFZjUVNuRHBTREtUMmZJZ0E3U3VOTjdFV3diSlV5M2FqOFZvdll3RG94LTdKaFp1NDhXT0ItVVpKUmFOTjBZOTUwZWs2T0VBd0J0V3NfV0tXcVM5TEczdVQ4djdQcWNaWW9aWWZNREtoMUNSMEQ1b0E5RUtJelNNcWVCb3BuUzdaclM1WHZtR3NKSDZwRzZhdUhSa1dQQXg5a1p6dmFKQWhnTVRoc1dqMGtESTU4TVJ2VXRXTXo1dEJ1aGVpcF9wajBXRW4zRFJ5WHg2LVgyQ3p0ekFaeWx0Q0RaRmxieW13NE5tTUNpc1FOSk9EVUpKUHdESGE?oc=5",
-          "source": "RFI",
-          "published": "2027-01-03T00:01:51+08:00",
-          "summary": "特朗普：将继续推进直到实现所有军事目标，伊朗永远无法拥核 RFI 特朗普称“大规模攻击”伊朗将持续至“全部军事目标达成” BBC 以色列总理埃森科特：与美国联合开展的对伊朗军事行动“经过长期筹备”，1月1日晚获得以安全内阁批准，目前行动才刚刚开始 ThePaper.cn 以媒：美以领导人在海湖庄园会晤期间商定打击伊朗 凤凰网 特朗普总统：美军对伊朗打击规模远超“史诗狂怒行动”首轮打击 美国之音",
+          "link": "https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Chinese",
+          "published": "2027-01-01T14:00:16+08:00",
+          "summary": "美国禁止中国汽车在美销售至2042年，称保护本土产业免于“灭绝级”威胁。北京批评保护主义，此举或加剧美中关系紧张？",
           "summary_zh": ""
         },
         {
-          "title": "跟着春晚读懂南昌|山河无恙，烟火如常。100年前，爷爷参加八一南昌起义",
+          "title": "印控克什米尔雪崩造成严重伤亡",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IU3BmalpBd3M2czhtYlJVal9ZaC1PR3Bmc3drUnktSW1Qb3FzTC1OS0tEWUNSQXU0YkRKd0lkSzBweVBDcWNtTG9xblhJcUFuVnBLYkczajlDOTJZQTJhRg?oc=5",
-          "source": "ThePaper.cn",
-          "published": "2027-01-02T18:21:41+08:00",
-          "summary": "跟着春晚读懂南昌|山河无恙，烟火如常。100年前，爷爷参加八一南昌起义 ThePaper.cn 镜观中国丨在第一缕晨光中奔赴新程 新华网 新华鲜报｜国旗升起，2027向我们走来 中国日报网 七部贺岁佳作与多元互动体验点亮跨年夜 新浪财经 带着热爱和期许，一起奔赴2027 中华网",
+          "link": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Chinese",
+          "published": "2027-01-01T10:36:29+08:00",
+          "summary": "一名部长表示，由于天气条件极端恶劣，遗体搜索工作“面临困难”。",
           "summary_zh": ""
         },
         {
-          "title": "长三角铁路精准投放运力",
+          "title": "英国18岁或以下终身禁烟令元旦日实施",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBieENHUnN1WWVsLTdLYkVFWUVfdE1nSC1iYzltaXd2Y0VFTjliRUR3YWpGdGhGSHhCUkUxdG1hWXd1M1E2dGpodXhXVFlLVE5zNUxhbjBjS2JhZw?oc=5",
-          "source": "上观",
-          "published": "2027-01-02T21:47:00+08:00",
-          "summary": "长三角铁路精准投放运力 上观 深圳铁路元旦到发旅客超95万人次 创历史同期新高 新浪财经 视频丨元旦假期铁路客流高位运行 多地加密公交地铁衔接“最后一公里” 中国日报网 元旦假期第二天 南铁预计发送旅客77.6万人次 凤凰网江西 全国铁路1月2日预计发送旅客1251万人次 中国青年网",
+          "link": "https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Chinese",
+          "published": "2027-01-01T17:25:56+08:00",
+          "summary": "从2027年元旦日起，英国任何年满18岁的人士，今后都无法合法购买香烟或烟草，政府旨在以此培育无烟一代。",
           "summary_zh": ""
         },
         {
-          "title": "习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年",
+          "title": "广州法院宣告恒大地产破产",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3TWlKcmE4bHpMTzJWVEg2QlYtZzJqNjBqSFkyTkt1dkE3U3FnSmk2bnRLMThnSGRqYkpzSmV5eXhBOGxULVh3NWRGYjhLR0oxMFVlZkVwTTlaUHhwWS00UGlpUkdqdHAxOWxuTVRjWm1Udw?oc=5",
-          "source": "中安在线",
-          "published": "2027-01-02T20:21:00+08:00",
-          "summary": "习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年 中安在线 在Google 新闻上查看更多头条新闻和观点",
+          "link": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Chinese",
+          "published": "2027-01-01T14:25:28+08:00",
+          "summary": "去年8月，集团创始人许家印被深圳法院判处无期徒刑。是次再有旗下地产子公司被宣告破产，亦象征该房地产巨头帝国走向瓦解。",
           "summary_zh": ""
         },
         {
-          "title": "从新街口跨年夜81.9万与13.4%两组数据，看“停留型消费”",
+          "title": "中风重生的苏珊大妈：“我想演唱007电影主题曲”",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FZ2FlcktjOUNZUy1nTlVIZVpadkFaOENSZmxLa1U5dElaZ2JYQzNNTlJfOTVjOUR5TkR6TS1MRGNUZmhWamg0UXV0QjNzVHR1Y0pXZUhoQVVEYWRhOTZhamlR?oc=5",
-          "source": "同花顺财经",
-          "published": "2027-01-02T17:17:45+08:00",
-          "summary": "从新街口跨年夜81.9万与13.4%两组数据，看“停留型消费” 同花顺财经 跨年夜看南京江北文旅消费的N种可能 凤凰网 庆元旦迎新年 江苏各地开展多样迎新活动 人民网－江苏频道 新街口的跨年 藏着南京浪漫的仪式感 央视网 南京百家湖商圈跨年夜零时11万人 安全措施加强 中华网",
+          "link": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Chinese",
+          "published": "2027-01-01T09:33:20+08:00",
+          "summary": "这位苏格兰歌手中风后奇迹般康复，令她重获新生，并对抱有远大的抱负。",
           "summary_zh": ""
         }
       ],
       "ai": [
         {
           "title": "Plaud says a hacker may have accessed your private recordings and conversations",
-          "title_zh": "普劳德说黑客可能已经访问了你的私人录音和对话",
+          "title_zh": "",
           "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
           "source": "AI | The Verge",
           "published": null,
@@ -199,7 +199,7 @@
         },
         {
           "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-          "title_zh": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方",
+          "title_zh": "",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
           "source": "AI | The Verge",
           "published": null,
@@ -208,7 +208,7 @@
         },
         {
           "title": "Meet the new tech laws of 2027",
-          "title_zh": "满足 2027 年新技术法规",
+          "title_zh": "",
           "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
           "source": "AI | The Verge",
           "published": null,
@@ -217,7 +217,7 @@
         },
         {
           "title": "2026’s biggest power play",
-          "title_zh": "2026 年最大的权力游戏",
+          "title_zh": "",
           "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
           "source": "AI | The Verge",
           "published": null,
@@ -226,7 +226,7 @@
         },
         {
           "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-          "title_zh": "FBI 正在调查谷歌 Gemini AI 代码泄露事件",
+          "title_zh": "",
           "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
           "source": "AI | The Verge",
           "published": null,
@@ -235,7 +235,7 @@
         },
         {
           "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-          "title_zh": "英伟达资助了大量人工智能公司——现在可能会让它们陷入困境",
+          "title_zh": "",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
           "source": "AI | The Verge",
           "published": null,
@@ -244,7 +244,7 @@
         },
         {
           "title": "The year AI hacked it all",
-          "title_zh": "人工智能破解了这一切的那一年",
+          "title_zh": "",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
           "source": "AI | The Verge",
           "published": null,
@@ -253,7 +253,7 @@
         },
         {
           "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-          "title_zh": "谷歌取消了其在发布时大肆宣传的另一项 Pixel AI 功能",
+          "title_zh": "",
           "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
           "source": "AI | The Verge",
           "published": null,
@@ -262,7 +262,7 @@
         },
         {
           "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "title_zh": "Meta 的人工智能负责人称人类“愚蠢”，并预测后人工智能社会将出现人类无法工作的情况",
+          "title_zh": "",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
           "source": "AI | The Verge",
           "published": null,
@@ -271,7 +271,7 @@
         },
         {
           "title": "PlayStation has been training AI on your personal data for months",
-          "title_zh": "几个月来，PlayStation 一直在根据你的个人数据训练人工智能",
+          "title_zh": "",
           "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
           "source": "AI | The Verge",
           "published": null,
